@@ -1,0 +1,472 @@
+# Telugu translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Telugu\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "తెలియని"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "దాచు"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "ప్రాధాన్యతలు"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "సెన్సార్ రంగును ఎంచుకోండి"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade ఫైల్‌ను %s లోడ్ చేయడం విఫలమైంది: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "డైరెక్టరీని %s సృష్టించడం విఫలమైంది: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "కాన్ఫిగరేషన్ ఫైల్‌ను %s లోడ్ చేయడం విఫలమైంది: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "కాన్ఫిగరేషన్ ఫైల్‌ను %s సేవ్ చేయడం విఫలమైంది."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"కాపీరైట్ (C) %s jeanfi@gmail.com\n"
+"లైసెన్స్ GPLv2: GNU GPL వెర్షన్ 2 లేదా దాని తర్వాత "
+"<http://www.gnu.org/licenses/old-licenses/gpl-2.0.html>\n"
+"ఇది ఉచిత సాఫ్ట్‌వేర్: మీరు దానిని మార్చడానికి మరియు పునఃపంపిణీ చేయడానికి "
+"స్వతంత్రంగా ఉన్నారు.\n"
+"చట్టం అనుమతించిన పరిధిలో ఎలాంటి హామీ లేదు.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "వినియోగం: %s [ఐచ్ఛికం]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork అనేది హార్డ్‌వేర్ సెన్సార్‌లను పర్యవేక్షించడానికి ఒక GTK+ "
+"అనువర్తనం, దీనిలో ఉష్ణోగ్రతలు మరియు ఫ్యాన్ వేగం ఉంటాయి."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "ఐచ్ఛికాలు:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          ఈ సహాయాన్ని ప్రదర్శించండి మరియు నిష్క్రమించండి\n"
+"  -v, --version       వెర్షన్ సమాచారాన్ని ప్రదర్శించండి మరియు నిష్క్రమించండి"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server యొక్క URL,\n"
+"                      ఉదాహరణ: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  కొత్త psensorfork అనువర్తనాన్ని సృష్టించ బలవంతం చేయండి"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   డీబగ్ స్థాయిని సెట్ చేయండి, 0 మరియు 3 మధ్య పూర్ణాంకం"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "బగ్‌లను నివేదించండి: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s హోమ్ పేజీ: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork ను రిమోట్ సెన్సార్ మద్దతుతో కంపైల్ చేయలేదు."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "డీబగ్ మోడ్‌ను ప్రారంభిస్తుంది."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "మరింత సమాచారం కోసం `%s --help' ప్రయత్నించండి.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "psensorfork ఇన్‌స్టాన్స్ ఇప్పటికే ఉంది."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "సెన్సార్‌లను పర్యవేక్షించడానికి థ్రెడ్‌ను సృష్టించడం విఫలమైంది"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: subfeature %s విలువను పొందలేరు: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: తప్పు ఫీచర్ రకం."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: ప్రారంభ వైఫల్యం: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "వర్తించదు"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d కోసం తెలియని NVIDIA ఉత్పత్తి పేరు"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d కోసం NVIDIA ఉత్పత్తి పేరును పొందడం విఫలమైంది"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: %x రకం కొలతను పొందడం విఫలమైంది - NVIDIA GPU %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 సర్వర్‌కు కనెక్షన్‌ను తెరవలేరు."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA సమాచారాన్ని పొందడం విఫలమైంది."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: ఫ్యాన్‌ల సంఖ్యను పొందడం విఫలమైంది."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME వేరియబుల్ సెట్ చేయబడలేదు."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "సెన్సార్ లాగ్ ఫైల్ ఇప్పటికే తెరిచి ఉంది."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "సెన్సార్ లాగ్ ఫైల్‌ను తెరవలేరు: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "సెన్సార్ లాగ్ ఫైల్ తెరిచి లేదు."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "సెన్సార్ లాగ్ తెరిచి లేదు, మూసివేయలేరు."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL లైబ్రరీని కనుగొనలేరు."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL యొక్క API లేదు."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL ను ప్రారంభించడం విఫలమైంది."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: అడాప్టర్‌ల సంఖ్యను పొందలేరు."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI అడాప్టర్‌ల సంఖ్య: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "క్రియాశీల AMD/ATI అడాప్టర్‌ల సంఖ్య: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU వినియోగం"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "ఖాళీ మెమరీ"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "మెమరీ"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "లాగ్ ఫైల్‌ను తెరవలేరు: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday విఫలమైంది."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 క్లయింట్‌ను పొందలేరు"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "డిస్క్"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: సాకెట్‌ను తెరవడం విఫలమైంది."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: కనెక్షన్‌ను తెరవడం విఫలమైంది."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: తప్పు స్ట్రింగ్: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() వైఫల్యం: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>సర్వర్ ఆపడం కోసం అభ్యర్థించబడింది</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>పేజీ కనబడలేదు - <a href='/'>ముఖ్య పేజీకి</a> వెళ్లండి</p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server అనేది రిమోట్‌గా హార్డ్‌వేర్ సెన్సార్‌లను పర్యవేక్షించడానికి ఒక "
+"HTTP సర్వర్."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tఈ సహాయాన్ని ప్రదర్శించండి మరియు నిష్క్రమించండి\n"
+"  -v, --version\t\tవెర్షన్ సమాచారాన్ని ప్రదర్శించండి మరియు నిష్క్రమించండి"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tవెబ్‌సర్వర్ పోర్ట్\n"
+"  -w,--wdir=DIR\t\tవెబ్‌సర్వర్ పేజీలను కలిగి ఉన్న డైరెక్టరీ"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     డీబగ్ స్థాయిని సెట్ చేయండి, 0 మరియు 3 మధ్య పూర్ణాంకం"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   లాగ్ ఫైల్‌ను PATH కు సెట్ చేయండి"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH సెన్సార్ లాగ్ ఫైల్‌ను PATH కు సెట్ చేయండి"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S సెన్సార్ లాగ్ ఇంటర్వెల్‌ను S (సెకన్లు) కు సెట్ చేయండి"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "వనరు యాక్సెస్ నిరాకరించబడింది %s యొక్క నిజమైన మార్గం %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s యొక్క నిజమైన మార్గాన్ని పొందలేరు"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP అభ్యర్థన: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "డీబగ్ మోడ్‌ను ప్రారంభిస్తుంది: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "వెబ్‌సర్వర్ డైరెక్టరీ లేదు.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "సెన్సార్‌లు కనుగొనబడలేదు."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "వెబ్ సర్వర్‌ను సృష్టించడం విఫలమైంది."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "వెబ్ సర్వర్ పోర్ట్‌లో ప్రారంభమైంది: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW డైరెక్టరీ: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "సెన్సార్‌ల లాగింగ్‌ను ప్రారంభించడం విఫలమైంది."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork అనేది హార్డ్‌వేర్ సెన్సార్‌లను పర్యవేక్షించడానికి ఒక GTK+ అనువర్తనం"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "కాపీరైట్(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor గురించి"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon ను లోడ్ చేయడం విఫలమైంది."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "గ్రాఫ్‌లు ఎలాంటివి ప్రారంభించబడలేదు"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "ఉష్ణోగ్రత హెచ్చరిక"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "ఫ్యాన్ వేగ హెచ్చరిక"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: కనెక్ట్ చేయడం విఫలమైంది: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: చెల్లని కంటెంట్: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: చెల్లని JSON: %s"

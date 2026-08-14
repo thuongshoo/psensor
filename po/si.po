@@ -1,0 +1,468 @@
+# Sinhala translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Sinhala\n"
+"Language: si\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "නොදන්නා"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "සඟවන්න"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "මනාප"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "සංවේදක වර්ණය තෝරන්න"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade ගොනුව පූරණය කිරීම අසාර්ථක විය %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "%s ඩොයිරෙක්ටරිය සෑදීම අසාර්ථක විය: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "වින්‍යාස ගොනුව පූරණය කිරීම අසාර්ථක විය %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "වින්‍යාස ගොනුව සුරැකීම අසාර්ථක විය %s."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later "
+"<http://www.gnu.org/licenses/old-licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"පිටපත් හිමිකම (C) %s jeanfi@gmail.com\n"
+"බලපත්‍රය GPLv2: GNU GPL අනුවාදය 2 හෝ ඊට පසුව "
+"<http://www.gnu.org/licenses/old-licenses/gpl-2.0.html>\n"
+"මෙය නිදහස් මෘදුකාංගයකි: ඔබට එය වෙනස් කිරීමට සහ නැවත බෙදාහැරීමට නිදහසේ ඇත.\n"
+"නීයතාවයෙන් අවසර දී ඇති පරිදි කිසිදු සහතිකයක් නොමැත.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "භාවිතය: %s [විකල්ප]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork යනු උෂ්ණත්වයන් සහ පංකා වේගයන් ඇතුළත් ජව උපකරණ සංවේදක නිරීක්ෂණය "
+"කිරීම සඳහා GTK+ යෙදුමකි."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "විකල්ප:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          මෙම උපකාරය පෙන්වන්න සහ පිටවන්න\n"
+"  -v, --version       අනුවාද තොරතුරු පෙන්වන්න සහ පිටවන්න"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server හි URL,\n"
+"                      උදාහරණය: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  නව psensorforkapplication එකක් සෑදීම බලයෙන් කරන්න"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   දෝෂනිවාරණ මට්ටම සකසන්න, 0 සිට 3 දක්වා පූර්ණ සංඛ්‍යාවක්"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "දෝෂ වාර්තා කරන්න: %s\n"
+
+#: src/main.c:98
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s මුල් පිටුව: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork දුරස්ථ සංවේදක සහාය සමඟ සම්පීඩනය කර නොමැත."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "දෝෂනිවාරණ මාදිලිය සක්‍රීය කරයි."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "තව තොරතුරු සඳහා `%s --help' උත්සාහ කරන්න.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance එකක් දැනටමත් ඇත."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "සංවේදක නිරීක්ෂණය කිරීම සඳහා තන්තු සෑදීම අසාර්ථක විය"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: උපලක්ෂණය %s හි අගය ලබා ගත නොහැක: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: වැරදි ලක්ෂණ ප්‍රකාරය."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: ආරම්භකරණය අසාර්ථක විය: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "N/A"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d සඳහා නොදන්නා NVIDIA නිෂ්පාදන නම"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d සඳහා NVIDIA නිෂ්පාදන නම ලබා ගැනීම අසාර්ථක විය"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: %x වර්ග මිනුම NVIDIA GPU %d සඳහා ලබා ගැනීම අසාර්ථකයි"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 සේවාදායකයට සම්බන්ධතාවය ක්‍රියාත්මක කළ නොහැක."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA තොරතුරු ලබා ගැනීම අසාර්ථක විය."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: පංකා ගණන ලබා ගැනීම අසාර්ථක විය."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME විචල්‍යය සකසා නොමැත."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "සංවේදක ලොග් ගොනුව දැනටමත් විවෘතය."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "සංවේදක ලොග් ගොනුව විවෘත කළ නොහැක: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "සංවේදක ලොග් ගොනුව විවෘත නොවේ."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "සංවේදක ලොගය විවෘත නොවේ, වසන්නට නොහැක."
+
+#: src/lib/amd.c:171
+#, c-format
+msgid "%s: Failed to open /dev/amdkfd device."
+msgstr "%s: /dev/amdkfd උපකරණය විවෘත කිරීම අසාර්ථක විය."
+
+#: src/lib/amd.c:198
+#, c-format
+msgid "%s: Failed to get AMD GPU information."
+msgstr "%s: AMD GPU තොරතුරු ලබා ගැනීම අසාර්ථක විය."
+
+#: src/lib/amd.c:208
+#, c-format
+msgid "%s: Failed to get AMD GPU temperature."
+msgstr "%s: AMD GPU උෂ්ණත්වය ලබා ගැනීම අසාර්ථක විය."
+
+#: src/lib/amd.c:214
+#, c-format
+msgid "%s: Failed to get AMD GPU fan speed."
+msgstr "%s: AMD GPU පංකා වේගය ලබා ගැනීම අසාර්ථක විය."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI අනුග්‍රාහක ගණන: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "ක්‍රියාකාරී AMD/ATI අනුග්‍රාහක ගණන: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU භාවිතය"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "නිදහස් මතකය"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "මතකය"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "ලොග් ගොනුව විවෘත කළ නොහැක: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday අසාර්ථක විය."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 පාරිභෝගිකයා ලබා ගත නොහැක"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125 src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "දිස්කය"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: සොකට් එක විවෘත කිරීම අසාර්ථක විය."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: සම්බන්ධතාවය විවෘත කිරීම අසාර්ථක විය."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: වැරදි අකුරු ශ්‍රේණිය: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() අසාර්ථක විය: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>සේවාදායකය නැවතුම ඉල්ලා සිටී</p></body></html>"
+
+#: src/server/server.c:64
+msgid "<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr "<html><body><p>පිටුව සොයාගත නොහැක - <a href='/'>ප්‍රධාන පිටුවට</a> යන්න</p></body>"
+
+#: src/server/server.c:100
+msgid "psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server යනු ජව උපකරණ සංවේදක දුරස්ථව නිරීක්ෂණය කිරීම සඳහා HTTP සේවාදායකයකි."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tමෙම උපකාරය පෙන්වන්න සහ පිටවන්න\n"
+"  -v, --version\t\tඅනුවාද තොරතුරු පෙන්වන්න සහ පිටවන්න"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tවෙබ් සේවාදායක වරාය\n"
+"  -w,--wdir=DIR\t\tවෙබ් සේවාදායක පිටු ඇතුළත් ඩොයිරෙක්ටරිය"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     දෝෂනිවාරණ මට්ටම සකසන්න, 0 සිට 3 දක්වා පූර්ණ සංඛ්‍යාවක්"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   ලොග් ගොනුව PATH වෙත සකසන්න"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH සංවේදක ලොග් ගොනුව PATH වෙත සකසන්න"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S සංවේදක ලොග් පරතරය S (තත්පර) වෙත සකසන්න"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "සම්පත් ප්‍රවේශය ප්‍රතික්ෂේප කරන ලදී %s සත්‍ය මාර්ගය %s වේ"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s හි සත්‍ය මාර්ගය ලබා ගත නොහැක"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP ඉල්ලීම: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "දෝෂනිවාරණ මාදිලිය සක්‍රීය කරයි: %d"
+
+#: src/server/server.c:431
+msgid "Webserver directory does not exist.\n"
+msgstr "වෙබ් සේවාදායක ඩොයිරෙක්ටරිය නොපවතී.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "සංවේදක කිසිවක් හඳුනාගත නොහැක."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "වෙබ් සේවාදායකය සෑදීම අසාර්ථක විය."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "වෙබ් සේවාදායකය වරායේ ආරම්භ විය: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW ඩොයිරෙක්ටරිය: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "සංවේදක ලොග් කිරීම සක්‍රීය කිරීම අසාර්ථක විය."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork යනු ජව උපකරණ සංවේදක නිරීක්ෂණය කිරීම සඳහා GTK+ යෙදුමකි"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "පිටපත් හිමිකම(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor පිළිබඳව"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "පරිවර්තකයන්"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon පූරණය කිරීම අසාර්ථක විය."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "ග්‍රෆ් සක්‍රීය නොවේ"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "උෂ්ණත්ව අනතුරු ඇඟවීම"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "පංකා වේග අනතුරු ඇඟවීම"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: සම්බන්ධ වීම අසාර්ථක විය: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: වලංගු නොවන අන්තර්ගතය: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: වලංගු නොවන JSON: %s"

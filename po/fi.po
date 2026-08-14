@@ -1,0 +1,470 @@
+# Finnish translations for psensorfork package.
+# Copyright (C) 2025 psensorfork's copyright holder
+# This file is distributed under the same license as the psensorfork package.
+# Automatically generated, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-28 10:06+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "Tuntematon"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "Piilota"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "Asetukset"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "Valitse anturin väri"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "Glade-tiedoston lataus epäonnistui %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "Hakemiston luonti epäonnistui %s: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "Asetustiedoston lataus epäonnistui %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "Asetustiedoston tallennus epäonnistui %s."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"Tekijänoikeus (C) %s jeanfi@gmail.com\n"
+"Lisenssi GPLv2: GNU GPL versio 2 tai uudempi <http://www.gnu.org/licenses/"
+"old-licenses/gpl-2.0.html>\n"
+"Tämä on vapaa ohjelmisto: voit muuttaa ja levittää sitä.\n"
+"Tälle ei ole TAKUUTA, siltä osin kuin laki sallii.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "Käyttö: %s [VALITSIN]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork on GTK+-sovellus laitteistotunnistimien valvontaan, mukaan "
+"lukien lämpötilat ja tuulittimen nopeudet."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "Valinnat:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          näytä tämä ohje ja poistu\n"
+"  -v, --version       näytä versiotiedot ja poistu"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-palvelimen URL,\n"
+"                      esimerkki: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  pakota uuden psensorforkapplication-luonti"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   aseta vianjäljitystaso, kokonaisluku 0 ja 3 välillä"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "Raportoi bugit: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s kotisivu: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorforkia ei ole käännetty etätunnistintuella."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "Ottaa käyttöön vianjäljitystilan."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "Kokeile `%s --help' saadaksesi lisätietoja.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance on jo olemassa."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "Säie tunnistimien valvontaan luonti epäonnistui"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: Alatoiminnon arvoa ei voi hakea %s: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: Väärä toiminnon tyyppi."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: alustusvirhe: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "N/A"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: Tuntematon NVIDIA-tuotenimi GPU:lle %d"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: NVIDIA-tuotenimen hakeminen epäonnistui GPU:lle %d"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: Mittauksen hakeminen tyyppiä %x epäonnistui NVIDIA GPU:lle %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: Yhteyttä X11-palvelimeen ei voi avata."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA-tietojen hakeminen epäonnistui."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Tuulittimien lukumäärän hakeminen epäonnistui."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME-muuttujaa ei ole asetettu."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "Tunnistimen lokitiedosto on jo auki."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "Tunnistimen lokitiedostoa ei voi avata: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "Tunnistimen lokitiedosto ei ole auki."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "Tunnistimen loki ei ole auki, ei voi sulkea."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL-kirjastoa ei löydy."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL:n API puuttuu."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL:n alustus epäonnistui."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: adapterien lukumäärää ei voi hakea."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI-adapterien lukumäärä: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "Aktiivisten AMD/ATI-adapterien lukumäärä: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU-käyttö"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "vapaa muisti"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "muisti"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "Lokitiedostoa ei voi avata: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday epäonnistui."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2-asiakasta ei voi hakea"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "Levy"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: socketin avaaminen epäonnistui."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: yhteyden avaaminen epäonnistui."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: väärä merkkijono: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() -virhe: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>Palvelimen pysäytys pyydetty</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>Sivua ei löydy - Siirry <a href='/'>Pääsivulle</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server on HTTP-palvelin laitteistotunnistimien etävalvontaan."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tnäytä tämä ohje ja poistu\n"
+"  -v, --version\t\tnäytä versiotiedot ja poistu"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tverkkopalvelimen portti\n"
+"  -w,--wdir=DIR\t\thakemisto, joka sisältää verkkopalvelun sivut"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     aseta vianjäljitystaso, kokonaisluku 0 ja 3 välillä"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   aseta lokitiedosto polkuun PATH"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH aseta tunnistimen lokitiedosto polkuun PATH"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S aseta tunnistimen lokiväli arvoon S (sekunnit)"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "Resurssin käyttö estetty %s todellinen polku on %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s todellista polkua ei voi hakea"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP-pyyntö: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "Ottaa käyttöön vianjäljitystilan: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "Verkkopalveluhakemisto ei ole olemassa.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "Tunnistimia ei havaittu."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "Verkkopalvelimen luonti epäonnistui."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "Verkkopalvelin käynnistyi portissa: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW-hakemisto: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "Tunnistimien lokituksen aktivointi epäonnistui."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork on GTK+-sovellus laitteistotunnistimien valvontaan"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "Tekijänoikeus(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Tietoja Psensorista"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "kääntäjien tekijänoikeudet"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorfork kotisivu"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkiconin lataus epäonnistui."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "Ei käynnistettyjä kaavioita"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "Lämpötilahälytys"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "Tuulittimen nopeushälytys"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: Yhteyden muodostaminen epäonnistui: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: Virheellinen sisältö: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: Virheellinen JSON: %s"

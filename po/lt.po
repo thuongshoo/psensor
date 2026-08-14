@@ -1,0 +1,458 @@
+# Lithuanian translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Lithuanian\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "Nežinomas"
+
+#: src/ui_sensorpref.c:310
+msgid "Hide"
+msgstr "Slėpti"
+
+#: src/ui_sensorpref.c:316
+msgid "Preferences"
+msgstr "Nustatymai"
+
+#: src/ui_sensorpref.c:322
+msgid "Select sensor color"
+msgstr "Pasirinkti jutiklio spalvą"
+
+#: src/cfg.c:118
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "Nepavyko įkelti glade failo %s: %s"
+
+#: src/cfg.c:145
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "Nepavyko sukurti katalogo %s: %s"
+
+#: src/cfg.c:178
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "Nepavyko įkelti konfigūracijos failo %s: %s"
+
+#: src/cfg.c:205
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "Nepavyko išsaugoti konfigūracijos failo %s."
+
+#: src/main.c:52
+msgid ""
+"Copyright (C) 2010-2016 jeanfi@gmail.com\n"
+"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl."
+"html>.\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law."
+msgstr ""
+"Autorinės teisės (C) 2010-2016 jeanfi@gmail.com\n"
+"Licencija GPLv3+: GNU GPL versija 3 ar vėlesnė <http://gnu.org/licenses/gpl."
+"html>.\n"
+"Tai yra laisva programinė įranga: jūs turite laisvę ją keisti ir platinti.\n"
+"NĖRA JOKIOS GARANTIJOS, kiek leidžia įstatymai."
+
+#: src/main.c:60
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "Naudojimas: %s [PARINKTIS]...\n"
+
+#: src/main.c:62
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork yra GTK+ programa aparatinės įrangos jutiklių stebėjimui, įskaitant "
+"temperatūras ir ventiliatorių greičius."
+
+#: src/main.c:65
+msgid "Options:"
+msgstr "Parinktys:"
+
+#: src/main.c:67
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          rodyti šią žinią ir išeiti\n"
+"  -v, --version       rodyti versijos informaciją ir išeiti"
+
+#: src/main.c:71
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server URL,\n"
+"                      pavyzdys: http://hostname:3131"
+
+#: src/main.c:75
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr ""
+"  -n, --new-instance  priversti sukurti naują psensorforkapplication"
+
+#: src/main.c:78
+msgid ""
+"  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr ""
+"  -d, --debug=LEVEL   nustatyti derinimo lygį, sveikasis skaičius tarp 0 ir 3"
+
+#: src/main.c:82
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "Pranešti apie klaidas: %s\n"
+
+#: src/main.c:84
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s namų puslapis: <%s>\n"
+
+#: src/main.c:104
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork nebuvo sukompiliuotas su nuotolinio jutiklio palaikymu."
+
+#: src/main.c:110
+msgid "Enables debug mode."
+msgstr "Įjungia derinimo režimą."
+
+#: src/main.c:116
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "Bandykite `%s --help' norėdami gauti daugiau informacijos.\n"
+
+#: src/main.c:130
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance jau egzistuoja."
+
+#: src/main.c:145
+msgid "Failed to create thread for monitoring sensors"
+msgstr "Nepavyko sukurti gijos jutiklių stebėjimui"
+
+#: src/lib/lmsensor.c:150
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: Negima gauti subfeature %s reikšmę: %s."
+
+#: src/lib/lmsensor.c:156
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: Neteisingas funkcijos tipas."
+
+#: src/lib/lmsensor.c:230
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:232
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/nvidia.c:100
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:236
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:238
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:250
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: inicijavimo klaida: %s."
+
+#: src/lib/measure.c:80
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/measure.c:82
+msgid "%"
+msgstr "%"
+
+#: src/lib/measure.c:84
+msgid "N/A"
+msgstr "Nėra"
+
+#: src/lib/nvidia.c:120
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: Nežinomas NVIDIA produkto pavadinimas GPU %d"
+
+#: src/lib/nvidia.c:126
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: Nepavyko gauti NVIDIA produkto pavadinimo GPU %d"
+
+#: src/lib/nvidia.c:140
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: Nepavyko gauti matavimo tipo %x NVIDIA GPU %d"
+
+#: src/lib/nvidia.c:160
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: Negima atverti ryšio su X11 serveriu."
+
+#: src/lib/nvidia.c:170
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: Nepavyko gauti NVIDIA informacijos."
+
+#: src/lib/nvidia.c:180
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Nepavyko gauti ventiliatorių skaičiaus."
+
+#: src/lib/slog.c:60
+msgid "HOME variable not set."
+msgstr "HOME kintamasis nenustatytas."
+
+#: src/lib/slog.c:70
+msgid "Sensor log file already open."
+msgstr "Jutiklių žurnalo failas jau atvertas."
+
+#: src/lib/slog.c:80
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "Negima atverti jutiklių žurnalo failo: %s."
+
+#: src/lib/slog.c:90
+msgid "Sensor log file not open."
+msgstr "Jutiklių žurnalo failas neatvertas."
+
+#: src/lib/slog.c:100
+msgid "Sensor log not open, cannot close."
+msgstr "Jutiklių žurnalas neatvertas, negima uždaryti."
+
+#: src/lib/amd.c:60
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: nerasta ADL biblioteka."
+
+#: src/lib/amd.c:70
+msgid "AMD: missing ADL's API."
+msgstr "AMD: trūksta ADL API."
+
+#: src/lib/amd.c:80
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: nepavyko inicijuoti ADL."
+
+#: src/lib/amd.c:90
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: negima gauti adapterių skaičiaus."
+
+#: src/lib/amd.c:100
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI adapterių skaičius: %d"
+
+#: src/lib/amd.c:110
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "Aktyvių AMD/ATI adapterių skaičius: %d"
+
+#: src/lib/pgtop2.c:60
+msgid "CPU usage"
+msgstr "CPU naudojimas"
+
+#: src/lib/pgtop2.c:62
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:70
+msgid "free memory"
+msgstr "laisva atmintis"
+
+#: src/lib/pgtop2.c:72
+msgid "memory"
+msgstr "atmintis"
+
+#: src/lib/plog.c:50
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "Negima atverti žurnalo failo: %s"
+
+#: src/lib/ptime.c:40
+msgid "gettimeofday failed."
+msgstr "gettimeofday nepavyko."
+
+#: src/lib/pudisks2.c:60
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: negima gauti udisks2 kliento"
+
+#: src/lib/pudisks2.c:80
+msgid "Disk"
+msgstr "Diskas"
+
+#: src/lib/hdd_hddtemp.c:50
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: nepavyko atverti soketo."
+
+#: src/lib/hdd_hddtemp.c:60
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: nepavyko atverti ryšio."
+
+#: src/lib/hdd_hddtemp.c:70
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: neteisinga eilutė: %s."
+
+#: src/lib/hdd_hddtemp.c:80
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() klaida: %s."
+
+#: src/server/server.c:100
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>Prašoma sustabdyti serverį</p></body></html>"
+
+#: src/server/server.c:110
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>Puslapis nerastas - Eikite į <a href='/'>Pagrindinį "
+"puslapį</a></p></body>"
+
+#: src/server/server.c:120
+msgid "psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server yra HTTP serveris nuotoliniam aparatinės įrangos jutiklių stebėjimui."
+
+#: src/server/server.c:130
+msgid ""
+"Usage: psensor-server [OPTION]...\n"
+"\n"
+"Options:\n"
+"\t-h, --help\tdisplay this help and exit\n"
+"\t-v, --version\tdisplay version information and exit\n"
+"\t-d, --debug=LEVEL\tset the debug level, integer between 0 and 3\n"
+"\t-p, --port=PORT\tset the port to listen on, default is 3131\n"
+"\t-w, --www-dir=DIR\tset the web server directory, default is /usr/share/psensor"
+msgstr ""
+"Naudojimas: psensor-server [PARINKTIS]...\n"
+"\n"
+"Parinktys:\n"
+"\t-h, --help\trodyti šią žinią ir išeiti\n"
+"\t-v, --version\trodyti versijos informaciją ir išeiti\n"
+"\t-d, --debug=LEVEL\tnustatyti derinimo lygį, sveikasis skaičius tarp 0 ir 3\n"
+"\t-p, --port=PORT\tnustatyti prievartą, ant kurios klausytis, numatytoji reikšmė yra 3131\n"
+"\t-w, --www-dir=DIR\tnustatyti web serverio katalogą, numatytoji reikšmė yra /usr/share/psensor"
+
+#: src/server/server.c:150
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "Išteklių prieiga atmesta %s tikras kelias yra %s"
+
+#: src/server/server.c:160
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "Negima gauti tikro kelio iki %s"
+
+#: src/server/server.c:170
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP užklausa: %s"
+
+#: src/server/server.c:180
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "Įjungia derinimo režimą: %d"
+
+#: src/server/server.c:190
+msgid "Webserver directory does not exist.\n"
+msgstr "Web serverio katalogas neegzistuoja.\n"
+
+#: src/server/server.c:200
+msgid "No sensors detected."
+msgstr "Jutiklių nenustatyta."
+
+#: src/server/server.c:210
+msgid "Failed to create Web server."
+msgstr "Nepavyko sukurti Web serverio."
+
+#: src/server/server.c:220
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "Web serveris pradėtas veikti prievartoje: %d"
+
+#: src/server/server.c:230
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW katalogas: %s"
+
+#: src/server/server.c:240
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/ui.c:100
+msgid "Failed to activate logging of sensors."
+msgstr "Nepavyko aktyvuoti jutiklių žurnalo."
+
+#: src/ui.c:110
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork yra GTK+ programa aparatinės įrangos jutiklių stebėjimui"
+
+#: src/ui.c:120
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "Autorinės teisės(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:130
+msgid "About Psensor"
+msgstr "Apie Psensor"
+
+#: src/ui.c:140
+msgid "translator-credits"
+msgstr "vertėjo padėkos"
+
+#: src/ui.c:150
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:160
+msgid "Failed to load psensorforkicon."
+msgstr "Nepavyko įkelti psensorforkicon."
+
+#: src/ui_graph.c:50
+msgid "No graphs enabled"
+msgstr "Grafikų neįjungta"
+
+#: src/ui_notify.c:60
+msgid "Temperature alert"
+msgstr "Temperatūros įspėjimas"
+
+#: src/ui_notify.c:70
+msgid "Fan speed alert"
+msgstr "Ventiliatoriaus greičio įspėjimas"
+
+#: src/rsensor.c:50
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: Nepavyko prisijungti prie: %s"
+
+#: src/rsensor.c:60
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: Netinkamas turinys: %s"
+
+#: src/rsensor.c:70
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: Netinkamas JSON: %s"

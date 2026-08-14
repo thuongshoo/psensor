@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: psensor\n"
+"Project-Id-Version: psensorfork\n"
 "Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
-"POT-Creation-Date: 2025-12-05 09:31+0000\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
 "PO-Revision-Date: 2014-09-20 11:26+0000\n"
 "Last-Translator: Jean-Philippe Orsini <Unknown>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -18,454 +18,62 @@ msgstr ""
 "X-Launchpad-Export-Date: 2014-09-21 08:56+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 
-#: src/cfg.c:528
-#, fuzzy, c-format
+#: src/cfg.c:561
+#, c-format
 msgid "Failed to create the directory %s: %s"
-msgstr "Fallo al crear el servidor Web"
+msgstr "Error al crear el directorio %s: %s"
 
-#: src/cfg.c:575
-#, fuzzy, c-format
+#: src/cfg.c:603
+#, c-format
 msgid "Failed to load configuration file %s: %s"
-msgstr "Error al activar el registro de sensores"
+msgstr "Error al cargar el archivo de configuración %s: %s"
 
-#: src/cfg.c:600
-#, fuzzy, c-format
+#: src/cfg.c:624
+#, c-format
 msgid "Failed to save configuration file %s."
-msgstr "Error al activar el registro de sensores"
+msgstr "Error al guardar el archivo de configuración %s."
 
-#: src/glade/psensor.glade:6 src/glade/psensor-appindicator.glade:6
-msgid "About"
-msgstr "Acerca de"
-
-#: src/glade/psensor.glade:10 src/glade/psensor-appindicator.glade:10
-#: src/glade/psensor-appindicator.glade:11
-#: src/glade/psensor-appindicator.glade:20 src/ui_sensorlist.c:267
-msgid "Preferences"
-msgstr "Ajustes"
-
-#: src/glade/psensor.glade:14 src/glade/psensor-appindicator.glade:24
-msgid "Quit"
-msgstr "Salir"
-
-#: src/glade/psensor.glade:18 src/glade/psensor-appindicator.glade:15
-#: src/glade/psensor-appindicator.glade:16
-#: src/glade/psensor-appindicator.glade:28
-msgid "Sensor Preferences"
-msgstr "Ajustes de los Sensores"
-
-#: src/glade/psensor.glade:99
-msgid "Psensor-fork - Temperature Monitor"
-msgstr "Psensor - Monitor de temperatura"
-
-#: src/glade/psensor.glade:114
-msgid "_Psensor"
-msgstr "_Psensor"
-
-#: src/glade/psensor.glade:161
-msgid "_Help"
-msgstr "_Ayuda"
-
-#: src/glade/psensor.glade:226
-msgid "Sensor"
-msgstr "Sensor"
-
-#: src/glade/psensor.glade:237
-msgid "Value"
-msgstr "Valor"
-
-#: src/glade/psensor.glade:248
-msgid "Min"
-msgstr "Mín"
-
-#: src/glade/psensor.glade:259
-msgid "Max"
-msgstr "Máx"
-
-#: src/glade/psensor.glade:270
-msgid "Color"
-msgstr "Color"
-
-#: src/glade/psensor.glade:281 src/glade/psensor-pref.glade:753
-#: src/glade/sensor-edit.glade:480
-msgid "Graph"
-msgstr "Gráfica"
-
-#: src/glade/psensor-appindicator.glade:84
-msgid "Show"
-msgstr "Mostrar"
-
-#: src/glade/psensor-pref.glade:24
-msgctxt "psensor"
-msgid "Right"
-msgstr "Derecha"
-
-#: src/glade/psensor-pref.glade:27
-msgid "Left"
-msgstr "Izquierda"
-
-#: src/glade/psensor-pref.glade:30
-msgid "Top"
-msgstr "Arriba"
-
-#: src/glade/psensor-pref.glade:33
-msgid "Bottom"
-msgstr "Abajo"
-
-#: src/glade/psensor-pref.glade:60
-msgid "Edit Preferences"
-msgstr "Editar Ajustes"
-
-#: src/glade/psensor-pref.glade:126
-msgid "Hide window decoration"
-msgstr "Ocultar el marco de la ventana"
-
-#: src/glade/psensor-pref.glade:146
-msgid "Keep window below"
-msgstr "Mantener debajo del resto de ventanas"
-
-#: src/glade/psensor-pref.glade:166
-msgid "Enable menu"
-msgstr "Activar menú"
-
-#: src/glade/psensor-pref.glade:186
-msgid "Enable Unity Launcher counter"
-msgstr "Inicio retardado al abrir sesión"
-
-#: src/glade/psensor-pref.glade:190
-#, fuzzy
-msgid "Psensor has not been build with Unity Launcher support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:215
-msgid "Celsius"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:216
-msgid "Fahrenheit"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:258
-msgid "Temperature unit:"
-msgstr "Unidad de temperatura"
-
-#: src/glade/psensor-pref.glade:275
-msgid "Position of sensors table:"
-msgstr "Ubicación de los valores"
-
-#: src/glade/psensor-pref.glade:292
-msgid "Interface"
-msgstr "Interfaz"
-
-#: src/glade/psensor-pref.glade:308
-msgid "Launch on session startup"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:327
-msgid "Hide window on startup"
-msgstr "Ocultar la ventana de gráficas al iniciar sesión."
-
-#: src/glade/psensor-pref.glade:345
-msgid "Restore window position and size"
-msgstr "Restaurar tamaño y posición de la ventana"
-
-#: src/glade/psensor-pref.glade:374
-msgid "Startup"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:416
-msgid "Foreground:"
-msgstr "Escalas y cuadrícula"
-
-#: src/glade/psensor-pref.glade:432
-msgid "Background:"
-msgstr "Fondo de gráfica"
-
-#: src/glade/psensor-pref.glade:464
-msgid "Background opacity:"
-msgstr "Opacidad del fondo:"
-
-#: src/glade/psensor-pref.glade:480
-msgid "Colors"
-msgstr "Colores"
-
-#: src/glade/psensor-pref.glade:500
-msgid "Monitoring duration:"
-msgstr "Intervalo de la gráfica"
-
-#: src/glade/psensor-pref.glade:516
-msgid "Update interval:"
-msgstr "Intervalo de actualización:"
-
-#: src/glade/psensor-pref.glade:532
-msgid "Measures"
-msgstr "Medidas"
-
-#: src/glade/psensor-pref.glade:558
-msgid "<i>Min</i>"
-msgstr "<i>Mín</i>"
-
-#: src/glade/psensor-pref.glade:585
-msgid "<i>Max</i>"
-msgstr "<i>Máx</i>"
-
-#: src/glade/psensor-pref.glade:636 src/glade/psensor-pref.glade:813
-msgid "second(s)"
-msgstr "segundo(s)"
-
-#: src/glade/psensor-pref.glade:686
-msgid "minute(s)"
-msgstr "minuto(s)"
-
-#: src/glade/psensor-pref.glade:702
-msgid "Smooth curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:728
-msgid "Curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:780
-msgid "Measure update interval:"
-msgstr "Medir sensores cada:"
-
-#: src/glade/psensor-pref.glade:822
-msgid "Enable sensors logging"
-msgstr "Activar registro de sensores"
-
-#: src/glade/psensor-pref.glade:866
-msgid "Sensors logging interval:"
-msgstr "Intervalo de registro de sensores:"
-
-#: src/glade/psensor-pref.glade:881
-msgid "seconds(s)"
-msgstr "segundo(s)"
-
-#: src/glade/psensor-pref.glade:896
-msgid "Script executed when an alarm is raised:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:934
-msgid "Sensors"
-msgstr "Sensores"
-
-#: src/glade/psensor-pref.glade:952
-msgid "Enable support of lm-sensors"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:970
-msgid "Enable support of NVCtrl (NVidia)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:974
-#, fuzzy
-msgid "Psensor has not been build with NVCtrl support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:989
-msgid "Enable support of ATI ADL"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:993
-#, fuzzy
-msgid "Psensor has not been build with ATI ADL support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:1008
-msgid "Enable support of gtop2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1012
-#, fuzzy
-msgid "Psensor has not been build with gtop2 support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:1027
-msgid "Enable support of hddtemp daemon"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1045
-msgid "Enable support of libatasmart"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1049
-#, fuzzy
-msgid "Psensor has not been build with libatasmart support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:1064
-msgid "Enable support of udisks2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1068
-#, fuzzy
-msgid "Psensor has not been build with udisks2 support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/psensor-pref.glade:1090
-msgid "The changes are applied after the restart of psensor."
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1110
-msgid "Hard disk drive"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1131
-msgid "CPU and memory usage"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1152
-msgid "GPU with proprietary driver"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1173
-msgid "Motherboard, CPU and GPU"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1194
-msgid "Providers"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:29
-msgid "Edit Sensor Preferences"
-msgstr "Editar Ajustes Sensores"
-
-#: src/glade/sensor-edit.glade:97
-msgid "Name"
-msgstr "Nombre"
-
-#: src/glade/sensor-edit.glade:164
-msgid "Type:"
-msgstr "Tipo:"
-
-#: src/glade/sensor-edit.glade:183 src/glade/sensor-edit.glade:220
-#: src/glade/sensor-edit.glade:276 src/glade/sensor-edit.glade:575
-#: src/glade/sensor-edit.glade:630 src/lib/psensor.c:579 src/ui_notify.c:87
-msgid "N/A"
-msgstr "No disponible"
-
-#: src/glade/sensor-edit.glade:202
-msgid "Chip:"
-msgstr "Chip:"
-
-#: src/glade/sensor-edit.glade:239
-msgid "Name:"
-msgstr "Nombre:"
-
-#: src/glade/sensor-edit.glade:258
-msgid "Id:"
-msgstr "Identificativo:"
-
-#: src/glade/sensor-edit.glade:296
-msgid "Min:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:315
-msgid "Max:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:333 src/glade/sensor-edit.glade:351
-msgid "label"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:370
-msgid "Details"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:388
-msgid "Draw sensor curve"
-msgstr "Representar el sensor en la gráfica"
-
-#: src/glade/sensor-edit.glade:417
-msgid "Color:"
-msgstr "Color:"
-
-#: src/glade/sensor-edit.glade:448
-#, fuzzy
-msgid "Display sensor in the list of sensors"
-msgstr "Mostrar sensor en el menú de aplicaciones"
-
-#: src/glade/sensor-edit.glade:499
-msgid "Activate desktop notifications"
-msgstr "Activar notificaciones en el escritorio"
-
-#: src/glade/sensor-edit.glade:528
-msgid "High threshold:"
-msgstr "Límite superior"
-
-#: src/glade/sensor-edit.glade:550
-msgid "0"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:604
-msgid "-1"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:656
-msgid "Low threshold:"
-msgstr "Límite inferior"
-
-#: src/glade/sensor-edit.glade:678
-msgid "Alarm"
-msgstr "Alarma"
-
-#: src/glade/sensor-edit.glade:697
-msgid "Display sensor in the menu"
-msgstr "Mostrar sensor en el menú de aplicaciones"
-
-#: src/glade/sensor-edit.glade:701 src/glade/sensor-edit.glade:723
-#, fuzzy
-msgid "Psensor has not been build with AppIndicator support"
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
-
-#: src/glade/sensor-edit.glade:719
-#, fuzzy
-msgid "Display sensor in the label (experimental)"
-msgstr "Mostrar sensor en el menú de aplicaciones"
-
-#: src/glade/sensor-edit.glade:752
-msgid "Application Indicator"
-msgstr "Indicador de aplicación"
-
-#: src/graph.c:482
+#: src/graph.c:389
 msgid "No graphs enabled"
-msgstr ""
+msgstr "No hay gráficos activados"
 
-#: src/lib/amd.c:182
+#: src/lib/amd.c:183
 msgid "AMD: cannot found ADL library."
 msgstr "AMD: no se ha encontrado la librería ADL"
 
-#: src/lib/amd.c:209
+#: src/lib/amd.c:210
 msgid "AMD: missing ADL's API."
 msgstr "AMD: ADL's API perdidos"
 
-#: src/lib/amd.c:219
+#: src/lib/amd.c:220
 msgid "AMD: failed to initialize ADL."
 msgstr "AMD: error al iniciar ADL"
 
-#: src/lib/amd.c:225
+#: src/lib/amd.c:226
 msgid "AMD: cannot get the number of adapters."
 msgstr "AMD: imposible listar el número de adaptadores"
 
-#: src/lib/amd.c:264
+#: src/lib/amd.c:265
 #, c-format
 msgid "Number of AMD/ATI adapters: %d"
 msgstr "Numero de adaptadores AMD/ATI: %d"
 
-#: src/lib/amd.c:265
+#: src/lib/amd.c:266
 #, c-format
 msgid "Number of active AMD/ATI adapters: %d"
 msgstr "Numero de adaptadores AMD/ATI: %d"
 
-#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:123
+#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:135 src/lib/pudisks2.c:178
+#: src/lib/pudisks2.c:179
 msgid "Disk"
-msgstr ""
+msgstr "Disco"
 
-#: src/lib/hdd_atasmart.c:166
+#: src/lib/hdd_atasmart.c:168
 #, c-format
 msgid "%s: sk_disk_open() failure: %s."
 msgstr "%s: sk_disk_open() Error: %s"
 
-#: src/lib/hdd_hddtemp.c:60
+#: src/lib/hdd_hddtemp.c:58
 #, c-format
 msgid "%s: failed to open socket."
 msgstr "%s: fallo al desplegar el conector"
@@ -475,160 +83,181 @@ msgstr "%s: fallo al desplegar el conector"
 msgid "%s: failed to open connection."
 msgstr "%s: fallo al establecer conexión"
 
-#: src/lib/hdd_hddtemp.c:191 src/lib/hdd_hddtemp.c:275
+#: src/lib/hdd_hddtemp.c:80 src/lib/hdd_hddtemp.c:200
+#, c-format
+msgid "%s: memory allocation failed."
+msgstr "%s: fallo de asignación de memoria."
+
+#: src/lib/hdd_hddtemp.c:186
+#, c-format
+msgid "%s: invalid temperature value."
+msgstr "%s: valor de temperatura inválido."
+
+#: src/lib/hdd_hddtemp.c:219 src/lib/hdd_hddtemp.c:314
 #, c-format
 msgid "%s: wrong string: %s."
 msgstr "%s: argumento erróneo:%s."
 
-#: src/lib/lmsensor.c:84
+#: src/lib/lmsensor.c:86
 #, c-format
 msgid "%s: Cannot get value of subfeature %s: %s."
 msgstr "%s: imposible obtener el valor de subcaracterística %s:%s"
 
-#: src/lib/lmsensor.c:179
+#: src/lib/lmsensor.c:183
 #, c-format
 msgid "%s: Wrong feature type."
-msgstr ""
+msgstr "%s: Tipo de característica incorrecta."
 
-#: src/lib/lmsensor.c:208
+#: src/lib/lmsensor.c:207
 msgid "Intel CPU"
-msgstr ""
+msgstr "CPU Intel"
 
-#: src/lib/lmsensor.c:212
+#: src/lib/lmsensor.c:209
 msgid "AMD CPU"
-msgstr ""
+msgstr "CPU AMD"
 
-#: src/lib/lmsensor.c:214
+#: src/lib/lmsensor.c:211
 msgid "NVIDIA GPU"
-msgstr ""
+msgstr "GPU NVIDIA"
 
-#: src/lib/lmsensor.c:216
+#: src/lib/lmsensor.c:213
 msgid "VIA CPU"
-msgstr ""
+msgstr "CPU VIA"
 
-#: src/lib/lmsensor.c:218
+#: src/lib/lmsensor.c:215
 msgid "ACPI"
-msgstr ""
+msgstr "ACPI"
 
-#: src/lib/lmsensor.c:262
+#: src/lib/lmsensor.c:260
 #, c-format
 msgid "%s: initialization failure: %s."
 msgstr "%s: Fallo de inicialización:%s."
 
-#: src/lib/pgtop2.c:38
+#: src/lib/nvidia.c:71
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: Nombre de producto NVIDIA desconocido para la GPU %d"
+
+#: src/lib/nvidia.c:76
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: Error al obtener el nombre del producto NVIDIA para la GPU %d"
+
+#: src/lib/nvidia.c:245
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: Error al obtener la medida de tipo %x para la GPU NVIDIA %d"
+
+#: src/lib/nvidia.c:343
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: Imposible establecer conexión con el servidor X11."
+
+#: src/lib/nvidia.c:351
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: Error al obtener la información de NVIDIA"
+
+#: src/lib/nvidia.c:422
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Error al obtener el número de ventiladores."
+
+#: src/lib/pgtop2.c:35
 msgid "CPU usage"
-msgstr ""
+msgstr "Uso de CPU"
 
-#: src/lib/pgtop2.c:41
+#: src/lib/pgtop2.c:38
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
-#: src/lib/pgtop2.c:60
+#: src/lib/pgtop2.c:57
 msgid "free memory"
-msgstr ""
+msgstr "memoria libre"
 
-#: src/lib/pgtop2.c:61
+#: src/lib/pgtop2.c:58
 msgid "memory"
-msgstr ""
+msgstr "memoria"
 
 #: src/lib/plog.c:44
 #, c-format
 msgid "Cannot open log file: %s"
 msgstr "Imposible abrir el archivo de registro: %s"
 
-#: src/lib/nvidia.c:69
-#, fuzzy, c-format
-msgid "%s: Unknown NVIDIA product name for GPU %d"
-msgstr "Error al obtener la información de NVIDIA"
-
-#: src/lib/nvidia.c:74
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
-msgstr "Error al obtener la información de NVIDIA"
-
-#: src/lib/nvidia.c:243
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
-msgstr "Error al obtener la información de NVIDIA"
-
-#: src/lib/nvidia.c:341
-#, c-format
-msgid "%s: Cannot open connection to X11 server."
-msgstr "%s: Imposible establecer conexión con el servidor X11."
-
-#: src/lib/nvidia.c:349
-#, c-format
-msgid "%s: Failed to retrieve NVIDIA information."
-msgstr "%s: Error al obtener la información de NVIDIA"
-
-#: src/lib/nvidia.c:420
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve number of fans."
-msgstr "Error al obtener la información de NVIDIA"
-
-#: src/lib/psensor.c:571 tests/test_psensor_type_to_unit_str.c:62
+#: src/lib/psensor.c:84
 msgid "RPM"
 msgstr "RPM"
 
-#: src/lib/psensor.c:576
+#: src/lib/psensor.c:87
 msgid "%"
 msgstr "%"
 
-#: src/lib/slog.c:76
+#: src/lib/psensor.c:89 src/ui_notify.c:77 src/glade/psensorfork-edit.glade:183
+#: src/glade/psensorfork-edit.glade:220 src/glade/psensorfork-edit.glade:276
+#: src/glade/psensorfork-edit.glade:575 src/glade/psensorfork-edit.glade:630
+msgid "N/A"
+msgstr "No disponible"
+
+#: src/lib/pudisks2.c:58 src/ui_notify.c:47
+msgid "gettimeofday failed."
+msgstr "Error en la adquisición del horario."
+
+#: src/lib/pudisks2.c:123
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: no se puede obtener el cliente udisks2"
+
+#: src/lib/slog.c:71
 msgid "HOME variable not set."
 msgstr "La variable HOME no ha sido definida"
 
-#: src/lib/slog.c:83
-msgid "Sensor log file already open."
+#: src/lib/slog.c:79
+msgid "Sensor log s_file already open."
 msgstr "Ya existe un registro de sensores abierto"
 
-#: src/lib/slog.c:92
+#: src/lib/slog.c:90
+msgid "Memory allocation failed."
+msgstr "Error al asignar memoria."
+
+#: src/lib/slog.c:99
+msgid "Failed to get default path."
+msgstr "Error al obtener la ruta por defecto."
+
+#: src/lib/slog.c:107
 #, c-format
-msgid "Cannot open sensor log file: %s."
+msgid "Cannot open sensor log s_file: %s."
 msgstr "No se puede abrir el archivo de registro: %s."
 
-#: src/lib/slog.c:123
-msgid "Sensor log file not open."
+#: src/lib/slog.c:139
+msgid "Sensor log s_file not open."
 msgstr "No se abrió el archivo de registro."
 
-#: src/lib/slog.c:180
+#: src/lib/slog.c:217
 msgid "Sensor log not open, cannot close."
 msgstr "¡No existe archivo que cerrar!"
 
-#: src/main.c:64 src/server/server.c:88
-#, c-format
-msgid ""
-"Copyright (C) %s jeanfi@gmail.com\n"
-"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
-"licenses/gpl-2.0.html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
-"Copyright (C) %s jeanfi@gmail.com\n"
-"Licencia GPLv2: GNU GPL versión 2 o posterior <http://www.gnu.org/licenses/"
-"old-licenses/gpl-2.0.html>\n"
-"Este programa es software libre: su modificación y difusión está aprobada y "
-"apoyada por el autor. \n"
-"No existe NINGUNA GARANTÍA hasta donde la ley lo permita.\n"
+#: src/main.c:72 src/glade/psensorfork-pref.glade:33
+msgid "Bottom"
+msgstr "Abajo"
 
-#: src/main.c:75 src/server/server.c:98
+#: src/main.c:77 src/server/server.c:99
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "Uso: %s [OPTION]...\n"
 
-#: src/main.c:77
+#: src/main.c:79
 msgid ""
-"Psensor is a GTK+ application for monitoring hardware sensors, including "
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
 "temperatures and fan speeds."
 msgstr ""
-"Psensor es un programa GTK+ que muestra datos de temperatura y ventiladores "
-"a través de los sensores de su hardware."
+"psensorfork es un programa GTK+ que muestra datos de temperatura y "
+"ventiladores a través de los sensores de su hardware."
 
-#: src/main.c:81
+#: src/main.c:83
 msgid "Options:"
 msgstr "Opciones"
 
-#: src/main.c:82
+#: src/main.c:84
 msgid ""
 "  -h, --help          display this help and exit\n"
 "  -v, --version       display version information and exit"
@@ -636,7 +265,7 @@ msgstr ""
 "  -h, --help         Muestra esta ayuda. \n"
 "  -v, --versión       Muestra información sobre la versión."
 
-#: src/main.c:88
+#: src/main.c:90
 msgid ""
 "  -u, --url=URL       the URL of the psensor-server,\n"
 "                      example: http://hostname:3131"
@@ -644,87 +273,94 @@ msgstr ""
 "  -u, --url=URL       La URL del servidor psensor,\n"
 "                      ejemplo: http://hostname:3131"
 
-#: src/main.c:91
-msgid "  -n, --new-instance  force the creation of a new Psensor application"
-msgstr "  -n, --new-instance  Fuerza el inicio de otro Psensor paralelo"
+#: src/main.c:93
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorfork application"
+msgstr "  -n, --new-instance  Fuerza el inicio de otro psensorfork paralelo"
 
-#: src/main.c:94
+#: src/main.c:96
 msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
 msgstr ""
 "  -d, --debug=NIVEL   Establece el nivel de depuración con un valor entre 0 "
 "y 3"
 
-#: src/main.c:99 src/server/server.c:121
+#: src/main.c:101 src/server/server.c:122
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr "Comunicar fallos: %s\n"
 
-#: src/main.c:101 src/server/server.c:123
+#: src/main.c:103 src/server/server.c:124
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "%s Página Oficial: <%s>\n"
 
-#: src/main.c:460
-msgid "Psensor has not been compiled with remote sensor support."
-msgstr "Psensor no ha sido compilado con soporte para sensores remotos."
+#: src/main.c:519
+msgid "psensorfork has not been compiled with remote sensor support."
+msgstr "psensorfork no ha sido compilado con soporte para sensores remotos."
 
-#: src/main.c:556
+#: src/main.c:635
+#, c-format
+msgid "Debug level must be integer between 0 and 3.\n"
+msgstr "El nivel de depuración debe ser un entero entre 0 y 3.\n"
+
+#: src/main.c:639
 msgid "Enables debug mode."
 msgstr "Activa el modo de depuración"
 
-#: src/main.c:569 src/server/server.c:424
+#: src/main.c:663 src/server/server.c:447
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr "Introducir `%s --ayuda' para obtener más información\n"
 
-#: src/main.c:585
-msgid "A Psensor instance already exists."
-msgstr "Ya existe un Psensor en ejecución."
+#: src/main.c:708
+msgid "A psensorfork instance already exists."
+msgstr "Ya existe un psensorfork en ejecución."
 
-#: src/main.c:632
-#, fuzzy
-msgid "Failed to create thread for monitoring sensors"
-msgstr "Fallo al crear el servidor Web"
+#: src/main.c:791
+#, c-format
+msgid "Failed to create thread for monitoring sensors: %s"
+msgstr "Error al crear el hilo para supervisar los sensores: %s"
 
-#: src/rsensor.c:59
+#: src/rsensor.c:61
 #, c-format
 msgid "%s: Not enough memory for CURL data"
-msgstr ""
+msgstr "%s: No hay suficiente memoria para los datos CURL"
 
-#: src/rsensor.c:117
-#, fuzzy, c-format
+#: src/rsensor.c:119
+#, c-format
 msgid "%s: Fail to connect to: %s"
-msgstr "Error al conectar a:%s"
+msgstr "%s: Error al conectar a: %s"
 
-#: src/rsensor.c:146
-#, fuzzy, c-format
+#: src/rsensor.c:148
+#, c-format
 msgid "%s: Invalid content: %s"
-msgstr "Contenido no válido:%s"
+msgstr "%s: Contenido no válido: %s"
 
-#: src/rsensor.c:187
-#, fuzzy, c-format
+#: src/rsensor.c:189
+#, c-format
 msgid "%s: Invalid JSON: %s"
-msgstr "JSON no válido:%s"
+msgstr "%s: JSON no válido: %s"
 
-#: src/server/server.c:58
+#: src/server/server.c:59
 msgid "<html><body><p>Server stop requested</p></body></html>"
 msgstr "<html><body><p>El servidor solicitó detenerse</p></body></html>"
 
-#: src/server/server.c:64
+#: src/server/server.c:65
 msgid ""
 "<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
 msgstr ""
 "<html><body><p>Página no encontrada- Ir a <a href='/'>Página Principal</a></"
 "p></body>"
 
-#: src/server/server.c:100
+#: src/server/server.c:101
 msgid ""
-"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+"psensorfork-server is an HTTP server for monitoring hardware sensors "
+"remotely."
 msgstr ""
 "psensor-server es un servidor HTTP para obtener información de los sensores "
 "de forma remota."
 
-#: src/server/server.c:105
+#: src/server/server.c:106
 msgid ""
 "  -h, --help\t\tdisplay this help and exit\n"
 "  -v, --version\t\tdisplay version information and exit"
@@ -732,7 +368,7 @@ msgstr ""
 "  -h, --help\t\tMuestra esta ayuda.\n"
 "  -v, --version\t\tMuestra la versión."
 
-#: src/server/server.c:109
+#: src/server/server.c:110
 msgid ""
 "  -p,--port=PORT\twebserver port\n"
 "  -w,--wdir=DIR\t\tdirectory containing webserver pages"
@@ -740,155 +376,533 @@ msgstr ""
 "  -p,--port=PORT\tPuerto del servidor web. \n"
 "  -w,--wdir=DIR\t\tDirectorio de servidores web."
 
-#: src/server/server.c:113
+#: src/server/server.c:114
 msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
 msgstr ""
 "  -d, --debug=NIVEL     Establece el nivel de depuración con un número de 0 "
 "a 3"
 
-#: src/server/server.c:115
+#: src/server/server.c:116
 msgid "  -l, --log-file=PATH   set the log file to PATH"
 msgstr "  -l, --log-file=PATH   establece el archivo de registro en PATH"
 
-#: src/server/server.c:116
+#: src/server/server.c:117
 msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
 msgstr "  --sensor-log-file=PATH establecer el archivo de registro en PATH"
 
-#: src/server/server.c:117
+#: src/server/server.c:118
 msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
 msgstr "  --sensor-log-interval=S registrar sensores cada S (seconds)"
 
-#: src/server/server.c:264
+#: src/server/server.c:278
 #, c-format
 msgid "Resource access refused %s real path is %s"
-msgstr ""
+msgstr "Acceso al recurso denegado %s la ruta real es %s"
 
-#: src/server/server.c:271
-#, fuzzy, c-format
+#: src/server/server.c:287
+#, c-format
 msgid "Cannot get real path of %s"
-msgstr "Imposible abrir el archivo de registro: %s"
+msgstr "No se puede obtener la ruta real de %s"
 
-#: src/server/server.c:341
+#: src/server/server.c:361
 #, c-format
 msgid "HTTP Request: %s"
 msgstr "Petición HTTP:%s"
 
-#: src/server/server.c:404
+#: src/server/server.c:426
 #, c-format
 msgid "Enables debug mode: %d"
 msgstr "Activa el modo de depuración:%d"
 
-#: src/server/server.c:433
+#: src/server/server.c:458
 #, c-format
 msgid "Webserver directory does not exist.\n"
-msgstr ""
+msgstr "El directorio del servidor web no existe.\n"
 
-#: src/server/server.c:454
+#: src/server/server.c:479
 msgid "No sensors detected."
 msgstr "No se han detectado sensores."
 
-#: src/server/server.c:461
+#: src/server/server.c:490
 msgid "Failed to create Web server."
 msgstr "Fallo al crear el servidor Web"
 
-#: src/server/server.c:465
+#: src/server/server.c:494
 #, c-format
 msgid "Web server started on port: %d"
 msgstr "Servidor web iniciado en el puerto:%d"
 
-#: src/server/server.c:466
+#: src/server/server.c:495
 #, c-format
 msgid "WWW directory: %s"
 msgstr "directorio WWW:%s"
 
-#: src/server/server.c:467
+#: src/server/server.c:496
 #, c-format
 msgid "URL: http://localhost:%d"
 msgstr "URL: http://localhost:%d"
 
-#: src/server/server.c:477
+#: src/server/server.c:507
 msgid "Failed to activate logging of sensors."
 msgstr "Error al activar el registro de sensores"
 
-#: src/ui.c:325
-#, fuzzy
+#: src/ui.c:296
 msgid ""
-"Psensor-Fork is a maintained GTK application for monitoring hardware "
-"sensors, based on the original psensor by Jean-François Wauthy."
+"psensorfork is a maintained GTK application for monitoring hardware sensors, "
+"based on the original psensor by Jean-François Wauthy."
 msgstr ""
-"Psensor es un programa GTK+ que muestra datos de temperatura y ventiladores "
-"a través de los sensores de su hardware."
+"psensorforkes un programa GTK+ que muestra datos de temperatura y "
+"ventiladores a través de los sensores de su hardware."
 
-#: src/ui.c:327
-msgid ""
-"Copyright (C) 2010-2016 Jean-François Wauthy\n"
-"Copyright (C) 2024-2026 Lê Hoài Thanh"
-msgstr ""
+#: src/ui.c:304
+msgid "About psensorfork"
+msgstr "Sobre psensorfork"
 
-#: src/ui.c:334
-#, fuzzy
-msgid "About Psensor-Fork"
-msgstr "Sobre Psensor"
-
-#: src/ui.c:335
+#: src/ui.c:305
 msgid "translator-credits"
 msgstr ""
-"Launchpad Contributions:\n"
+"Créditos de traducciónLaunchpad Contributions:\n"
 "  Adolfo Jayme https://launchpad.net/~fitojb\n"
 "  Eduardo Alberto Calvo https://launchpad.net/~edu5800\n"
 "  Javier https://launchpad.net/~buik8roadmaster\n"
 "  Jean-Philippe Orsini https://launchpad.net/~jfi"
 
-#: src/ui.c:338
+#: src/ui.c:308
 msgid "Project Page & Issue Tracker"
-msgstr ""
+msgstr "Página del proyecto y Seguimiento de problemas"
 
-#: src/ui.c:493
-msgid "Failed to load Psensor icon."
-msgstr "Error al cargar el icono de Psensor"
+#: src/ui.c:451
+msgid "Failed to load psensorfork icon."
+msgstr "Error al cargar el icono de psensorfork"
 
-#: src/ui_sensorlist.c:251
-msgid "Hide"
-msgstr ""
-
-#: src/ui_sensorlist.c:305
-#, fuzzy
-msgid "Select sensor color"
-msgstr "Seleccionar el color del primer plano"
-
-#: src/ui_appindicator.c:165
-#, fuzzy, c-format
+#: src/ui_appindicator.c:154
+#, c-format
 msgid "Failed to load glade file %s: %s"
-msgstr "Error al activar el registro de sensores"
+msgstr "Error al cargar el archivo glade %s: %s"
 
-#: src/ui_notify.c:52
-msgid "gettimeofday failed."
-msgstr "Error en la adquisición del horario."
-
-#: src/ui_notify.c:83
+#: src/ui_notify.c:73
 msgid "Temperature alert"
 msgstr "Alarma por temperatura."
 
-#: src/ui_notify.c:85
-#, fuzzy
+#: src/ui_notify.c:75
 msgid "Fan speed alert"
-msgstr "Alarma por parada de ventilador."
+msgstr "Alerta de velocidad del ventilador"
 
-#: src/ui_sensorpref.c:288 src/ui_sensorpref.c:294 src/ui_sensorpref.c:302
+#: src/ui_sensorlist.c:252
+msgid "Hide"
+msgstr "Ocultar"
+
+#: src/ui_sensorlist.c:268 src/glade/psensorfork-appindicator.glade:10
+#: src/glade/psensorfork-appindicator.glade:11
+#: src/glade/psensorfork-appindicator.glade:20 src/glade/psensorfork.glade:10
+msgid "Preferences"
+msgstr "Ajustes"
+
+#: src/ui_sensorlist.c:308
+msgid "Select sensor color"
+msgstr "Seleccionar el color del primer plano"
+
+#: src/ui_sensorpref.c:259 src/ui_sensorpref.c:266 src/ui_sensorpref.c:274
+#, c-format
 msgid "Unknown"
 msgstr "Desconocido"
 
-#~ msgid "Psensor is a GTK+ application for monitoring hardware sensors"
+#: src/glade/psensorfork-appindicator.glade:6 src/glade/psensorfork.glade:6
+msgid "About"
+msgstr "Acerca de"
+
+#: src/glade/psensorfork-appindicator.glade:15
+#: src/glade/psensorfork-appindicator.glade:16
+#: src/glade/psensorfork-appindicator.glade:28 src/glade/psensorfork.glade:18
+msgid "Sensor Preferences"
+msgstr "Ajustes de los Sensores"
+
+#: src/glade/psensorfork-appindicator.glade:24 src/glade/psensorfork.glade:14
+msgid "Quit"
+msgstr "Salir"
+
+#: src/glade/psensorfork-appindicator.glade:84
+msgid "Show"
+msgstr "Mostrar"
+
+#: src/glade/psensorfork-edit.glade:29
+msgid "Edit Sensor Preferences"
+msgstr "Editar Ajustes Sensores"
+
+#: src/glade/psensorfork-edit.glade:97
+msgid "Name"
+msgstr "Nombre"
+
+#: src/glade/psensorfork-edit.glade:164
+msgid "Type:"
+msgstr "Tipo:"
+
+#: src/glade/psensorfork-edit.glade:202
+msgid "Chip:"
+msgstr "Chip:"
+
+#: src/glade/psensorfork-edit.glade:239
+msgid "Name:"
+msgstr "Nombre:"
+
+#: src/glade/psensorfork-edit.glade:258
+msgid "Id:"
+msgstr "Identificativo:"
+
+#: src/glade/psensorfork-edit.glade:296
+msgid "Min:"
+msgstr "Mín:"
+
+#: src/glade/psensorfork-edit.glade:315
+msgid "Max:"
+msgstr "Máx:"
+
+#: src/glade/psensorfork-edit.glade:333 src/glade/psensorfork-edit.glade:351
+msgid "label"
+msgstr "etiqueta"
+
+#: src/glade/psensorfork-edit.glade:370
+msgid "Details"
+msgstr "Detalles"
+
+#: src/glade/psensorfork-edit.glade:388
+msgid "Draw sensor curve"
+msgstr "Representar el sensor en la gráfica"
+
+#: src/glade/psensorfork-edit.glade:417
+msgid "Color:"
+msgstr "Color:"
+
+#: src/glade/psensorfork-edit.glade:448
+msgid "Display sensor in the list of sensors"
+msgstr "Mostrar sensor en la lista de sensores"
+
+#: src/glade/psensorfork-edit.glade:480 src/glade/psensorfork-pref.glade:753
+#: src/glade/psensorfork.glade:281
+msgid "Graph"
+msgstr "Gráfica"
+
+#: src/glade/psensorfork-edit.glade:499
+msgid "Activate desktop notifications"
+msgstr "Activar notificaciones en el escritorio"
+
+#: src/glade/psensorfork-edit.glade:528
+msgid "High threshold:"
+msgstr "Límite superior"
+
+#: src/glade/psensorfork-edit.glade:550
+msgid "0"
+msgstr "0"
+
+#: src/glade/psensorfork-edit.glade:604
+msgid "-1"
+msgstr "-1"
+
+#: src/glade/psensorfork-edit.glade:656
+msgid "Low threshold:"
+msgstr "Límite inferior"
+
+#: src/glade/psensorfork-edit.glade:678
+msgid "Alarm"
+msgstr "Alarma"
+
+#: src/glade/psensorfork-edit.glade:697
+msgid "Display sensor in the menu"
+msgstr "Mostrar sensor en el menú de aplicaciones"
+
+#: src/glade/psensorfork-edit.glade:701 src/glade/psensorfork-edit.glade:723
+msgid "psensorforkhas not been build with AppIndicator support"
+msgstr "psensorfork no ha sido compilado con soporte para AppIndicator."
+
+#: src/glade/psensorfork-edit.glade:719
+msgid "Display sensor in the label (experimental)"
+msgstr "Mostrar sensor en la etiqueta (experimental)"
+
+#: src/glade/psensorfork-edit.glade:752
+msgid "Application Indicator"
+msgstr "Indicador de aplicación"
+
+#: src/glade/psensorfork-pref.glade:24
+msgctxt "psensor"
+msgid "Right"
+msgstr "Derecha"
+
+#: src/glade/psensorfork-pref.glade:27
+msgid "Left"
+msgstr "Izquierda"
+
+#: src/glade/psensorfork-pref.glade:30
+msgid "Top"
+msgstr "Arriba"
+
+#: src/glade/psensorfork-pref.glade:60
+msgid "Edit Preferences"
+msgstr "Editar Ajustes"
+
+#: src/glade/psensorfork-pref.glade:126
+msgid "Hide window decoration"
+msgstr "Ocultar el marco de la ventana"
+
+#: src/glade/psensorfork-pref.glade:146
+msgid "Keep window below"
+msgstr "Mantener debajo del resto de ventanas"
+
+#: src/glade/psensorfork-pref.glade:166
+msgid "Enable menu"
+msgstr "Activar menú"
+
+#: src/glade/psensorfork-pref.glade:186
+msgid "Enable Unity Launcher counter"
+msgstr "Inicio retardado al abrir sesión"
+
+#: src/glade/psensorfork-pref.glade:190
+msgid "psensorforkhas not been build with Unity Launcher support"
+msgstr "psensorfork no ha sido compilado con soporte para Unity Launcher."
+
+#: src/glade/psensorfork-pref.glade:215
+msgid "Celsius"
+msgstr "Celsius"
+
+#: src/glade/psensorfork-pref.glade:216
+msgid "Fahrenheit"
+msgstr "Fahrenheit"
+
+#: src/glade/psensorfork-pref.glade:258
+msgid "Temperature unit:"
+msgstr "Unidad de temperatura"
+
+#: src/glade/psensorfork-pref.glade:275
+msgid "Position of sensors table:"
+msgstr "Ubicación de los valores"
+
+#: src/glade/psensorfork-pref.glade:292
+msgid "Interface"
+msgstr "Interfaz"
+
+#: src/glade/psensorfork-pref.glade:308
+msgid "Launch on session startup"
+msgstr "Iniciar al abrir sesión"
+
+#: src/glade/psensorfork-pref.glade:327
+msgid "Hide window on startup"
+msgstr "Ocultar la ventana de gráficas al iniciar sesión."
+
+#: src/glade/psensorfork-pref.glade:345
+msgid "Restore window position and size"
+msgstr "Restaurar tamaño y posición de la ventana"
+
+#: src/glade/psensorfork-pref.glade:374
+msgid "Startup"
+msgstr "Inicio"
+
+#: src/glade/psensorfork-pref.glade:416
+msgid "Foreground:"
+msgstr "Escalas y cuadrícula"
+
+#: src/glade/psensorfork-pref.glade:432
+msgid "Background:"
+msgstr "Fondo de gráfica"
+
+#: src/glade/psensorfork-pref.glade:464
+msgid "Background opacity:"
+msgstr "Opacidad del fondo:"
+
+#: src/glade/psensorfork-pref.glade:480
+msgid "Colors"
+msgstr "Colores"
+
+#: src/glade/psensorfork-pref.glade:500
+msgid "Monitoring duration:"
+msgstr "Intervalo de la gráfica"
+
+#: src/glade/psensorfork-pref.glade:516
+msgid "Update interval:"
+msgstr "Intervalo de actualización:"
+
+#: src/glade/psensorfork-pref.glade:532
+msgid "Measures"
+msgstr "Medidas"
+
+#: src/glade/psensorfork-pref.glade:558
+msgid "<i>Min</i>"
+msgstr "<i>Mín</i>"
+
+#: src/glade/psensorfork-pref.glade:585
+msgid "<i>Max</i>"
+msgstr "<i>Máx</i>"
+
+#: src/glade/psensorfork-pref.glade:636 src/glade/psensorfork-pref.glade:813
+msgid "second(s)"
+msgstr "segundo(s)"
+
+#: src/glade/psensorfork-pref.glade:686
+msgid "minute(s)"
+msgstr "minuto(s)"
+
+#: src/glade/psensorfork-pref.glade:702
+msgid "Smooth curves"
+msgstr "Suavizar curvas"
+
+#: src/glade/psensorfork-pref.glade:728
+msgid "Curves"
+msgstr "Curvas"
+
+#: src/glade/psensorfork-pref.glade:780
+msgid "Measure update interval:"
+msgstr "Medir sensores cada:"
+
+#: src/glade/psensorfork-pref.glade:822
+msgid "Enable sensors logging"
+msgstr "Activar registro de sensores"
+
+#: src/glade/psensorfork-pref.glade:866
+msgid "Sensors logging interval:"
+msgstr "Intervalo de registro de sensores:"
+
+#: src/glade/psensorfork-pref.glade:881
+msgid "seconds(s)"
+msgstr "segundo(s)"
+
+#: src/glade/psensorfork-pref.glade:896
+msgid "Script executed when an alarm is raised:"
+msgstr "Script ejecutado cuando se genera una alarma:"
+
+#: src/glade/psensorfork-pref.glade:934
+msgid "Sensors"
+msgstr "Sensores"
+
+#: src/glade/psensorfork-pref.glade:952
+msgid "Enable support of lm-sensors"
+msgstr "Activar soporte de lm-sensors"
+
+#: src/glade/psensorfork-pref.glade:970
+msgid "Enable support of NVCtrl (NVidia)"
+msgstr "Activar soporte de NVCtrl (NVidia)"
+
+#: src/glade/psensorfork-pref.glade:974
+msgid "psensorforkhas not been build with NVCtrl support"
+msgstr "psensorfork no ha sido compilado con soporte para NVCtrl."
+
+#: src/glade/psensorfork-pref.glade:989
+msgid "Enable support of ATI ADL"
+msgstr "Activar soporte de ATI ADL"
+
+#: src/glade/psensorfork-pref.glade:993
+msgid "psensorforkhas not been build with ATI ADL support"
+msgstr "psensorfork no ha sido compilado con soporte para ATI ADL."
+
+#: src/glade/psensorfork-pref.glade:1008
+msgid "Enable support of gtop2"
+msgstr "Activar soporte de gtop2"
+
+#: src/glade/psensorfork-pref.glade:1012
+msgid "psensorforkhas not been build with gtop2 support"
+msgstr "psensorfork no ha sido compilado con soporte para gtop2."
+
+#: src/glade/psensorfork-pref.glade:1027
+msgid "Enable support of hddtemp daemon"
+msgstr "Activar soporte del daemon hddtemp"
+
+#: src/glade/psensorfork-pref.glade:1045
+msgid "Enable support of libatasmart"
+msgstr "Activar soporte de libatasmart"
+
+#: src/glade/psensorfork-pref.glade:1049
+msgid "psensorforkhas not been build with libatasmart support"
+msgstr "psensorfork no ha sido compilado con soporte para libatasmart."
+
+#: src/glade/psensorfork-pref.glade:1064
+msgid "Enable support of udisks2"
+msgstr "Activar soporte de udisks2"
+
+#: src/glade/psensorfork-pref.glade:1068
+msgid "psensorforkhas not been build with udisks2 support"
+msgstr "psensorfork no ha sido compilado con soporte para udisks2."
+
+#: src/glade/psensorfork-pref.glade:1090
+msgid "The changes are applied after the restart of psensor."
+msgstr "Los cambios se aplican después de reiniciar psensor."
+
+#: src/glade/psensorfork-pref.glade:1110
+msgid "Hard disk drive"
+msgstr "Disco duro"
+
+#: src/glade/psensorfork-pref.glade:1131
+msgid "CPU and memory usage"
+msgstr "Uso de CPU y memoria"
+
+#: src/glade/psensorfork-pref.glade:1152
+msgid "GPU with proprietary driver"
+msgstr "GPU con controlador propietario"
+
+#: src/glade/psensorfork-pref.glade:1173
+msgid "Motherboard, CPU and GPU"
+msgstr "Placa base, CPU y GPU"
+
+#: src/glade/psensorfork-pref.glade:1194
+msgid "Providers"
+msgstr "Proveedores"
+
+#: src/glade/psensorfork.glade:99
+msgid "psensorfork - Temperature Monitor"
+msgstr "psensorfork- Monitor de temperatura"
+
+#: src/glade/psensorfork.glade:114
+msgid "_Psensor"
+msgstr "_Psensor"
+
+#: src/glade/psensorfork.glade:161
+msgid "_Help"
+msgstr "_Ayuda"
+
+#: src/glade/psensorfork.glade:226
+msgid "Sensor"
+msgstr "Sensor"
+
+#: src/glade/psensorfork.glade:237
+msgid "Value"
+msgstr "Valor"
+
+#: src/glade/psensorfork.glade:248
+msgid "Min"
+msgstr "Mín"
+
+#: src/glade/psensorfork.glade:259
+msgid "Max"
+msgstr "Máx"
+
+#: src/glade/psensorfork.glade:270
+msgid "Color"
+msgstr "Color"
+
+#~ msgid "psensorfork"
+#~ msgstr "psensorfork"
+
+#, c-format
+#~ msgid ""
+#~ "Copyright (C) %s jeanfi@gmail.com\n"
+#~ "License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/"
+#~ "old-licenses/gpl-2.0.html>\n"
+#~ "This is free software: you are free to change and redistribute it.\n"
+#~ "There is NO WARRANTY, to the extent permitted by law.\n"
 #~ msgstr ""
-#~ "Psensor es una aplicación GTK+ que recoge y muestra información de los "
+#~ "Copyright (C) %s jeanfi@gmail.com\n"
+#~ "Licencia GPLv2: GNU GPL versión 2 o posterior <http://www.gnu.org/"
+#~ "licenses/old-licenses/gpl-2.0.html>\n"
+#~ "Este programa es software libre: su modificación y difusión está aprobada "
+#~ "y apoyada por el autor. \n"
+#~ "No existe NINGUNA GARANTÍA hasta donde la ley lo permita.\n"
+
+#~ msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+#~ msgstr ""
+#~ "psensorforkes una aplicación GTK+ que recoge y muestra información de los "
 #~ "sensores del hardware."
 
-#, fuzzy
 #~ msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
 #~ msgstr "Copyright(c) 2010-2014 jeanfi@gmail.com"
 
-#~ msgid "Psensor Homepage"
-#~ msgstr "Web de Psensor"
+#~ msgid "psensorforkHomepage"
+#~ msgstr "Web de psensorfork"
 
 #~ msgid "lmsensor: lmsensor_psensor_create failure: wrong feature type."
 #~ msgstr ""

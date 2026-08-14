@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: psensor\n"
+"Project-Id-Version: psensorfork\n"
 "Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
-"POT-Creation-Date: 2025-12-05 09:31+0000\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
 "PO-Revision-Date: 2014-09-20 11:27+0000\n"
 "Last-Translator: Jean-Philippe Orsini <Unknown>\n"
 "Language-Team: Turkish <tr@li.org>\n"
@@ -18,454 +18,62 @@ msgstr ""
 "X-Launchpad-Export-Date: 2014-09-21 08:56+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 
-#: src/cfg.c:528
-#, fuzzy, c-format
+#: src/cfg.c:561
+#, c-format
 msgid "Failed to create the directory %s: %s"
-msgstr "Web sunucusu oluşturulamadı."
+msgstr "Dizin oluşturulamadı %s: %s"
 
-#: src/cfg.c:575
-#, fuzzy, c-format
+#: src/cfg.c:603
+#, c-format
 msgid "Failed to load configuration file %s: %s"
-msgstr "Algılayıcıların günlük kaydı etkinleştirilemedi."
+msgstr "Yapılandırma dosyası yüklenemedi %s: %s"
 
-#: src/cfg.c:600
-#, fuzzy, c-format
+#: src/cfg.c:624
+#, c-format
 msgid "Failed to save configuration file %s."
-msgstr "Algılayıcıların günlük kaydı etkinleştirilemedi."
+msgstr "Yapılandırma dosyası kaydedilemedi %s."
 
-#: src/glade/psensor.glade:6 src/glade/psensor-appindicator.glade:6
-msgid "About"
-msgstr "Hakkında"
-
-#: src/glade/psensor.glade:10 src/glade/psensor-appindicator.glade:10
-#: src/glade/psensor-appindicator.glade:11
-#: src/glade/psensor-appindicator.glade:20 src/ui_sensorlist.c:267
-msgid "Preferences"
-msgstr "Tercihler"
-
-#: src/glade/psensor.glade:14 src/glade/psensor-appindicator.glade:24
-msgid "Quit"
-msgstr "Çıkış"
-
-#: src/glade/psensor.glade:18 src/glade/psensor-appindicator.glade:15
-#: src/glade/psensor-appindicator.glade:16
-#: src/glade/psensor-appindicator.glade:28
-msgid "Sensor Preferences"
-msgstr "Algılayıcı Tercihleri"
-
-#: src/glade/psensor.glade:99
-msgid "Psensor-fork - Temperature Monitor"
-msgstr "Psensor - Sıcaklık Gözlemleyici"
-
-#: src/glade/psensor.glade:114
-msgid "_Psensor"
-msgstr "_Psensor"
-
-#: src/glade/psensor.glade:161
-msgid "_Help"
-msgstr "_Yardım"
-
-#: src/glade/psensor.glade:226
-msgid "Sensor"
-msgstr "Algılayıcı"
-
-#: src/glade/psensor.glade:237
-msgid "Value"
-msgstr "Değer"
-
-#: src/glade/psensor.glade:248
-msgid "Min"
-msgstr "Asgari"
-
-#: src/glade/psensor.glade:259
-msgid "Max"
-msgstr "Azami"
-
-#: src/glade/psensor.glade:270
-msgid "Color"
-msgstr "Renk"
-
-#: src/glade/psensor.glade:281 src/glade/psensor-pref.glade:753
-#: src/glade/sensor-edit.glade:480
-msgid "Graph"
-msgstr "Grafik"
-
-#: src/glade/psensor-appindicator.glade:84
-msgid "Show"
-msgstr "Göster"
-
-#: src/glade/psensor-pref.glade:24
-msgctxt "psensor"
-msgid "Right"
-msgstr "Sağ"
-
-#: src/glade/psensor-pref.glade:27
-msgid "Left"
-msgstr "Sol"
-
-#: src/glade/psensor-pref.glade:30
-msgid "Top"
-msgstr "Üstte"
-
-#: src/glade/psensor-pref.glade:33
-msgid "Bottom"
-msgstr "Alt"
-
-#: src/glade/psensor-pref.glade:60
-msgid "Edit Preferences"
-msgstr "Tercihleri Düzenle"
-
-#: src/glade/psensor-pref.glade:126
-msgid "Hide window decoration"
-msgstr "Pencere çubuğunu gizle"
-
-#: src/glade/psensor-pref.glade:146
-msgid "Keep window below"
-msgstr "Pencereyi aşağıda tut"
-
-#: src/glade/psensor-pref.glade:166
-msgid "Enable menu"
-msgstr "Menüyü etkinleştir"
-
-#: src/glade/psensor-pref.glade:186
-msgid "Enable Unity Launcher counter"
-msgstr "Unity Başlatıcı sayacını etkinleştir"
-
-#: src/glade/psensor-pref.glade:190
-#, fuzzy
-msgid "Psensor has not been build with Unity Launcher support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:215
-msgid "Celsius"
-msgstr "Celsius"
-
-#: src/glade/psensor-pref.glade:216
-msgid "Fahrenheit"
-msgstr "Fahrenhayt"
-
-#: src/glade/psensor-pref.glade:258
-msgid "Temperature unit:"
-msgstr "Sıcaklık birimi:"
-
-#: src/glade/psensor-pref.glade:275
-msgid "Position of sensors table:"
-msgstr "Gözlemleyici tablosunun konumu:"
-
-#: src/glade/psensor-pref.glade:292
-msgid "Interface"
-msgstr "Arayüz"
-
-#: src/glade/psensor-pref.glade:308
-msgid "Launch on session startup"
-msgstr "Oturum başlangıcında başlat"
-
-#: src/glade/psensor-pref.glade:327
-msgid "Hide window on startup"
-msgstr "Başlangıçta pencereyi gizle"
-
-#: src/glade/psensor-pref.glade:345
-msgid "Restore window position and size"
-msgstr "Pencere konumunu ve boyutunu yeniden yükle"
-
-#: src/glade/psensor-pref.glade:374
-msgid "Startup"
-msgstr "Başlangıç"
-
-#: src/glade/psensor-pref.glade:416
-msgid "Foreground:"
-msgstr "Önplan:"
-
-#: src/glade/psensor-pref.glade:432
-msgid "Background:"
-msgstr "Arkaplan:"
-
-#: src/glade/psensor-pref.glade:464
-msgid "Background opacity:"
-msgstr "Arkaplan saydamlığı:"
-
-#: src/glade/psensor-pref.glade:480
-msgid "Colors"
-msgstr "Renk"
-
-#: src/glade/psensor-pref.glade:500
-msgid "Monitoring duration:"
-msgstr "Gözlemleme süresi:"
-
-#: src/glade/psensor-pref.glade:516
-msgid "Update interval:"
-msgstr "Güncelleme aralığı:"
-
-#: src/glade/psensor-pref.glade:532
-msgid "Measures"
-msgstr "Ölçümler"
-
-#: src/glade/psensor-pref.glade:558
-msgid "<i>Min</i>"
-msgstr "<i>Asgari</i>"
-
-#: src/glade/psensor-pref.glade:585
-msgid "<i>Max</i>"
-msgstr "<i>Azami</i>"
-
-#: src/glade/psensor-pref.glade:636 src/glade/psensor-pref.glade:813
-msgid "second(s)"
-msgstr "saniye"
-
-#: src/glade/psensor-pref.glade:686
-msgid "minute(s)"
-msgstr "dakika"
-
-#: src/glade/psensor-pref.glade:702
-msgid "Smooth curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:728
-msgid "Curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:780
-msgid "Measure update interval:"
-msgstr "Ölçüm güncelleştirme aralığı:"
-
-#: src/glade/psensor-pref.glade:822
-msgid "Enable sensors logging"
-msgstr "Algılayıcı günlük kaydını etkinleştir"
-
-#: src/glade/psensor-pref.glade:866
-msgid "Sensors logging interval:"
-msgstr "Algılayıcı günlük kaydı aralığı:"
-
-#: src/glade/psensor-pref.glade:881
-msgid "seconds(s)"
-msgstr "saniye"
-
-#: src/glade/psensor-pref.glade:896
-msgid "Script executed when an alarm is raised:"
-msgstr "Alarm çaldığında betik çalıştırılır:"
-
-#: src/glade/psensor-pref.glade:934
-msgid "Sensors"
-msgstr "Algılayıcılar"
-
-#: src/glade/psensor-pref.glade:952
-msgid "Enable support of lm-sensors"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:970
-msgid "Enable support of NVCtrl (NVidia)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:974
-#, fuzzy
-msgid "Psensor has not been build with NVCtrl support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:989
-msgid "Enable support of ATI ADL"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:993
-#, fuzzy
-msgid "Psensor has not been build with ATI ADL support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:1008
-msgid "Enable support of gtop2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1012
-#, fuzzy
-msgid "Psensor has not been build with gtop2 support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:1027
-msgid "Enable support of hddtemp daemon"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1045
-msgid "Enable support of libatasmart"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1049
-#, fuzzy
-msgid "Psensor has not been build with libatasmart support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:1064
-msgid "Enable support of udisks2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1068
-#, fuzzy
-msgid "Psensor has not been build with udisks2 support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/psensor-pref.glade:1090
-msgid "The changes are applied after the restart of psensor."
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1110
-msgid "Hard disk drive"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1131
-msgid "CPU and memory usage"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1152
-msgid "GPU with proprietary driver"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1173
-msgid "Motherboard, CPU and GPU"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1194
-msgid "Providers"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:29
-msgid "Edit Sensor Preferences"
-msgstr "Algılayıcı Tercihlerini Düzenle"
-
-#: src/glade/sensor-edit.glade:97
-msgid "Name"
-msgstr "Ad"
-
-#: src/glade/sensor-edit.glade:164
-msgid "Type:"
-msgstr "Tür:"
-
-#: src/glade/sensor-edit.glade:183 src/glade/sensor-edit.glade:220
-#: src/glade/sensor-edit.glade:276 src/glade/sensor-edit.glade:575
-#: src/glade/sensor-edit.glade:630 src/lib/psensor.c:579 src/ui_notify.c:87
-msgid "N/A"
-msgstr "Bilinmeyen"
-
-#: src/glade/sensor-edit.glade:202
-msgid "Chip:"
-msgstr "Yonga:"
-
-#: src/glade/sensor-edit.glade:239
-msgid "Name:"
-msgstr "İsim:"
-
-#: src/glade/sensor-edit.glade:258
-msgid "Id:"
-msgstr "Kimlik:"
-
-#: src/glade/sensor-edit.glade:296
-msgid "Min:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:315
-msgid "Max:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:333 src/glade/sensor-edit.glade:351
-msgid "label"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:370
-msgid "Details"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:388
-msgid "Draw sensor curve"
-msgstr "Algılayıcı eğrisini çiz"
-
-#: src/glade/sensor-edit.glade:417
-msgid "Color:"
-msgstr "Renk :"
-
-#: src/glade/sensor-edit.glade:448
-#, fuzzy
-msgid "Display sensor in the list of sensors"
-msgstr "Algılayıcıları menüde göster"
-
-#: src/glade/sensor-edit.glade:499
-msgid "Activate desktop notifications"
-msgstr "Masaüstü bildirimlerini etkinleştir"
-
-#: src/glade/sensor-edit.glade:528
-msgid "High threshold:"
-msgstr "Yüksek eşik:"
-
-#: src/glade/sensor-edit.glade:550
-msgid "0"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:604
-msgid "-1"
-msgstr "-1"
-
-#: src/glade/sensor-edit.glade:656
-msgid "Low threshold:"
-msgstr "Düşük eşik:"
-
-#: src/glade/sensor-edit.glade:678
-msgid "Alarm"
-msgstr "Alarm"
-
-#: src/glade/sensor-edit.glade:697
-msgid "Display sensor in the menu"
-msgstr "Algılayıcıları menüde göster"
-
-#: src/glade/sensor-edit.glade:701 src/glade/sensor-edit.glade:723
-#, fuzzy
-msgid "Psensor has not been build with AppIndicator support"
-msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
-
-#: src/glade/sensor-edit.glade:719
-#, fuzzy
-msgid "Display sensor in the label (experimental)"
-msgstr "Etikette algılayıcı göster (deneysel)"
-
-#: src/glade/sensor-edit.glade:752
-msgid "Application Indicator"
-msgstr "Uygulama Göstergesi"
-
-#: src/graph.c:482
+#: src/graph.c:389
 msgid "No graphs enabled"
-msgstr ""
+msgstr "Grafik yok"
 
-#: src/lib/amd.c:182
+#: src/lib/amd.c:183
 msgid "AMD: cannot found ADL library."
 msgstr "AMD:  ADL kütüphanesi bulunamadı."
 
-#: src/lib/amd.c:209
+#: src/lib/amd.c:210
 msgid "AMD: missing ADL's API."
 msgstr "AMD: ADL'nin API'sı kayıp."
 
-#: src/lib/amd.c:219
+#: src/lib/amd.c:220
 msgid "AMD: failed to initialize ADL."
 msgstr "AMD: ADL başlatılamadı."
 
-#: src/lib/amd.c:225
+#: src/lib/amd.c:226
 msgid "AMD: cannot get the number of adapters."
 msgstr "AMD: bağdaştırıcıların sayısı alınamadı."
 
-#: src/lib/amd.c:264
+#: src/lib/amd.c:265
 #, c-format
 msgid "Number of AMD/ATI adapters: %d"
 msgstr "AMD/ATI bağdaştırıcı sayısı: %d"
 
-#: src/lib/amd.c:265
+#: src/lib/amd.c:266
 #, c-format
 msgid "Number of active AMD/ATI adapters: %d"
 msgstr "Etkin AMD/ATI bağdaştırıcı sayısı: %d"
 
-#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:123
+#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:135 src/lib/pudisks2.c:178
+#: src/lib/pudisks2.c:179
 msgid "Disk"
 msgstr "Disk"
 
-#: src/lib/hdd_atasmart.c:166
+#: src/lib/hdd_atasmart.c:168
 #, c-format
 msgid "%s: sk_disk_open() failure: %s."
 msgstr "%s: sk_disk_open() hatası: %s."
 
-#: src/lib/hdd_hddtemp.c:60
+#: src/lib/hdd_hddtemp.c:58
 #, c-format
 msgid "%s: failed to open socket."
 msgstr "%s: yuva açılamadı"
@@ -475,421 +83,842 @@ msgstr "%s: yuva açılamadı"
 msgid "%s: failed to open connection."
 msgstr "%s: bağlantı açılamadı."
 
-#: src/lib/hdd_hddtemp.c:191 src/lib/hdd_hddtemp.c:275
+#: src/lib/hdd_hddtemp.c:80 src/lib/hdd_hddtemp.c:200
+#, c-format
+msgid "%s: memory allocation failed."
+msgstr "%s: bellek ayırma başarısız."
+
+#: src/lib/hdd_hddtemp.c:186
+#, c-format
+msgid "%s: invalid temperature value."
+msgstr "%s: geçersiz sıcaklık değeri."
+
+#: src/lib/hdd_hddtemp.c:219 src/lib/hdd_hddtemp.c:314
 #, c-format
 msgid "%s: wrong string: %s."
 msgstr "%s: yanlış dizi: %s."
 
-#: src/lib/lmsensor.c:84
+#: src/lib/lmsensor.c:86
 #, c-format
 msgid "%s: Cannot get value of subfeature %s: %s."
 msgstr "%s: %s alt özelliğinin değeri alınamıyor: %s."
 
-#: src/lib/lmsensor.c:179
+#: src/lib/lmsensor.c:183
 #, c-format
 msgid "%s: Wrong feature type."
 msgstr "%s: yanlış özellik tipi."
 
-#: src/lib/lmsensor.c:208
+#: src/lib/lmsensor.c:207
 msgid "Intel CPU"
 msgstr "İntel işlemci"
 
-#: src/lib/lmsensor.c:212
+#: src/lib/lmsensor.c:209
 msgid "AMD CPU"
 msgstr "AMD işlemci"
 
-#: src/lib/lmsensor.c:214
+#: src/lib/lmsensor.c:211
 msgid "NVIDIA GPU"
 msgstr "NVIDIA Ekran Kartı"
 
-#: src/lib/lmsensor.c:216
+#: src/lib/lmsensor.c:213
 msgid "VIA CPU"
 msgstr "VIA İşlemci"
 
-#: src/lib/lmsensor.c:218
+#: src/lib/lmsensor.c:215
 msgid "ACPI"
-msgstr ""
+msgstr "ACPI"
 
-#: src/lib/lmsensor.c:262
+#: src/lib/lmsensor.c:260
 #, c-format
 msgid "%s: initialization failure: %s."
 msgstr "%s: başlatma hatası: %s."
 
-#: src/lib/pgtop2.c:38
-msgid "CPU usage"
-msgstr ""
+#: src/lib/nvidia.c:71
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d için bilinmeyen NVIDIA ürün adı"
 
-#: src/lib/pgtop2.c:41
+#: src/lib/nvidia.c:76
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d için NVIDIA ürün adı alınamadı"
+
+#: src/lib/nvidia.c:245
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: %x türündeki ölçüm NVIDIA GPU %d için alınamadı"
+
+#: src/lib/nvidia.c:343
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 sunucusu bağlantısı açılamıyor."
+
+#: src/lib/nvidia.c:351
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA bilgisi alınamıyor."
+
+#: src/lib/nvidia.c:422
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Fan sayısı alınamadı."
+
+#: src/lib/pgtop2.c:35
+msgid "CPU usage"
+msgstr "CPU kullanımı"
+
+#: src/lib/pgtop2.c:38
 msgid "CPU"
 msgstr "İşlemci"
 
-#: src/lib/pgtop2.c:60
+#: src/lib/pgtop2.c:57
 msgid "free memory"
-msgstr ""
+msgstr "boş bellek"
 
-#: src/lib/pgtop2.c:61
+#: src/lib/pgtop2.c:58
 msgid "memory"
-msgstr ""
+msgstr "bellek"
 
 #: src/lib/plog.c:44
 #, c-format
 msgid "Cannot open log file: %s"
 msgstr "Günlükleme dosyası açılamadı: %s"
 
-#: src/lib/nvidia.c:69
-#, fuzzy, c-format
-msgid "%s: Unknown NVIDIA product name for GPU %d"
-msgstr "NVIDIA bilgisi alınamıyor."
-
-#: src/lib/nvidia.c:74
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
-msgstr "NVIDIA bilgisi alınamıyor."
-
-#: src/lib/nvidia.c:243
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
-msgstr "NVIDIA bilgisi alınamıyor."
-
-#: src/lib/nvidia.c:341
-#, c-format
-msgid "%s: Cannot open connection to X11 server."
-msgstr "%s: X11 sunucusu bağlantısı açılamıyor."
-
-#: src/lib/nvidia.c:349
-#, c-format
-msgid "%s: Failed to retrieve NVIDIA information."
-msgstr "%s: NVIDIA bilgisi alınamıyor."
-
-#: src/lib/nvidia.c:420
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve number of fans."
-msgstr "NVIDIA bilgisi alınamıyor."
-
-#: src/lib/psensor.c:571 tests/test_psensor_type_to_unit_str.c:62
+#: src/lib/psensor.c:84
 msgid "RPM"
 msgstr "RPM"
 
-#: src/lib/psensor.c:576
+#: src/lib/psensor.c:87
 msgid "%"
 msgstr "%"
 
-#: src/lib/slog.c:76
+#: src/lib/psensor.c:89 src/ui_notify.c:77 src/glade/psensorfork-edit.glade:183
+#: src/glade/psensorfork-edit.glade:220 src/glade/psensorfork-edit.glade:276
+#: src/glade/psensorfork-edit.glade:575 src/glade/psensorfork-edit.glade:630
+msgid "N/A"
+msgstr "Bilinmeyen"
+
+#: src/lib/pudisks2.c:58 src/ui_notify.c:47
+msgid "gettimeofday failed."
+msgstr "gettimeofday başarısız."
+
+#: src/lib/pudisks2.c:123
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 istemcisi alınamıyor"
+
+#: src/lib/slog.c:71
 msgid "HOME variable not set."
 msgstr "HOME değişkeni ayarlanmamış."
 
-#: src/lib/slog.c:83
-msgid "Sensor log file already open."
+#: src/lib/slog.c:79
+msgid "Sensor log s_file already open."
 msgstr "Algılayıcı günlük kaydı dosyası zaten açık."
 
-#: src/lib/slog.c:92
+#: src/lib/slog.c:90
+msgid "Memory allocation failed."
+msgstr "Bellek ayırma başarısız."
+
+#: src/lib/slog.c:99
+msgid "Failed to get default path."
+msgstr "Varsayılan yol alınamadı."
+
+#: src/lib/slog.c:107
 #, c-format
-msgid "Cannot open sensor log file: %s."
+msgid "Cannot open sensor log s_file: %s."
 msgstr "Algılayıcı günlük kaydı dosyası açılamıyor: %s."
 
-#: src/lib/slog.c:123
-msgid "Sensor log file not open."
+#: src/lib/slog.c:139
+msgid "Sensor log s_file not open."
 msgstr "Algılayıcı günlük kaydı dosyası açık değil."
 
-#: src/lib/slog.c:180
+#: src/lib/slog.c:217
 msgid "Sensor log not open, cannot close."
 msgstr "Algılayıcı günlük kaydı açık değil, kapatılamıyor."
 
-#: src/main.c:64 src/server/server.c:88
-#, c-format
-msgid ""
-"Copyright (C) %s jeanfi@gmail.com\n"
-"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
-"licenses/gpl-2.0.html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
-"Telif Hakkı (C) %s jeanfi@gmail.com\n"
-"Lisans GPLv2: GNU GPL 2. sürümü veya daha yenisi <http://www.gnu.org/"
-"licenses/old-licenses/gpl-2.0.html>\n"
-"Bu bir özgür yazılımdır: değiştirmekte ve yeniden dağıtmakta özgürsünüz.\n"
-"Yasaların izin verdiği çerçevede hiçbir garantisi YOKTUR.\n"
+#: src/main.c:72 src/glade/psensorfork-pref.glade:33
+msgid "Bottom"
+msgstr "Alt"
 
-#: src/main.c:75 src/server/server.c:98
+#: src/main.c:77 src/server/server.c:99
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "Kullanım: %s [SEÇENEK]...\n"
 
-#: src/main.c:77
+#: src/main.c:79
 msgid ""
-"Psensor is a GTK+ application for monitoring hardware sensors, including "
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
 "temperatures and fan speeds."
 msgstr ""
-"Psensor, sıcaklık ve fan hızı da dahil olmak üzere donanım algılayıcılarını "
-"gözlemleyen bir GTK+ uygulamasıdır."
+"sıcaklık ve fan hızı da dahil olmak üzere donanım algılayıcılarını Psensor, "
+"sıcaklık ve fan hızı da dahil olmak üzere donanım algılayıcılarını "
+"gözlemleyen bir GTK+ uygulamasıdır.gözlemleyen bir GTK+ uygulamasıdır."
 
-#: src/main.c:81
+#: src/main.c:83
 msgid "Options:"
 msgstr "Seçenekler:"
 
-#: src/main.c:82
+#: src/main.c:84
 msgid ""
 "  -h, --help          display this help and exit\n"
 "  -v, --version       display version information and exit"
 msgstr ""
 "  -h, --help          yardımı göster ve çık\n"
-"  -v, --version       sürüm bilgisini göster ve çık"
+"  -v, --version       sürüm bilgisini göster ve çık  -v, --version       "
+"sürüm bilgisini göster ve çık"
 
-#: src/main.c:88
+#: src/main.c:90
 msgid ""
 "  -u, --url=URL       the URL of the psensor-server,\n"
 "                      example: http://hostname:3131"
 msgstr ""
 "  -u, --url=URL       psensor sunucusunun bağlantısı,\n"
-"                      example: http://hostname:3131"
+"                      örnek: http://hostname:3131                      "
+"example: http://hostname:3131"
 
-#: src/main.c:91
-msgid "  -n, --new-instance  force the creation of a new Psensor application"
+#: src/main.c:93
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorfork application"
 msgstr ""
-"  -n, --new-instance  yeni bir Psensor uygulaması oluşturulmasını zorla"
+"  -n, --new-instance  yeni bir psensorfork uygulaması oluşturulmasını zorla  "
+"-n, --new-instance  yeni bir psensorforkuygulaması oluşturulmasını zorla"
 
-#: src/main.c:94
+#: src/main.c:96
 msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
 msgstr ""
-"  -d, --debug=LEVEL   hata ayıklama seviyesin ayarla, 0 ve 3 arasında tamsayı"
+"  -d, --debug=LEVEL   hata ayıklama seviyesini ayarla, 0 ve 3 arasında "
+"tamsayı  -d, --debug=LEVEL   hata ayıklama seviyesin ayarla, 0 ve 3 arasında "
+"tamsayı"
 
-#: src/main.c:99 src/server/server.c:121
+#: src/main.c:101 src/server/server.c:122
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr "Hataları rapor et:%s\n"
 
-#: src/main.c:101 src/server/server.c:123
+#: src/main.c:103 src/server/server.c:124
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "%s ana sayfa: <%s>\n"
 
-#: src/main.c:460
-msgid "Psensor has not been compiled with remote sensor support."
+#: src/main.c:519
+msgid "psensorfork has not been compiled with remote sensor support."
 msgstr "Psensor, uzaktan algılayıcı desteği ile derlenmemiştir."
 
-#: src/main.c:556
+#: src/main.c:635
+#, c-format
+msgid "Debug level must be integer between 0 and 3.\n"
+msgstr "Hata ayıklama seviyesi 0 ile 3 arasında bir tamsayı olmalıdır.\n"
+
+#: src/main.c:639
 msgid "Enables debug mode."
 msgstr "Hata ayıklama modunu etkinleştirir."
 
-#: src/main.c:569 src/server/server.c:424
+#: src/main.c:663 src/server/server.c:447
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr "Daha fazla bilgi için `%s --help' yazın.\n"
 
-#: src/main.c:585
-msgid "A Psensor instance already exists."
-msgstr "Bir Psensor örneği zaten mevcut."
+#: src/main.c:708
+msgid "A psensorfork instance already exists."
+msgstr "Bir psensorforkörneği zaten mevcut."
 
-#: src/main.c:632
-#, fuzzy
-msgid "Failed to create thread for monitoring sensors"
-msgstr "Web sunucusu oluşturulamadı."
+#: src/main.c:791
+#, c-format
+msgid "Failed to create thread for monitoring sensors: %s"
+msgstr "Sensörleri izlemek için iş parçacığı oluşturulamadı: %s"
 
-#: src/rsensor.c:59
+#: src/rsensor.c:61
 #, c-format
 msgid "%s: Not enough memory for CURL data"
-msgstr ""
+msgstr "%s: CURL verisi için yeterli bellek yok"
 
-#: src/rsensor.c:117
-#, fuzzy, c-format
+#: src/rsensor.c:119
+#, c-format
 msgid "%s: Fail to connect to: %s"
-msgstr "Şuna bağlanamadı: %s"
+msgstr "%s: Şuna bağlanamadı: %s"
 
-#: src/rsensor.c:146
-#, fuzzy, c-format
+#: src/rsensor.c:148
+#, c-format
 msgid "%s: Invalid content: %s"
-msgstr "Geçersiz içerik: %s"
+msgstr "%s: Geçersiz içerik: %s"
 
-#: src/rsensor.c:187
-#, fuzzy, c-format
+#: src/rsensor.c:189
+#, c-format
 msgid "%s: Invalid JSON: %s"
-msgstr "Geçersiz JSON: %s"
+msgstr "%s: Geçersiz JSON: %s"
 
-#: src/server/server.c:58
+#: src/server/server.c:59
 msgid "<html><body><p>Server stop requested</p></body></html>"
 msgstr "<html><body><p>Sunucu durdurma istendi</p></body></html>"
 
-#: src/server/server.c:64
+#: src/server/server.c:65
 msgid ""
 "<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
 msgstr ""
-"<html><body><p>Sayfa bulunamadı - Şuraya gidin <a href='/'>Main page</a></"
-"p></body>"
+"<html><body><p>Sayfa bulunamadı - <a href='/'>Ana sayfaya</a> gidin</p></"
+"body><html><body><p>Sayfa bulunamadı - Şuraya gidin <a href='/'>Main page</"
+"a></p></body>"
 
-#: src/server/server.c:100
+#: src/server/server.c:101
 msgid ""
-"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+"psensorfork-server is an HTTP server for monitoring hardware sensors "
+"remotely."
 msgstr ""
-"psensor-sunucusu, donanım algılayıcılarını uzaktan gözlemleme amaçlı bir "
-"HTTP sunucusudur."
+"donanım algılayıcılarını uzaktan gözlemleme amaçlı bir psensor-sunucusu, "
+"donanım algılayıcılarını uzaktan gözlemleme amaçlı bir HTTP sunucusudur.HTTP "
+"sunucusudur."
 
-#: src/server/server.c:105
+#: src/server/server.c:106
 msgid ""
 "  -h, --help\t\tdisplay this help and exit\n"
 "  -v, --version\t\tdisplay version information and exit"
 msgstr ""
 "  -h, --help\t\tyardımı göster ve çık\n"
-"  -v, --version\t\tsürüm bilgisini göster ve çık"
+"  -v, --version\t\tsürüm bilgisini göster ve çık  -v, --version\t\tsürüm "
+"bilgisini göster ve çık"
 
-#: src/server/server.c:109
+#: src/server/server.c:110
 msgid ""
 "  -p,--port=PORT\twebserver port\n"
 "  -w,--wdir=DIR\t\tdirectory containing webserver pages"
 msgstr ""
 "  -p,--port=PORT\twebsunucu bağlantı noktası\n"
-"  -w,--wdir=DIR\t\tdizin websunucusu sayfaları içerir"
+"  -w,--wdir=DIR\t\tdizin websunucusu sayfaları içerir  -w,--"
+"wdir=DIR\t\tdizin websunucusu sayfaları içerir"
 
-#: src/server/server.c:113
+#: src/server/server.c:114
 msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
 msgstr ""
-"  -d, --debug=LEVEL     hata ayıklama seviyesini ayarla, 0 ve 3 arasında bir "
-"tamsayı"
+"  -d, --debug=LEVEL     hata ayıklama seviyesini ayarla, 0 ve 3 arasında "
+"bir   -d, --debug=LEVEL     hata ayıklama seviyesini ayarla, 0 ve 3 arasında "
+"bir tamsayı"
 
-#: src/server/server.c:115
+#: src/server/server.c:116
 msgid "  -l, --log-file=PATH   set the log file to PATH"
 msgstr "  -l, --log-file=PATH   günlük kaydı dosyasını PATH olarak ayarla"
 
-#: src/server/server.c:116
+#: src/server/server.c:117
 msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
 msgstr ""
-"  --sensor-log-file=PATH algılayıcı günlük kaydı dosyasını PATH olarak ayarla"
+"  --sensor-log-file=PATH algılayıcı günlük kaydı dosyasını PATH olarak "
+"ayarla  --sensor-log-file=PATH algılayıcı günlük kaydı dosyasını PATH olarak "
+"ayarla"
 
-#: src/server/server.c:117
+#: src/server/server.c:118
 msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
 msgstr ""
 "  --sensor-log-interval=S algılayıcı günlük kaydı aralığını S (saniye) "
-"olarak ayarla"
+"olarak ayarla  --sensor-log-interval=S algılayıcı günlük kaydı aralığını S "
+"(saniye) olarak ayarla"
 
-#: src/server/server.c:264
+#: src/server/server.c:278
 #, c-format
 msgid "Resource access refused %s real path is %s"
-msgstr ""
+msgstr "Kaynak erişimi reddedildi %s gerçek yol %s"
 
-#: src/server/server.c:271
-#, fuzzy, c-format
+#: src/server/server.c:287
+#, c-format
 msgid "Cannot get real path of %s"
-msgstr "Günlükleme dosyası açılamadı: %s"
+msgstr "%s gerçek yolu alınamadı"
 
-#: src/server/server.c:341
+#: src/server/server.c:361
 #, c-format
 msgid "HTTP Request: %s"
 msgstr "HTTP İsteği: %s"
 
-#: src/server/server.c:404
+#: src/server/server.c:426
 #, c-format
 msgid "Enables debug mode: %d"
 msgstr "Hata ayıklama modunu etkinleştirir: %d"
 
-#: src/server/server.c:433
+#: src/server/server.c:458
 #, c-format
 msgid "Webserver directory does not exist.\n"
-msgstr ""
+msgstr "Web sunucu dizini mevcut değil.\n"
 
-#: src/server/server.c:454
+#: src/server/server.c:479
 msgid "No sensors detected."
 msgstr "Hiçbir algılayıcı bulunamadı."
 
-#: src/server/server.c:461
+#: src/server/server.c:490
 msgid "Failed to create Web server."
 msgstr "Web sunucusu oluşturulamadı."
 
-#: src/server/server.c:465
+#: src/server/server.c:494
 #, c-format
 msgid "Web server started on port: %d"
 msgstr "Web sunucusu şu noktadan başlatıldı: %d"
 
-#: src/server/server.c:466
+#: src/server/server.c:495
 #, c-format
 msgid "WWW directory: %s"
 msgstr "WWW dizini: %s"
 
-#: src/server/server.c:467
+#: src/server/server.c:496
 #, c-format
 msgid "URL: http://localhost:%d"
 msgstr "URL: http://localhost:%d"
 
-#: src/server/server.c:477
+#: src/server/server.c:507
 msgid "Failed to activate logging of sensors."
 msgstr "Algılayıcıların günlük kaydı etkinleştirilemedi."
 
-#: src/ui.c:325
-#, fuzzy
+#: src/ui.c:296
 msgid ""
-"Psensor-Fork is a maintained GTK application for monitoring hardware "
-"sensors, based on the original psensor by Jean-François Wauthy."
+"psensorfork is a maintained GTK application for monitoring hardware sensors, "
+"based on the original psensor by Jean-François Wauthy."
 msgstr ""
-"Psensor, sıcaklık ve fan hızı da dahil olmak üzere donanım algılayıcılarını "
-"gözlemleyen bir GTK+ uygulamasıdır."
+"Jean-François Wauthy tarafından oluşturulan orijinal psensor'a dayalı "
+"olarakPsensor, sıcaklık ve fan hızı da dahil olmak üzere donanım "
+"algılayıcılarını gözlemleyen bir GTK+ uygulamasıdır.Psensor, sıcaklık ve fan "
+"hızı da dahil olmak üzere donanım algılayıcılarını gözlemleyen bir GTK+ "
+"uygulamasıdır."
 
-#: src/ui.c:327
-msgid ""
-"Copyright (C) 2010-2016 Jean-François Wauthy\n"
-"Copyright (C) 2024-2026 Lê Hoài Thanh"
-msgstr ""
+#: src/ui.c:304
+msgid "About psensorfork"
+msgstr "psensorforkHakkında"
 
-#: src/ui.c:334
-#, fuzzy
-msgid "About Psensor-Fork"
-msgstr "Psensor Hakkında"
-
-#: src/ui.c:335
+#: src/ui.c:305
 msgid "translator-credits"
 msgstr ""
+"Launchpad Contributions:\n"
 "Launchpad Contributions:\n"
 "  Jean-Philippe Orsini https://launchpad.net/~jfi\n"
 "  zeugma https://launchpad.net/~sunder67\n"
 "  İbrahim Çelik https://launchpad.net/~ibrahimcelik89"
 
-#: src/ui.c:338
+#: src/ui.c:308
 msgid "Project Page & Issue Tracker"
-msgstr ""
+msgstr "Proje Sayfası ve Sorun İzleyici"
 
-#: src/ui.c:493
-msgid "Failed to load Psensor icon."
-msgstr "Psensor simgesi yüklenemedi."
+#: src/ui.c:451
+msgid "Failed to load psensorfork icon."
+msgstr "psensorforksimgesi yüklenemedi."
 
-#: src/ui_sensorlist.c:251
-msgid "Hide"
-msgstr ""
-
-#: src/ui_sensorlist.c:305
-#, fuzzy
-msgid "Select sensor color"
-msgstr "Önplan rengini seçin"
-
-#: src/ui_appindicator.c:165
-#, fuzzy, c-format
+#: src/ui_appindicator.c:154
+#, c-format
 msgid "Failed to load glade file %s: %s"
-msgstr "Algılayıcıların günlük kaydı etkinleştirilemedi."
+msgstr "glade dosyası yüklenemedi %s: %s"
 
-#: src/ui_notify.c:52
-msgid "gettimeofday failed."
-msgstr "gettimeofday başarısız."
-
-#: src/ui_notify.c:83
+#: src/ui_notify.c:73
 msgid "Temperature alert"
 msgstr "Sıcaklık uyarısı"
 
-#: src/ui_notify.c:85
-#, fuzzy
+#: src/ui_notify.c:75
 msgid "Fan speed alert"
 msgstr "Fan uyarısı"
 
-#: src/ui_sensorpref.c:288 src/ui_sensorpref.c:294 src/ui_sensorpref.c:302
+#: src/ui_sensorlist.c:252
+msgid "Hide"
+msgstr "Gizle"
+
+#: src/ui_sensorlist.c:268 src/glade/psensorfork-appindicator.glade:10
+#: src/glade/psensorfork-appindicator.glade:11
+#: src/glade/psensorfork-appindicator.glade:20 src/glade/psensorfork.glade:10
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: src/ui_sensorlist.c:308
+msgid "Select sensor color"
+msgstr "Önplan rengini seçin"
+
+#: src/ui_sensorpref.c:259 src/ui_sensorpref.c:266 src/ui_sensorpref.c:274
+#, c-format
 msgid "Unknown"
 msgstr "Bilinmeyen"
 
-#~ msgid "Psensor is a GTK+ application for monitoring hardware sensors"
+#: src/glade/psensorfork-appindicator.glade:6 src/glade/psensorfork.glade:6
+msgid "About"
+msgstr "Hakkında"
+
+#: src/glade/psensorfork-appindicator.glade:15
+#: src/glade/psensorfork-appindicator.glade:16
+#: src/glade/psensorfork-appindicator.glade:28 src/glade/psensorfork.glade:18
+msgid "Sensor Preferences"
+msgstr "Algılayıcı Tercihleri"
+
+#: src/glade/psensorfork-appindicator.glade:24 src/glade/psensorfork.glade:14
+msgid "Quit"
+msgstr "Çıkış"
+
+#: src/glade/psensorfork-appindicator.glade:84
+msgid "Show"
+msgstr "Göster"
+
+#: src/glade/psensorfork-edit.glade:29
+msgid "Edit Sensor Preferences"
+msgstr "Algılayıcı Tercihlerini Düzenle"
+
+#: src/glade/psensorfork-edit.glade:97
+msgid "Name"
+msgstr "Ad"
+
+#: src/glade/psensorfork-edit.glade:164
+msgid "Type:"
+msgstr "Tür:"
+
+#: src/glade/psensorfork-edit.glade:202
+msgid "Chip:"
+msgstr "Yonga:"
+
+#: src/glade/psensorfork-edit.glade:239
+msgid "Name:"
+msgstr "İsim:"
+
+#: src/glade/psensorfork-edit.glade:258
+msgid "Id:"
+msgstr "Kimlik:"
+
+#: src/glade/psensorfork-edit.glade:296
+msgid "Min:"
+msgstr "Min:"
+
+#: src/glade/psensorfork-edit.glade:315
+msgid "Max:"
+msgstr "Maks:"
+
+#: src/glade/psensorfork-edit.glade:333 src/glade/psensorfork-edit.glade:351
+msgid "label"
+msgstr "etiket"
+
+#: src/glade/psensorfork-edit.glade:370
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: src/glade/psensorfork-edit.glade:388
+msgid "Draw sensor curve"
+msgstr "Algılayıcı eğrisini çiz"
+
+#: src/glade/psensorfork-edit.glade:417
+msgid "Color:"
+msgstr "Renk :"
+
+#: src/glade/psensorfork-edit.glade:448
+msgid "Display sensor in the list of sensors"
+msgstr "Algılayıcıyı algılayıcı listesinde göster"
+
+#: src/glade/psensorfork-edit.glade:480 src/glade/psensorfork-pref.glade:753
+#: src/glade/psensorfork.glade:281
+msgid "Graph"
+msgstr "Grafik"
+
+#: src/glade/psensorfork-edit.glade:499
+msgid "Activate desktop notifications"
+msgstr "Masaüstü bildirimlerini etkinleştir"
+
+#: src/glade/psensorfork-edit.glade:528
+msgid "High threshold:"
+msgstr "Yüksek eşik:"
+
+#: src/glade/psensorfork-edit.glade:550
+msgid "0"
+msgstr "0"
+
+#: src/glade/psensorfork-edit.glade:604
+msgid "-1"
+msgstr "-1"
+
+#: src/glade/psensorfork-edit.glade:656
+msgid "Low threshold:"
+msgstr "Düşük eşik:"
+
+#: src/glade/psensorfork-edit.glade:678
+msgid "Alarm"
+msgstr "Alarm"
+
+#: src/glade/psensorfork-edit.glade:697
+msgid "Display sensor in the menu"
+msgstr "Algılayıcıları menüde göster"
+
+#: src/glade/psensorfork-edit.glade:701 src/glade/psensorfork-edit.glade:723
+msgid "psensorforkhas not been build with AppIndicator support"
+msgstr "Psensor, AppIndicator desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-edit.glade:719
+msgid "Display sensor in the label (experimental)"
+msgstr "Etikette algılayıcı göster (deneysel)"
+
+#: src/glade/psensorfork-edit.glade:752
+msgid "Application Indicator"
+msgstr "Uygulama Göstergesi"
+
+#: src/glade/psensorfork-pref.glade:24
+msgctxt "psensor"
+msgid "Right"
+msgstr "Sağ"
+
+#: src/glade/psensorfork-pref.glade:27
+msgid "Left"
+msgstr "Sol"
+
+#: src/glade/psensorfork-pref.glade:30
+msgid "Top"
+msgstr "Üstte"
+
+#: src/glade/psensorfork-pref.glade:60
+msgid "Edit Preferences"
+msgstr "Tercihleri Düzenle"
+
+#: src/glade/psensorfork-pref.glade:126
+msgid "Hide window decoration"
+msgstr "Pencere çubuğunu gizle"
+
+#: src/glade/psensorfork-pref.glade:146
+msgid "Keep window below"
+msgstr "Pencereyi aşağıda tut"
+
+#: src/glade/psensorfork-pref.glade:166
+msgid "Enable menu"
+msgstr "Menüyü etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:186
+msgid "Enable Unity Launcher counter"
+msgstr "Unity Başlatıcı sayacını etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:190
+msgid "psensorforkhas not been build with Unity Launcher support"
+msgstr "Psensor, Unity Launcher desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:215
+msgid "Celsius"
+msgstr "Celsius"
+
+#: src/glade/psensorfork-pref.glade:216
+msgid "Fahrenheit"
+msgstr "Fahrenhayt"
+
+#: src/glade/psensorfork-pref.glade:258
+msgid "Temperature unit:"
+msgstr "Sıcaklık birimi:"
+
+#: src/glade/psensorfork-pref.glade:275
+msgid "Position of sensors table:"
+msgstr "Gözlemleyici tablosunun konumu:"
+
+#: src/glade/psensorfork-pref.glade:292
+msgid "Interface"
+msgstr "Arayüz"
+
+#: src/glade/psensorfork-pref.glade:308
+msgid "Launch on session startup"
+msgstr "Oturum başlangıcında başlat"
+
+#: src/glade/psensorfork-pref.glade:327
+msgid "Hide window on startup"
+msgstr "Başlangıçta pencereyi gizle"
+
+#: src/glade/psensorfork-pref.glade:345
+msgid "Restore window position and size"
+msgstr "Pencere konumunu ve boyutunu yeniden yükle"
+
+#: src/glade/psensorfork-pref.glade:374
+msgid "Startup"
+msgstr "Başlangıç"
+
+#: src/glade/psensorfork-pref.glade:416
+msgid "Foreground:"
+msgstr "Önplan:"
+
+#: src/glade/psensorfork-pref.glade:432
+msgid "Background:"
+msgstr "Arkaplan:"
+
+#: src/glade/psensorfork-pref.glade:464
+msgid "Background opacity:"
+msgstr "Arkaplan saydamlığı:"
+
+#: src/glade/psensorfork-pref.glade:480
+msgid "Colors"
+msgstr "Renk"
+
+#: src/glade/psensorfork-pref.glade:500
+msgid "Monitoring duration:"
+msgstr "Gözlemleme süresi:"
+
+#: src/glade/psensorfork-pref.glade:516
+msgid "Update interval:"
+msgstr "Güncelleme aralığı:"
+
+#: src/glade/psensorfork-pref.glade:532
+msgid "Measures"
+msgstr "Ölçümler"
+
+#: src/glade/psensorfork-pref.glade:558
+msgid "<i>Min</i>"
+msgstr "<i>Asgari</i>"
+
+#: src/glade/psensorfork-pref.glade:585
+msgid "<i>Max</i>"
+msgstr "<i>Azami</i>"
+
+#: src/glade/psensorfork-pref.glade:636 src/glade/psensorfork-pref.glade:813
+msgid "second(s)"
+msgstr "saniye"
+
+#: src/glade/psensorfork-pref.glade:686
+msgid "minute(s)"
+msgstr "dakika"
+
+#: src/glade/psensorfork-pref.glade:702
+msgid "Smooth curves"
+msgstr "Yumuşak eğriler"
+
+#: src/glade/psensorfork-pref.glade:728
+msgid "Curves"
+msgstr "Eğriler"
+
+#: src/glade/psensorfork-pref.glade:780
+msgid "Measure update interval:"
+msgstr "Ölçüm güncelleştirme aralığı:"
+
+#: src/glade/psensorfork-pref.glade:822
+msgid "Enable sensors logging"
+msgstr "Algılayıcı günlük kaydını etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:866
+msgid "Sensors logging interval:"
+msgstr "Algılayıcı günlük kaydı aralığı:"
+
+#: src/glade/psensorfork-pref.glade:881
+msgid "seconds(s)"
+msgstr "saniye"
+
+#: src/glade/psensorfork-pref.glade:896
+msgid "Script executed when an alarm is raised:"
+msgstr "Alarm çaldığında betik çalıştırılır:"
+
+#: src/glade/psensorfork-pref.glade:934
+msgid "Sensors"
+msgstr "Algılayıcılar"
+
+#: src/glade/psensorfork-pref.glade:952
+msgid "Enable support of lm-sensors"
+msgstr "lm-sensors desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:970
+msgid "Enable support of NVCtrl (NVidia)"
+msgstr "NVCtrl (NVidia) desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:974
+msgid "psensorforkhas not been build with NVCtrl support"
+msgstr "Psensor, NVCtrl desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:989
+msgid "Enable support of ATI ADL"
+msgstr "ATI ADL desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:993
+msgid "psensorforkhas not been build with ATI ADL support"
+msgstr "Psensor, ATI ADL desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:1008
+msgid "Enable support of gtop2"
+msgstr "gtop2 desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:1012
+msgid "psensorforkhas not been build with gtop2 support"
+msgstr "Psensor, gtop2 desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:1027
+msgid "Enable support of hddtemp daemon"
+msgstr "hddtemp daemon desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:1045
+msgid "Enable support of libatasmart"
+msgstr "libatasmart desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:1049
+msgid "psensorforkhas not been build with libatasmart support"
+msgstr "Psensor, libatasmart desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:1064
+msgid "Enable support of udisks2"
+msgstr "udisks2 desteğini etkinleştir"
+
+#: src/glade/psensorfork-pref.glade:1068
+msgid "psensorforkhas not been build with udisks2 support"
+msgstr "Psensor, udisks2 desteği ile derlenmemiştir."
+
+#: src/glade/psensorfork-pref.glade:1090
+msgid "The changes are applied after the restart of psensor."
+msgstr "Değişiklikler psensor yeniden başlatıldıktan sonra uygulanır."
+
+#: src/glade/psensorfork-pref.glade:1110
+msgid "Hard disk drive"
+msgstr "Sabit disk"
+
+#: src/glade/psensorfork-pref.glade:1131
+msgid "CPU and memory usage"
+msgstr "CPU ve bellek kullanımı"
+
+#: src/glade/psensorfork-pref.glade:1152
+msgid "GPU with proprietary driver"
+msgstr "Özel sürücülü GPU"
+
+#: src/glade/psensorfork-pref.glade:1173
+msgid "Motherboard, CPU and GPU"
+msgstr "Anakart, CPU ve GPU"
+
+#: src/glade/psensorfork-pref.glade:1194
+msgid "Providers"
+msgstr "Sağlayıcılar"
+
+#: src/glade/psensorfork.glade:99
+msgid "psensorfork - Temperature Monitor"
+msgstr "psensorfork- Sıcaklık Gözlemleyici"
+
+#: src/glade/psensorfork.glade:114
+msgid "_Psensor"
+msgstr "_Psensor"
+
+#: src/glade/psensorfork.glade:161
+msgid "_Help"
+msgstr "_Yardım"
+
+#: src/glade/psensorfork.glade:226
+msgid "Sensor"
+msgstr "Algılayıcı"
+
+#: src/glade/psensorfork.glade:237
+msgid "Value"
+msgstr "Değer"
+
+#: src/glade/psensorfork.glade:248
+msgid "Min"
+msgstr "Asgari"
+
+#: src/glade/psensorfork.glade:259
+msgid "Max"
+msgstr "Azami"
+
+#: src/glade/psensorfork.glade:270
+msgid "Color"
+msgstr "Renk"
+
+#, c-format
+#~ msgid ""
+#~ "Copyright (C) %s jeanfi@gmail.com\n"
+#~ "License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/"
+#~ "old-licenses/gpl-2.0.html>\n"
+#~ "This is free software: you are free to change and redistribute it.\n"
+#~ "There is NO WARRANTY, to the extent permitted by law.\n"
+#~ msgstr ""
+#~ "Telif Hakkı (C) %s jeanfi@gmail.com\n"
+#~ "Lisans GPLv2: GNU GPL 2. sürümü veya daha yenisi <http://www.gnu.org/"
+#~ "licenses/old-licenses/gpl-2.0.html>\n"
+#~ "Bu bir özgür yazılımdır: değiştirmekte ve yeniden dağıtmakta özgürsünüz.\n"
+#~ "Yasaların izin verdiği çerçevede hiçbir garantisi YOKTUR.\n"
+
+#~ msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
 #~ msgstr ""
 #~ "Psensor, donanım algılayıcılarının gözlenmesi amaçlı bir GTK+ "
 #~ "uygulamasıdır"
 
-#, fuzzy
 #~ msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
 #~ msgstr "Telif Hakkı(c) 2010-2014 jeanfi@gmail.com"
 
-#~ msgid "Psensor Homepage"
-#~ msgstr "Psensor Anasayfası"
+#~ msgid "psensorforkHomepage"
+#~ msgstr "psensorforkAnasayfası"
 
 #~ msgid "lmsensor: lmsensor_psensor_create failure: wrong feature type."
 #~ msgstr "lmsensor: lmsensor_psensor_create hatası: yanlış özellik tipi."

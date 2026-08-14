@@ -1,0 +1,470 @@
+# Khmer translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Khmer\n"
+"Language: km\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "មិនស្គាល់"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "លាក់"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "ចំណូលចិត្ត"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "ជ្រើសរើសពណ៌ឧបករណ៍ចាប់សញ្ញា"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "បរាជ័យក្នុងការផ្ទុកឯកសារ glade %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "បរាជ័យក្នុងការបង្កើតថត %s: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "បរាជ័យក្នុងការផ្ទុកឯកសារកំណត់រចនាសម្ព័ន្ធ %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "បរាជ័យក្នុងការរក្សាទុកឯកសារកំណត់រចនាសម្ព័ន្ធ %s។"
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"រក្សាសិទ្ធិ (C) %s jeanfi@gmail.com\n"
+"អាជ្ញាបណ្ណ GPLv2: GNU GPL កំណែ 2 ឬក្រោយ <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"នេះជាកម្មវិធីឥតគិតថ្លៃ៖ អ្នកមានសេរីភាពក្នុងការផ្លាស់ប្តូរ និងចែកចាយវាឡើងវិញ។\n"
+"គ្មានការធានា ត្រឹមត្រូវតាមច្បាប់អនុញ្ញាត។\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "ការប្រើ៖ %s [ជម្រើស]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork គឺជាកម្មវិធី GTK+ សម្រាប់តាមដានឧបករណ៍ចាប់សញ្ញាផ្នែករឹង រួមទាំង "
+"សីតុណ្ហភាព និងល្បឿនកង្ហារ។"
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "ជម្រើស៖"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          បង្ហាញជំនួយនេះ និងចេញ\n"
+"  -v, --version       បង្ហាញព័ត៌មានកំណែ និងចេញ"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       URL នៃ psensor-server,\n"
+"                      ឧទាហរណ៍៖ http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  បង្ខំការបង្កើតកម្មវិធី psensorfork ថ្មី"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   កំណត់កម្រិតដោះបញ្ហា ចំនួនគត់រវាង 0 និង 3"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "រាយការណ៍កំហុសទៅ៖ %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "ទំព័រដើម %s: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork មិនត្រូវបានចងក្រងជាមួយការគាំទ្រឧបករណ៍ចាប់សញ្ញាពីចម្ងាយទេ។"
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "បើកមុខងារដោះបញ្ហា។"
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "សាកល្បង `%s --help' សម្រាប់ព័ត៌មានបន្ថែម។\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "មានករណី psensorfork រួចហើយ។"
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "បរាជ័យក្នុងការបង្កើតខ្សែសម្រាប់តាមដានឧបករណ៍ចាប់សញ្ញា"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: មិនអាចទទួលបានតម្លៃនៃលក្ខណៈរង %s: %s។"
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: ប្រភេទលក្ខណៈខុស។"
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "CPU Intel"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "CPU AMD"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "GPU NVIDIA"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "CPU VIA"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: ការចាប់ផ្តើមបរាជ័យ: %s។"
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "N/A"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: ឈ្មោះផលិតផល NVIDIA មិនស្គាល់សម្រាប់ GPU %d"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: បរាជ័យក្នុងការទាញយកឈ្មោះផលិតផល NVIDIA សម្រាប់ GPU %d"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: បរាជ័យក្នុងការទាញយកការវាស់ប្រភេទ %x សម្រាប់ GPU NVIDIA %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: មិនអាចបើកការតភ្ជាប់ទៅម៉ាស៊ីនបម្រើ X11។"
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: បរាជ័យក្នុងការទាញយកព័ត៌មាន NVIDIA។"
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: បរាជ័យក្នុងការទាញយកចំនួនកង្ហារ។"
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "អថេរ HOME មិនត្រូវបានកំណត់។"
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "ឯកសារកំណត់ត្រាឧបករណ៍ចាប់សញ្ញាត្រូវបានបើករួចហើយ។"
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "មិនអាចបើកឯកសារកំណត់ត្រាឧបករណ៍ចាប់សញ្ញា: %s។"
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "ឯកសារកំណត់ត្រាឧបករណ៍ចាប់សញ្ញាមិនបានបើក។"
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "កំណត់ត្រាឧបករណ៍ចាប់សញ្ញាមិនបានបើក មិនអាចបិទ។"
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: មិនអាចរកឃើញបណ្ណាល័យ ADL។"
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ខ្វះ API របស់ ADL។"
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: បរាជ័យក្នុងការចាប់ផ្តើម ADL។"
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: មិនអាចទទួលបានចំនួនអាដាប់ទ័រ។"
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "ចំនួនអាដាប់ទ័រ AMD/ATI: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "ចំនួនអាដាប់ទ័រ AMD/ATI សកម្ម: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "ការប្រើប្រាស់ CPU"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "អង្គចងចាំទំនេរ"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "អង្គចងចាំ"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "មិនអាចបើកឯកសារកំណត់ត្រា: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday បរាជ័យ។"
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: មិនអាចទទួលបានអតិថិជន udisks2"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "ថាស"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: បរាជ័យក្នុងការបើក socket។"
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: បរាជ័យក្នុងការបើកការតភ្ជាប់។"
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: ខ្សែអក្សរខុស: %s។"
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() បរាជ័យ: %s។"
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>បានស្នើសុំឈប់ម៉ាស៊ីនបម្រើ</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>រកមិនឃើញទំព័រ - ទៅកាន់ <a href='/'>ទំព័រដើម</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server គឺជាម៉ាស៊ីនបម្រើ HTTP សម្រាប់តាមដានឧបករណ៍ចាប់សញ្ញាផ្នែករឹងពីចម្ងាយ។"
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tបង្ហាញជំនួយនេះ និងចេញ\n"
+"  -v, --version\t\tបង្ហាញព័ត៌មានកំណែ និងចេញ"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tច្រករបស់ម៉ាស៊ីនបម្រើគេប\n"
+"  -w,--wdir=DIR\t\tថតដែលមានទំព័រម៉ាស៊ីនបម្រើគេប"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     កំណត់កម្រិតដោះបញ្ហា ចំនួនគត់រវាង 0 និង 3"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   កំណត់ឯកសារកំណត់ត្រាទៅ PATH"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH កំណត់ឯកសារកំណត់ត្រាឧបករណ៍ចាប់សញ្ញាទៅ PATH"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S កំណត់ចន្លោះពេលកំណត់ត្រាឧបករណ៍ចាប់សញ្ញាទៅ S (វិនាទី)"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "ការចូលប្រើធនធានត្រូវបានបដិសេធ ផ្លូវពិតរបស់ %s គឺ %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "មិនអាចទទួលបានផ្លូវពិតរបស់ %s"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "សំណើ HTTP: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "បើកមុខងារដោះបញ្ហា: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "ថតម៉ាស៊ីនបម្រើគេបមិនមានទេ។\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "រកមិនឃើញឧបករណ៍ចាប់សញ្ញា។"
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "បរាជ័យក្នុងការបង្កើតម៉ាស៊ីនបម្រើគេប។"
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "ម៉ាស៊ីនបម្រើគេបបានចាប់ផ្តើមនៅច្រក: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "ថត WWW: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "បរាជ័យក្នុងការបើកមុខងារកំណត់ត្រាឧបករណ៍ចាប់សញ្ញា។"
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork គឺជាកម្មវិធី GTK+ សម្រាប់តាមដានឧបករណ៍ចាប់សញ្ញាផ្នែករឹង"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "រក្សាសិទ្ធិ(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "អំពី Psensor"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "បរាជ័យក្នុងការផ្ទុករូបសញ្ញា psensorfork។"
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "គ្មានក្រាហ្វិកត្រូវបានបើក"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "ការជូនដំណឹងសីតុណ្ហភាព"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "ការជូនដំណឹងល្បឿនកង្ហារ"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: បរាជ័យក្នុងការតភ្ជាប់ទៅ: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: ខ្លឹមសារមិនត្រឹមត្រូវ: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: JSON មិនត្រឹមត្រូវ: %s"

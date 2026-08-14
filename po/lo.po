@@ -1,0 +1,455 @@
+# Lao translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Lao\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "ບໍ່ຮູ້ຈັກ"
+
+#: src/ui_sensorpref.c:310
+msgid "Hide"
+msgstr "ເຊື່ອງ"
+
+#: src/ui_sensorpref.c:316
+msgid "Preferences"
+msgstr "ການຕັ້ງຄ່າ"
+
+#: src/ui_sensorpref.c:322
+msgid "Select sensor color"
+msgstr "ເລືອກສີເຊັນເຊີ"
+
+#: src/cfg.c:118
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "ໂຫຼດໄຟລ໌ glade %s ລົ້ມເຫຼວ: %s"
+
+#: src/cfg.c:145
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "ສ້າງໄຟອັນເລກ %s ລົ້ມເຫຼວ: %s"
+
+#: src/cfg.c:178
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "ໂຫຼດໄຟລ໌ຕັ້ງຄ່າ %s ລົ້ມເຫຼວ: %s"
+
+#: src/cfg.c:205
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "ບັນທຶກໄຟລ໌ຕັ້ງຄ່າ %s ລົ້ມເຫຼວ."
+
+#: src/main.c:52
+msgid ""
+"Copyright (C) 2010-2016 jeanfi@gmail.com\n"
+"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl."
+"html>.\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law."
+msgstr ""
+"ລິ້ງສະເໝີສິດ (C) 2010-2016 jeanfi@gmail.com\n"
+"ໃບອະນຸຍາດ GPLv3+: GNU GPL ເວີຊັນ 3 ຫຼືຫຼັງ <http://gnu.org/licenses/gpl.html>.\n"
+"ນີ້ແມ່ນຊອບແວຟຣີ: ທ່ານສາມາດປ່ຽນແປງ ແລະ ຈຳໜ່າຍຄືນໄດ້.\n"
+"ບໍ່ມີການຮັບປະກັນ, ຕາມທີ່ກົດໝາຍອະນຸຍາດ."
+
+#: src/main.c:60
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "ວິທີໃຊ້: %s [OPTION]...\n"
+
+#: src/main.c:62
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork ແມ່ນຄຳສັ່ງ GTK+ ສຳລັບຕິດຕາມເຊັນເຊີຮາດແວ, ລວມທັງອຸນຫະພູມ ແລະ ຄວາມໄວພັດລົມ."
+
+#: src/main.c:65
+msgid "Options:"
+msgstr "ຕົວເລືອກ:"
+
+#: src/main.c:67
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          ສະແດງຄວາມຊ່ວຍເຫຼືອນີ້ ແລະ ອອກ\n"
+"  -v, --version       ສະແດງຂໍ້ມູນເວີຊັນ ແລະ ອອກ"
+
+#: src/main.c:71
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       URL ຂອງ psensor-server,\n"
+"                      ຕົວຢ່າງ: http://hostname:3131"
+
+#: src/main.c:75
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr ""
+"  -n, --new-instance  ບັງຄັບສ້າງ psensorforkapplication ໃໝ່"
+
+#: src/main.c:78
+msgid ""
+"  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr ""
+"  -d, --debug=LEVEL   ຕັ້ງລະດັບແກ້ໄຂ, ຈຳນວນເຕັມລະຫວ່າງ 0 ຫາ 3"
+
+#: src/main.c:82
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "ລາຍງານບັກທີ່: %s\n"
+
+#: src/main.c:84
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "ໜ້າເອກະລັກ %s: <%s>\n"
+
+#: src/main.c:104
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork ບໍ່ໄດ້ຖືກຄອມໄພລ໌ກັບການສະໜັບສະໜູນເຊັນເຊີໄກ."
+
+#: src/main.c:110
+msgid "Enables debug mode."
+msgstr "ເປີດໂໝດແກ້ໄຂ."
+
+#: src/main.c:116
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "ລອງ `%s --help' ສຳລັບຂໍ້ມູນເພີ່ມເຕີມ.\n"
+
+#: src/main.c:130
+msgid "A psensorforkinstance already exists."
+msgstr "ມີ psensorforkinstance ຢູ່ແລ້ວ."
+
+#: src/main.c:145
+msgid "Failed to create thread for monitoring sensors"
+msgstr "ສ້າງເສັ້ນໃໝ່ສຳລັບຕິດຕາມເຊັນເຊີລົ້ມເຫຼວ"
+
+#: src/lib/lmsensor.c:150
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: ບໍ່ສາມາດໄດ້ຮັບຄ່າຂອງ subfeature %s: %s."
+
+#: src/lib/lmsensor.c:156
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: ປະເພດຄຸນສົມບັດຜິດ."
+
+#: src/lib/lmsensor.c:230
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:232
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/nvidia.c:100
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:236
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:238
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:250
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: ການເລີ່ມຕົ້ນລົ້ມເຫຼວ: %s."
+
+#: src/lib/measure.c:80
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/measure.c:82
+msgid "%"
+msgstr "%"
+
+#: src/lib/measure.c:84
+msgid "N/A"
+msgstr "ບໍ່ມີ"
+
+#: src/lib/nvidia.c:120
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: ຊື່ຜະລິດຕະພັນ NVIDIA ບໍ່ຮູ້ຈັກສຳລັບ GPU %d"
+
+#: src/lib/nvidia.c:126
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: ດຶງຊື່ຜະລິດຕະພັນ NVIDIA ສຳລັບ GPU %d ລົ້ມເຫຼວ"
+
+#: src/lib/nvidia.c:140
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: ດຶງການວັດແທກປະເພດ %x ສຳລັບ NVIDIA GPU %d ລົ້ມເຫຼວ"
+
+#: src/lib/nvidia.c:160
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: ບໍ່ສາມາດເປີດການເຊື່ອມຕໍ່ໄປ X11 server."
+
+#: src/lib/nvidia.c:170
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: ດຶງຂໍ້ມູນ NVIDIA ລົ້ມເຫຼວ."
+
+#: src/lib/nvidia.c:180
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: ດຶງຈຳນວນພັດລົມລົ້ມເຫຼວ."
+
+#: src/lib/slog.c:60
+msgid "HOME variable not set."
+msgstr "ຕົວແປ HOME ບໍ່ໄດ້ຕັ້ງຄ່າ."
+
+#: src/lib/slog.c:70
+msgid "Sensor log file already open."
+msgstr "ໄຟລ໌ບັນທຶກເຊັນເຊີເປີດຢູ່ແລ້ວ."
+
+#: src/lib/slog.c:80
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ບັນທຶກເຊັນເຊີ: %s."
+
+#: src/lib/slog.c:90
+msgid "Sensor log file not open."
+msgstr "ໄຟລ໌ບັນທຶກເຊັນເຊີບໍ່ໄດ້ເປີດ."
+
+#: src/lib/slog.c:100
+msgid "Sensor log not open, cannot close."
+msgstr "ບັນທຶກເຊັນເຊີບໍ່ໄດ້ເປີດ, ບໍ່ສາມາດປິດ."
+
+#: src/lib/amd.c:60
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ບໍ່ພົບຫໍສະໝຸດ ADL."
+
+#: src/lib/amd.c:70
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ຂາດ API ຂອງ ADL."
+
+#: src/lib/amd.c:80
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ເລີ່ມຕົ້ນ ADL ລົ້ມເຫຼວ."
+
+#: src/lib/amd.c:90
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: ບໍ່ສາມາດໄດ້ຮັບຈຳນວນ adapter."
+
+#: src/lib/amd.c:100
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "ຈຳນວນ AMD/ATI adapters: %d"
+
+#: src/lib/amd.c:110
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "ຈຳນວນ AMD/ATI adapters ທີ່ໃຊ້ງານ: %d"
+
+#: src/lib/pgtop2.c:60
+msgid "CPU usage"
+msgstr "ການນຳໃຊ້ CPU"
+
+#: src/lib/pgtop2.c:62
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:70
+msgid "free memory"
+msgstr "memory ວ່າງ"
+
+#: src/lib/pgtop2.c:72
+msgid "memory"
+msgstr "memory"
+
+#: src/lib/plog.c:50
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ບັນທຶກ: %s"
+
+#: src/lib/ptime.c:40
+msgid "gettimeofday failed."
+msgstr "gettimeofday ລົ້ມເຫຼວ."
+
+#: src/lib/pudisks2.c:60
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: ບໍ່ສາມາດໄດ້ຮັບ udisks2 client"
+
+#: src/lib/pudisks2.c:80
+msgid "Disk"
+msgstr "ດິສ্ক"
+
+#: src/lib/hdd_hddtemp.c:50
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: ເປີດ socket ລົ້ມເຫຼວ."
+
+#: src/lib/hdd_hddtemp.c:60
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: ເປີດການເຊື່ອມຕໍ່ລົ້ມເຫຼວ."
+
+#: src/lib/hdd_hddtemp.c:70
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: ສະຕຣິງຜິດ: %s."
+
+#: src/lib/hdd_hddtemp.c:80
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() ລົ້ມເຫຼວ: %s."
+
+#: src/server/server.c:100
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>ມີຄຳຂໍຢຸດ server</p></body></html>"
+
+#: src/server/server.c:110
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>ບໍ່ພົບໜ້າ - ໄປທີ່ <a href='/'>ໜ້າຫຼັກ</a></p></body"
+
+#: src/server/server.c:120
+msgid "psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server ແມ່ນ HTTP server ສຳລັບຕິດຕາມເຊັນເຊີຮາດແວຈາກໄກ."
+
+#: src/server/server.c:130
+msgid ""
+"Usage: psensor-server [OPTION]...\n"
+"\n"
+"Options:\n"
+"\t-h, --help\tdisplay this help and exit\n"
+"\t-v, --version\tdisplay version information and exit\n"
+"\t-d, --debug=LEVEL\tset the debug level, integer between 0 and 3\n"
+"\t-p, --port=PORT\tset the port to listen on, default is 3131\n"
+"\t-w, --www-dir=DIR\tset the web server directory, default is /usr/share/psensor"
+msgstr ""
+"ວິທີໃຊ້: psensor-server [OPTION]...\n"
+"\n"
+"ຕົວເລືອກ:\n"
+"\t-h, --help\tສະແດງຄວາມຊ່ວຍເຫຼືອນີ້ ແລະ ອອກ\n"
+"\t-v, --version\tສະແດງຂໍ້ມູນເວີຊັນ ແລະ ອອກ\n"
+"\t-d, --debug=LEVEL\tຕັ້ງລະດັບແກ້ໄຂ, ຈຳນວນເຕັມລະຫວ່າງ 0 ຫາ 3\n"
+"\t-p, --port=PORT\tຕັ້ງ port ທີ່ຟັງ, ເລີ່ມຕົ້ນແມ່ນ 3131\n"
+"\t-w, --www-dir=DIR\tຕັ້ງໄຟອັນເລກ web server, ເລີ່ມຕົ້ນແມ່ນ /usr/share/psensor"
+
+#: src/server/server.c:150
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "ການເຂົ້າຫາຊັບພະຍາກອນຖືກປະຕິເສດ %s ເສັ້ນທາງຈິງແມ່ນ %s"
+
+#: src/server/server.c:160
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "ບໍ່ສາມາດໄດ້ຮັບເສັ້ນທາງຈິງຂອງ %s"
+
+#: src/server/server.c:170
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP Request: %s"
+
+#: src/server/server.c:180
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "ເປີດໂໝດແກ້ໄຂ: %d"
+
+#: src/server/server.c:190
+msgid "Webserver directory does not exist.\n"
+msgstr "ໄຟອັນເລກ web server ບໍ່ມີຢູ່.\n"
+
+#: src/server/server.c:200
+msgid "No sensors detected."
+msgstr "ບໍ່ພົບເຊັນເຊີ."
+
+#: src/server/server.c:210
+msgid "Failed to create Web server."
+msgstr "ສ້າງ Web server ລົ້ມເຫຼວ."
+
+#: src/server/server.c:220
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "Web server ເລີ່ມຕົ້ນແລ້ວເທິງ port: %d"
+
+#: src/server/server.c:230
+#, c-format
+msgid "WWW directory: %s"
+msgstr "ໄຟອັນເລກ WWW: %s"
+
+#: src/server/server.c:240
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/ui.c:100
+msgid "Failed to activate logging of sensors."
+msgstr "ເປີດໃຊ້ການບັນທຶກເຊັນເຊີລົ້ມເຫຼວ."
+
+#: src/ui.c:110
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork ແມ່ນຄຳສັ່ງ GTK+ ສຳລັບຕິດຕາມເຊັນເຊີຮາດແວ"
+
+#: src/ui.c:120
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "ລິ້ງສະເໝີສິດ(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:130
+msgid "About Psensor"
+msgstr "ກ່ຽວກັບ Psensor"
+
+#: src/ui.c:140
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:150
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:160
+msgid "Failed to load psensorforkicon."
+msgstr "ໂຫຼດ psensorforkicon ລົ້ມເຫຼວ."
+
+#: src/ui_graph.c:50
+msgid "No graphs enabled"
+msgstr "ບໍ່ມີກຣາຟທີ່ເປີດໃຊ້"
+
+#: src/ui_notify.c:60
+msgid "Temperature alert"
+msgstr "ເຕືອນອຸນຫະພູມ"
+
+#: src/ui_notify.c:70
+msgid "Fan speed alert"
+msgstr "ເຕືອນຄວາມໄວພັດລົມ"
+
+#: src/rsensor.c:50
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: ເຊື່ອມຕໍ່ໄປ: %s ລົ້ມເຫຼວ"
+
+#: src/rsensor.c:60
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: ເນື້ອຫາບໍ່ຖືກຕ້ອງ: %s"
+
+#: src/rsensor.c:70
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: JSON ບໍ່ຖືກຕ້ອງ: %s"

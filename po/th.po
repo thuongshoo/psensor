@@ -1,0 +1,470 @@
+# Thai translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "ซ่อน"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "เลือกสีของเซ็นเซอร์"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "ไม่สามารถโหลดไฟล์ glade %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "ไม่สามารถสร้างไดเรกทอรี %s: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "ไม่สามารถโหลดไฟล์การกำหนดค่า %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "ไม่สามารถบันทึกไฟล์การกำหนดค่า %s"
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"ลิขสิทธิ์ (C) %s jeanfi@gmail.com\n"
+"สัญญาอนุญาต GPLv2: GNU GPL เวอร์ชัน 2 หรือใหม่กว่า <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"นี่เป็นซอฟต์แวร์อิสระ: คุณมีอิสระในการเปลี่ยนแปลงและแจกจ่ายซ้ำ\n"
+"ไม่มีการรับประกัน ในขอบเขตที่กฎหมายอนุญาต\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "วิธีใช้: %s [ตัวเลือก]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork เป็นแอปพลิเคชัน GTK+ สำหรับตรวจสอบเซ็นเซอร์ฮาร์ดแวร์ รวมถึง "
+"อุณหภูมิและความเร็วพัดลม"
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "ตัวเลือก:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          แสดงความช่วยเหลือนี้และออก\n"
+"  -v, --version       แสดงข้อมูลเวอร์ชันและออก"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       URL ของ psensor-server,\n"
+"                      ตัวอย่าง: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  บังคับการสร้างแอปพลิเคชัน psensorfork ใหม่"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   ตั้งระดับการดีบัก จำนวนเต็มระหว่าง 0 ถึง 3"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "รายงานข้อผิดพลาดไปที่: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "หน้าเว็บหลักของ %s: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork ไม่ได้ถูกคอมไพล์พร้อมการรองรับเซ็นเซอร์ระยะไกล"
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "เปิดโหมดดีบัก"
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "ลองใช้ `%s --help' เพื่อข้อมูลเพิ่มเติม\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "มีอินสแตนซ์ psensorfork อยู่แล้ว"
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "ไม่สามารถสร้างเธรดสำหรับตรวจสอบเซ็นเซอร์"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: ไม่สามารถดึงค่าของฟีเจอร์ย่อย %s: %s"
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: ประเภทฟีเจอร์ไม่ถูกต้อง"
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "CPU Intel"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "CPU AMD"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "GPU NVIDIA"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "CPU VIA"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: การเริ่มต้นทำงานล้มเหลว: %s"
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "N/A"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: ชื่อผลิตภัณฑ์ NVIDIA ที่ไม่ทราบสำหรับ GPU %d"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: ไม่สามารถดึงชื่อผลิตภัณฑ์ NVIDIA สำหรับ GPU %d"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: ไม่สามารถดึงการวัดประเภท %x สำหรับ GPU NVIDIA %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: ไม่สามารถเปิดการเชื่อมต่อกับเซิร์ฟเวอร์ X11"
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: ไม่สามารถดึงข้อมูล NVIDIA"
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: ไม่สามารถดึงจำนวนพัดลม"
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "ไม่ได้ตั้งค่าตัวแปร HOME"
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "ไฟล์บันทึกเซ็นเซอร์เปิดอยู่แล้ว"
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "ไม่สามารถเปิดไฟล์บันทึกเซ็นเซอร์: %s"
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "ไฟล์บันทึกเซ็นเซอร์ไม่ได้เปิด"
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "บันทึกเซ็นเซอร์ไม่ได้เปิด ไม่สามารถปิดได้"
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ไม่พบไลบรารี ADL"
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ขาด API ของ ADL"
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ไม่สามารถเริ่มต้น ADL ได้"
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: ไม่สามารถดึงจำนวนอะแดปเตอร์"
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "จำนวนอะแดปเตอร์ AMD/ATI: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "จำนวนอะแดปเตอร์ AMD/ATI ที่ใช้งานอยู่: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "การใช้งาน CPU"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "หน่วยความจำว่าง"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "หน่วยความจำ"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "ไม่สามารถเปิดไฟล์บันทึก: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday ล้มเหลว"
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: ไม่สามารถไคลเอนต์ udisks2 ได้"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "ดิสก์"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: ไม่สามารถเปิดซ็อกเก็ต"
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: ไม่สามารถเปิดการเชื่อมต่อ"
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: สตริงไม่ถูกต้อง: %s"
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() ล้มเหลว: %s"
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>มีการร้องขอหยุดเซิร์ฟเวอร์</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>ไม่พบหน้า - ไปที่ <a href='/'>หน้าหลัก</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server เป็นเซิร์ฟเวอร์ HTTP สำหรับตรวจสอบเซ็นเซอร์ฮาร์ดแวร์ระยะไกล"
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tแสดงความช่วยเหลือนี้และออก\n"
+"  -v, --version\t\tแสดงข้อมูลเวอร์ชันและออก"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tพอร์ตเว็บเซิร์ฟเวอร์\n"
+"  -w,--wdir=DIR\t\tไดเรกทอรีที่มีหน้าเว็บเซิร์ฟเวอร์"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     ตั้งระดับการดีบัก จำนวนเต็มระหว่าง 0 ถึง 3"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   ตั้งไฟล์บันทึกเป็น PATH"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH ตั้งไฟล์บันทึกเซ็นเซอร์เป็น PATH"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S ตั้งช่วงเวลาบันทึกเซ็นเซอร์เป็น S (วินาที)"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "การเข้าถึงทรัพยากรถูกปฏิเสธ เส้นทางจริงของ %s คือ %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "ไม่สามารถดึงเส้นทางจริงของ %s"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "คำขอ HTTP: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "เปิดโหมดดีบัก: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "ไดเรกทอรีเว็บเซิร์ฟเวอร์ไม่มีอยู่\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "ไม่พบเซ็นเซอร์"
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "ไม่สามารถสร้างเว็บเซิร์ฟเวอร์"
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "เว็บเซิร์ฟเวอร์เริ่มทำงานที่พอร์ต: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "ไดเรกทอรี WWW: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "ไม่สามารถเปิดใช้งานการบันทึกเซ็นเซอร์"
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork เป็นแอปพลิเคชัน GTK+ สำหรับตรวจสอบเซ็นเซอร์ฮาร์ดแวร์"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "ลิขสิทธิ์(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "เกี่ยวกับ Psensor"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "ไม่สามารถโหลดไอคอน psensorfork"
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "ไม่มีกราฟที่เปิดใช้งาน"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "การแจ้งเตือนอุณหภูมิ"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "การแจ้งเตือนความเร็วพัดลม"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: ไม่สามารถเชื่อมต่อกับ: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: เนื้อหาไม่ถูกต้อง: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: JSON ไม่ถูกต้อง: %s"

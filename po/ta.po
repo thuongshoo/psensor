@@ -1,0 +1,473 @@
+# Tamil translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Tamil\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "தெரியாத"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "மறை"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "விருப்பத்தேர்வுகள்"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "சென்சார் நிறத்தைத் தேர்ந்தெடுக்கவும்"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade கோப்பை %s ஏற்ற முடியவில்லை: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "கோப்புறை %s உருவாக்க முடியவில்லை: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "கட்டமைப்பு கோப்பை %s ஏற்ற முடியவில்லை: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "கட்டமைப்பு கோப்பை %s சேமிக்க முடியவில்லை."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"பதிப்புரிமை (C) %s jeanfi@gmail.com\n"
+"லைசன்ஸ் GPLv2: GNU GPL பதிப்பு 2 அல்லது அதற்குப் பிறகு "
+"<http://www.gnu.org/licenses/old-licenses/gpl-2.0.html>\n"
+"இது இலவச மென்பொருள்: அதை மாற்ற மற்றும் மறுவிநியோகிக்க நீங்கள் சுதந்திரமாக "
+"இருக்கிறீர்கள்.\n"
+"சட்டத்தால் அனுமதிக்கப்பட்ட அளவிற்கு எந்த உத்தரவாதமும் இல்லை.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "பயன்பாடு: %s [விருப்பம்]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork என்பது வன்பொருள் சென்சார்களைக் கண்காணிக்க ஒரு GTK+ பயன்பாடு, "
+"வெப்பநிலைகள் மற்றும் விசரின் வேகங்கள் அடங்கும்."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "விருப்பங்கள்:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          இந்த உதவியைக் காட்டு மற்றும் வெளியேறு\n"
+"  -v, --version       பதிப்பு தகவலைக் காட்டு மற்றும் வெளியேறு"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server இன் URL,\n"
+"                      எடுத்துக்காட்டு: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  புதிய psensorfork பயன்பாட்டை உருவாக்க கட்டாயப்படுத்து"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   பிழைநீக்க நிலையை அமை, 0 மற்றும் 3 இடையே முழு எண்"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "பிழைகளை அறிவிக்க: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s முகப்பு: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork தொலைதூர சென்சார் ஆதரவுடன் கம்பைல் செய்யப்படவில்லை."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "பிழைநீக்க முறையை இயக்குகிறது."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "மேலும் தகவலுக்கு `%s --help' முயற்சிக்கவும்.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "ஒரு psensorfork instance ஏற்கனவே உள்ளது."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "சென்சார்களைக் கண்காணிக்க சரடு உருவாக்க முடியவில்லை"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: subfeature %s இன் மதிப்பைப் பெற முடியவில்லை: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: தவறான அம்ச வகை."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: தொடக்க தோல்வி: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "பொருந்தாதது"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d க்கு தெரியாத NVIDIA தயாரிப்பு பெயர்"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d க்கான NVIDIA தயாரிப்பு பெயரைப் பெற முடியவில்லை"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: %x வகை அளவீட்டைப் பெற முடியவில்லை - NVIDIA GPU %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 சேவையகத்துடன் இணைப்பைத் திறக்க முடியவில்லை."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA தகவலைப் பெற முடியவில்லை."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: விசரின் எண்ணிக்கையைப் பெற முடியவில்லை."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME மாறி அமைக்கப்படவில்லை."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "சென்சார் பதிவு கோப்பு ஏற்கனவே திறக்கப்பட்டுள்ளது."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "சென்சார் பதிவு கோப்பைத் திறக்க முடியவில்லை: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "சென்சார் பதிவு கோப்பு திறக்கப்படவில்லை."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "சென்சார் பதிவு திறக்கப்படவில்லை, மூட முடியாது."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL நூலகத்தைக் கண்டறிய முடியவில்லை."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL இன் API விடுபட்டது."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL ஐ தொடங்க முடியவில்லை."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: அடாப்டர்களின் எண்ணிக்கையைப் பெற முடியவில்லை."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI அடாப்டர்களின் எண்ணிக்கை: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "செயலில் உள்ள AMD/ATI அடாப்டர்களின் எண்ணிக்கை: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU பயன்பாடு"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "இலவச நினைவகம்"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "நினைவகம்"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "பதிவு கோப்பைத் திறக்க முடியவில்லை: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday தோல்வியடைந்தது."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 கிளையண்டைப் பெற முடியவில்லை"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "வட்டு"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: சாக்கெட்டைத் திறக்க முடியவில்லை."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: இணைப்பைத் திறக்க முடியவில்லை."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: தவறான சரம்: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() தோல்வி: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>சேவையக நிறுத்தம் கோரப்பட்டது</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>பக்கம் கிடைக்கவில்லை - <a href='/'>முதன்மை பக்கத்திற்குச் "
+"செல்லவும்</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server என்பது தொலைவாக வன்பொருள் சென்சார்களைக் கண்காணிக்க ஒரு HTTP "
+"சேவையகம்."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tஇந்த உதவியைக் காட்டு மற்றும் வெளியேறு\n"
+"  -v, --version\t\tபதிப்பு தகவலைக் காட்டு மற்றும் வெளியேறு"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tவெப் சேவையக போர்ட்\n"
+"  -w,--wdir=DIR\t\tவெப் சேவையக பக்கங்களைக் கொண்ட கோப்புறை"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     பிழைநீக்க நிலையை அமை, 0 மற்றும் 3 இடையே முழு எண்"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   பதிவு கோப்பை PATH க்கு அமை"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH சென்சார் பதிவு கோப்பை PATH க்கு அமை"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S சென்சார் பதிவு இடைவெளியை S (வினாடிகள்) க்கு அமை"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "வள அணுகல் மறுக்கப்பட்டது %s இன் உண்மையான பாதை %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s இன் உண்மையான பாதையைப் பெற முடியவில்லை"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP கோரிக்கை: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "பிழைநீக்க முறையை இயக்குகிறது: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "வெப் சேவையக கோப்புறை இல்லை.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "சென்சார்கள் கண்டறியப்படவில்லை."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "வெப் சேவையகத்தை உருவாக்க முடியவில்லை."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "வெப் சேவையகம் போர்ட்டில் தொடங்கியது: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW கோப்புறை: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "சென்சார்களின் பதிவைச் செயல்படுத்த முடியவில்லை."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork என்பது வன்பொருள் சென்சார்களைக் கண்காணிக்க ஒரு GTK+ பயன்பாடு"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "பதிப்புரிமை(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor பற்றி"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon ஐ ஏற்ற முடியவில்லை."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "விளக்கப்படங்கள் எதுவும் இயக்கப்படவில்லை"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "வெப்பநிலை எச்சரிக்கை"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "விசரின் வேக எச்சரிக்கை"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: இணைக்க முடியவில்லை: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: தவறான உள்ளடக்கம்: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: தவறான JSON: %s"

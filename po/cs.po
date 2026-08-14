@@ -1,0 +1,470 @@
+# Czech translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-28 09:20+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "Neznámý"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "Skrýt"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "Předvolby"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "Vybrat barvu senzoru"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "Selhání při načítání souboru glade %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "Selhání při vytváření adresáře %s: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "Selhání při načítání konfiguračního souboru %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "Selhání při ukládání konfiguračního souboru %s."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"Autorská práva (C) %s jeanfi@gmail.com\n"
+"Licence GPLv2: GNU GPL verze 2 nebo novější <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"Toto je svobodný software: můžete jej volně měnit a šířit.\n"
+"NENÍ ZÁRUKA, v rozsahu povoleném zákonem.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "Použití: %s [MOŽNOST]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork je aplikace GTK+ pro monitorování hardwarových senzorů, včetně "
+"teplot a otáček ventilátorů."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "Možnosti:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          zobrazit tuto nápovědu a ukončit\n"
+"  -v, --version       zobrazit informace o verzi a ukončit"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       URL serveru psensor,\n"
+"                      příklad: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  vynutit vytvoření nové aplikace psensorfork"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   nastavit úroveň ladění, celé číslo mezi 0 a 3"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "Hlášení chyb na: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "Domovská stránka %s: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork nebyl zkompilován s podporou vzdálených senzorů."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "Povoluje režim ladění."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "Zkuste `%s --help' pro více informací.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "Instance psensorfork již existuje."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "Selhání při vytváření vlákna pro monitorování senzorů"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: Nelze získat hodnotu subsnzoru %s: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: Nesprávný typ funkce."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Procesor Intel"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "Procesor AMD"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "GPU NVIDIA"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "Procesor VIA"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: selhání inicializace: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "N/A"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: Neznámý název produktu NVIDIA pro GPU %d"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: Selhání při získávání názvu produktu NVIDIA pro GPU %d"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: Selhání při získávání měření typu %x pro GPU NVIDIA %d"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: Nelze otevřít připojení k serveru X11."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: Selhání při získávání informací NVIDIA."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Selhání při získávání počtu ventilátorů."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "Proměnná HOME není nastavena."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "Soubor protokolu senzorů je již otevřen."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "Nelze otevřít soubor protokolu senzorů: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "Soubor protokolu senzorů není otevřen."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "Protokol senzorů není otevřen, nelze zavřít."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: nelze najít knihovnu ADL."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: chybí rozhraní API ADL."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: selhání inicializace ADL."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: nelze získat počet adaptérů."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "Počet adaptérů AMD/ATI: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "Počet aktivních adaptérů AMD/ATI: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "Využití CPU"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "volná paměť"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "paměť"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "Nelze otevřít soubor protokolu: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday selhalo."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: nelze získat klienta udisks2"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "Disk"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: selhání otevírání socketu."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: selhání otevírání připojení."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: nesprávný řetězec: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: selhání sk_disk_open(): %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>Žádost o zastavení serveru</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>Stránka nenalezena - Přejít na <a href='/'>hlavní stránku</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server je HTTP server pro vzdálené monitorování hardwarových senzorů."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tzobrazit tuto nápovědu a ukončit\n"
+"  -v, --version\t\tzobrazit informace o verzi a ukončit"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tport webového serveru\n"
+"  -w,--wdir=DIR\t\tadresář obsahující stránky webového serveru"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     nastavit úroveň ladění, celé číslo mezi 0 a 3"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   nastavit soubor protokolu na PATH"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH nastavit soubor protokolu senzorů na PATH"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S nastavit interval protokolu senzorů na S (sekundy)"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "Přístup k prostředku odepřen %s skutečná cesta je %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "Nelze získat skutečnou cestu %s"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "Požadavek HTTP: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "Povoluje režim ladění: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "Adresář webového serveru neexistuje.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "NebylyDetekovány žádné senzory."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "Selhání při vytváření webového serveru."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "Webový server spuštěn na portu: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "Adresář WWW: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "Selhání při aktivaci protokolování senzorů."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork je aplikace GTK+ pro monitorování hardwarových senzorů"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "Autorská práva(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "O aplikaci Psensor"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "Čeští překladatelé"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "Domovská stránka psensorfork"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "Selhání při načítání ikony psensorfork."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "Žádné grafy nejsou povoleny"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "Výstraha teploty"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "Výstraha otáček ventilátoru"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: Selhání připojení k: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: Neplatný obsah: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: Neplatný JSON: %s"

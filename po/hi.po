@@ -1,0 +1,470 @@
+# Hindi translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-28 09:20+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "अज्ञात"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "छिपाएं"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "प्राथमिकताएं"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "सेंसर रंग चुनें"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade फ़ाइल लोड करने में विफल %s: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "निर्देशिका बनाने में विफल %s: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "कॉन्फ़िगरेशन फ़ाइल लोड करने में विफल %s: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "कॉन्फ़िगरेशन फ़ाइल सहेजने में विफल %s."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"कॉपीराइट (C) %s jeanfi@gmail.com\n"
+"लाइसेंस GPLv2: GNU GPL संस्करण 2 या बाद में <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"यह मुफ़्त सॉफ़्टवेयर है: आप इसे स्वतंत्र रूप से बदल और पुनः वितरित कर सकते हैं।\n"
+"कानून द्वारा अनुमत सीमा तक, कोई वारंटी नहीं है।\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "उपयोग: %s [विकल्प]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork हार्डवेयर सेंसर की निगरानी के लिए एक GTK+ एप्लिकेशन है, जिसमें "
+"तापमान और पंखे की गति शामिल है।"
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "विकल्प:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          यह सहायता प्रदर्शित करें और बाहर निकलें\n"
+"  -v, --version       संस्करण जानकारी प्रदर्शित करें और बाहर निकलें"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server का URL,\n"
+"                      उदाहरण: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  नए psensorforkapplication के निर्माण को बाध्य करें"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   डीबग स्तर सेट करें, 0 और 3 के बीच पूर्णांक"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "बग की रिपोर्ट करें: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s होम पेज: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork को रिमोट सेंसर समर्थन के साथ संकलित नहीं किया गया है।"
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "डीबग मोड सक्षम करता है।"
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "अधिक जानकारी के लिए `%s --help' आज़माएं।\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "एक psensorforkinstance पहले से मौजूद है।"
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "सेंसर की निगरानी के लिए थ्रेड बनाने में विफल"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: subfeature %s का मान प्राप्त नहीं कर सकते: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: गलत फीचर प्रकार।"
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: आरंभीकरण विफलता: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "लागू नहीं"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d के लिए अज्ञात NVIDIA उत्पाद नाम"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d के लिए NVIDIA उत्पाद नाम प्राप्त करने में विफल"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: प्रकार %x के माप को NVIDIA GPU %d के लिए प्राप्त करने में विफल"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 सर्वर से कनेक्शन नहीं खोल सकते।"
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA जानकारी प्राप्त करने में विफल।"
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: पंखों की संख्या प्राप्त करने में विफल।"
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME वेरिएबल सेट नहीं है।"
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "सेंसर लॉग फ़ाइल पहले से खुली है।"
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "सेंसर लॉग फ़ाइल नहीं खोल सकते: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "सेंसर लॉग फ़ाइल खुली नहीं है।"
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "सेंसर लॉग खुला नहीं है, बंद नहीं कर सकते।"
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL लाइब्रेरी नहीं मिली।"
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL का API गुम है।"
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL को आरंभ करने में विफल।"
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: एडाप्टरों की संख्या प्राप्त नहीं कर सकते।"
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI एडाप्टरों की संख्या: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "सक्रिय AMD/ATI एडाप्टरों की संख्या: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU उपयोग"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "मुक्त मेमोरी"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "मेमोरी"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "लॉग फ़ाइल नहीं खोल सकते: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday विफल।"
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 क्लाइंट प्राप्त नहीं कर सकते"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "डिस्क"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: सॉकेट खोलने में विफल।"
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: कनेक्शन खोलने में विफल।"
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: गलत स्ट्रिंग: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() विफलता: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>सर्वर स्टॉप का अनुरोध किया गया</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>पृष्ठ नहीं मिला - <a href='/'>मुख्य पृष्ठ</a> पर जाएं</p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr ""
+"psensor-server दूरस्थ रूप से हार्डवेयर सेंसर की निगरानी के लिए एक HTTP सर्वर है।"
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tयह सहायता प्रदर्शित करें और बाहर निकलें\n"
+"  -v, --version\t\tसंस्करण जानकारी प्रदर्शित करें और बाहर निकलें"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tवेबसर्वर पोर्ट\n"
+"  -w,--wdir=DIR\t\tवेबसर्वर पृष्ठों वाली निर्देशिका"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     डीबग स्तर सेट करें, 0 और 3 के बीच पूर्णांक"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   लॉग फ़ाइल को PATH पर सेट करें"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH सेंसर लॉग फ़ाइल को PATH पर सेट करें"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S सेंसर लॉग अंतराल को S (सेकंड) पर सेट करें"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "संसाधन एक्सेस अस्वीकृत %s वास्तविक पथ %s है"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s का वास्तविक पथ प्राप्त नहीं कर सकते"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP अनुरोध: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "डीबग मोड सक्षम करता है: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "वेबसर्वर निर्देशिका मौजूद नहीं है।\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "कोई सेंसर नहीं मिला।"
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "वेब सर्वर बनाने में विफल।"
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "वेब सर्वर पोर्ट पर शुरू हुआ: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW निर्देशिका: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "सेंसर लॉगिंग सक्रिय करने में विफल।"
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork हार्डवेयर सेंसर की निगरानी के लिए एक GTK+ एप्लिकेशन है"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "कॉपीराइट(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor के बारे में"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "हिंदी अनुवादक"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorfork होमपेज"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon लोड करने में विफल।"
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "कोई ग्राफ़ सक्षम नहीं"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "तापमान चेतावनी"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "पंखे की गति चेतावनी"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: से कनेक्ट करने में विफल: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: अमान्य सामग्री: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: अमान्य JSON: %s"

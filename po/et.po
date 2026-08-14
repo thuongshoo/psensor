@@ -1,0 +1,432 @@
+# Estonian translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Estonian\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:310
+msgid "Unknown"
+msgstr "Tundmatu"
+
+#: src/ui_sensorpref.c:311
+msgid "Hide"
+msgstr "Peida"
+
+#: src/ui_sensorpref.c:312
+msgid "Preferences"
+msgstr "Eelistused"
+
+#: src/ui_sensorpref.c:313
+msgid "Select sensor color"
+msgstr "Vali anduri värv"
+
+#: src/cfg.c:118
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "Glade faili %s laadimine ebaõnnestus: %s"
+
+#: src/cfg.c:126
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "Kataloogi %s loomine ebaõnnestus: %s"
+
+#: src/cfg.c:145
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "Seadistusfaili %s laadimine ebaõnnestus: %s"
+
+#: src/cfg.c:153
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "Seadistusfaili %s salvestamine ebaõnnestus."
+
+#: src/ui.c:120
+msgid ""
+"Copyright (C) 2010-2016 jeanfi@gmail.com\n"
+"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law."
+msgstr ""
+"Copyright (C) 2010-2016 jeanfi@gmail.com\n"
+"Litsents GPLv3+: GNU GPL versioon 3 või uuem <http://gnu.org/licenses/gpl.html>.\n"
+"See on vaba tarkvara: teil on vabadus seda muuta ja edasi levitada.\n"
+"TAGATIST ei ole, määral kui seadus lubab."
+
+#: src/main.c:52
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "Kasutamine: %s [VALIK]...\n"
+
+#: src/main.c:53
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork on GTK+ rakendus riistvara andurite jälgimiseks, sealhulgas "
+"temperatuuride ja ventilaatorite pöörete jaoks."
+
+#: src/main.c:54
+msgid "Options:"
+msgstr "Valikud:"
+
+#: src/main.c:55
+msgid "  -d, --debug            Enables debug mode."
+msgstr "  -d, --debug            Võimaldab silumisrežiimi."
+
+#: src/main.c:56
+msgid "  -h, --help             Print this help and exit."
+msgstr "  -h, --help             Prindi see abi ja välju."
+
+#: src/main.c:57
+msgid "  -v, --version          Print version and exit."
+msgstr "  -v, --version          Prindi versioon ja välju."
+
+#: src/main.c:58
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "Teata vigadest: %s\n"
+
+#: src/main.c:59
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s koduleht: <%s>\n"
+
+#: src/main.c:60
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork ei ole kompileeritud kaugsensorite toega."
+
+#: src/main.c:61 src/server/server.c:88
+msgid "Enables debug mode."
+msgstr "Võimaldab silumisrežiimi."
+
+#: src/main.c:62
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "Proovige `%s --help' rohkem teabe saamiseks.\n"
+
+#: src/main.c:70
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance on juba olemas."
+
+#: src/main.c:80
+msgid "Failed to create thread for monitoring sensors"
+msgstr "Lõime loomine andurite jälgimiseks ebaõnnestus"
+
+#: src/lib/measure.c:80
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: Alamooduli väärtuse %s hankimine ebaõnnestus: %s."
+
+#: src/lib/measure.c:85
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: Vale omaduse tüüp."
+
+#: src/lib/measure.c:90
+#, c-format
+msgid "Intel CPU"
+msgstr "Inteli CPU"
+
+#: src/lib/measure.c:91
+#, c-format
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/measure.c:92
+#, c-format
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/measure.c:93
+#, c-format
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/measure.c:94
+#, c-format
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/measure.c:95
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: lähtestamine ebaõnnestus: %s."
+
+#: src/lib/measure.c:96
+#, c-format
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/measure.c:97
+#, c-format
+msgid "%"
+msgstr "%"
+
+#: src/lib/measure.c:98
+#, c-format
+msgid "N/A"
+msgstr "Ei kohaldu"
+
+#: src/lib/nvidia.c:60
+#, c-format
+msgid "NVIDIA: cannot found NV-CONTROL X extension."
+msgstr "NVIDIA: NV-CONTROL X laiendit ei leitud."
+
+#: src/lib/nvidia.c:65
+#, c-format
+msgid "NVIDIA: cannot get the number of GPU."
+msgstr "NVIDIA: GPU arvu hankimine ebaõnnestus."
+
+#: src/lib/nvidia.c:70
+#, c-format
+msgid "Number of NVIDIA GPU: %d"
+msgstr "NVIDIA GPU de arv: %d"
+
+#: src/lib/nvidia.c:75
+#, c-format
+msgid "NVIDIA: cannot get the number of cores."
+msgstr "NVIDIA: tuumade arvu hankimine ebaõnnestus."
+
+#: src/lib/nvidia.c:80
+#, c-format
+msgid "Number of NVIDIA GPU cores: %d"
+msgstr "NVIDIA GPU tuumade arv: %d"
+
+#: src/lib/nvidia.c:85
+#, c-format
+msgid "NVIDIA: cannot get the number of memory."
+msgstr "NVIDIA: mäluarvu hankimine ebaõnnestus."
+
+#: src/lib/nvidia.c:90
+#, c-format
+msgid "Number of NVIDIA GPU memory: %d"
+msgstr "NVIDIA GPU mäluarv: %d"
+
+#: src/lib/nvidia.c:95
+#, c-format
+msgid "NVIDIA: cannot get the number of fan."
+msgstr "NVIDIA: ventilaatorite arvu hankimine ebaõnnestus."
+
+#: src/lib/nvidia.c:100
+#, c-format
+msgid "Number of NVIDIA GPU fan: %d"
+msgstr "NVIDIA GPU ventilaatorite arv: %d"
+
+#: src/lib/slog.c:45
+msgid "HOME variable not set."
+msgstr "HOME muutuja ei ole seatud."
+
+#: src/lib/slog.c:50
+msgid "Sensor log file already open."
+msgstr "Anduri logifail on juba avatud."
+
+#: src/lib/slog.c:55
+msgid "Sensor log file not open."
+msgstr "Anduri logifail ei ole avatud."
+
+#: src/lib/slog.c:60
+msgid "Sensor log not open, cannot close."
+msgstr "Anduri logi ei ole avatud, ei saa sulgeda."
+
+#: src/lib/amd.c:60
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL teeki ei leitud."
+
+#: src/lib/amd.c:65
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL API on puudu."
+
+#: src/lib/amd.c:70
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL lähtestamine ebaõnnestus."
+
+#: src/lib/amd.c:75
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: adapterite arvu hankimine ebaõnnestus."
+
+#: src/lib/amd.c:80
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI adapterite arv: %d"
+
+#: src/lib/amd.c:85
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "Aktiivsete AMD/ATI adapterite arv: %d"
+
+#: src/lib/psensor.c:426
+msgid "CPU usage"
+msgstr "CPU kasutus"
+
+#: src/lib/psensor.c:427
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/psensor.c:428
+msgid "free memory"
+msgstr "vaba mälu"
+
+#: src/lib/psensor.c:429
+msgid "memory"
+msgstr "mälu"
+
+#: src/lib/plog.c:45
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "Logifaili avamine ebaõnnestus: %s"
+
+#: src/lib/ptime.c:40
+msgid "gettimeofday failed."
+msgstr "gettimeofday ebaõnnestus."
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 kliendi hankimine ebaõnnestus"
+
+#: src/lib/pudisks2.c:67
+msgid "Disk"
+msgstr "Ketas"
+
+#: src/lib/hdd_atasmart.c:45
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: sokli avamine ebaõnnestus."
+
+#: src/lib/hdd_atasmart.c:50
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: ühenduse avamine ebaõnnestus."
+
+#: src/lib/hdd_atasmart.c:55
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: vale string: %s."
+
+#: src/lib/hdd_atasmart.c:60
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() tõrge: %s."
+
+#: src/server/server.c:90
+msgid ""
+"<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>Serveri peatamine taotletud</p></body></html>"
+
+#: src/server/server.c:95
+msgid "psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server on HTTP server riistvara andurite kaugjälgimiseks."
+
+#: src/server/server.c:100
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "Allika juurdepääs keelatud %s tegelik tee on %s"
+
+#: src/server/server.c:105
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s tegeliku tee hankimine ebaõnnestus"
+
+#: src/server/server.c:110
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP päring: %s"
+
+#: src/server/server.c:115
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "Võimaldab silumisrežiimi: %d"
+
+#: src/server/server.c:120
+msgid "Webserver directory does not exist.\n"
+msgstr "Veebiserveri kataloogi ei eksisteeri.\n"
+
+#: src/server/server.c:125
+msgid "No sensors detected."
+msgstr "Andureid ei tuvastatud."
+
+#: src/server/server.c:130
+msgid "Failed to create Web server."
+msgstr "Veebiserveri loomine ebaõnnestus."
+
+#: src/server/server.c:135
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "Veebiserver algas pordil: %d"
+
+#: src/server/server.c:140
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW kataloog: %s"
+
+#: src/server/server.c:145
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:150
+msgid "Failed to activate logging of sensors."
+msgstr "Andurite logimise aktiveerimine ebaõnnestus."
+
+#: src/ui.c:100
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork on GTK+ rakendus riistvara andurite jälgimiseks"
+
+#: src/ui.c:101
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "Copyright(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:102
+msgid "About Psensor"
+msgstr "Teave Psensori kohta"
+
+#: src/ui.c:103
+msgid "translator-credits"
+msgstr "tõlkijad"
+
+#: src/ui.c:104
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:105
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon laadimine ebaõnnestus."
+
+#: src/ui_graph.c:50
+msgid "No graphs enabled"
+msgstr "Graafikuid ei ole aktiveeritud"
+
+#: src/ui_notify.c:60
+msgid "Temperature alert"
+msgstr "Temperatuuri hoiatus"
+
+#: src/ui_notify.c:65
+msgid "Fan speed alert"
+msgstr "Ventilaatori pöörde hoiatus"
+
+#: src/rsensor.c:45
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: Ühendamine saidile: %s ebaõnnestus"
+
+#: src/rsensor.c:50
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: Vale sisu: %s"
+
+#: src/rsensor.c:55
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: Vale JSON: %s"

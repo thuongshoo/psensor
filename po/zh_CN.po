@@ -5,9 +5,9 @@
 # Initial Chinese translation from 大宝 <linux.dabao@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: psensor\n"
+"Project-Id-Version: psensorfork\n"
 "Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
-"POT-Creation-Date: 2025-12-05 09:31+0000\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
 "PO-Revision-Date: 2014-09-11 21:24+0000\n"
 "Last-Translator: Jean-Philippe Orsini <Unknown>\n"
 "Language-Team: Chinese (simplified)\n"
@@ -18,613 +18,245 @@ msgstr ""
 "X-Launchpad-Export-Date: 2014-09-21 08:56+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 
-#: src/cfg.c:528
-#, fuzzy, c-format
+#: src/cfg.c:561
+#, c-format
 msgid "Failed to create the directory %s: %s"
-msgstr "无法创建网络服务器。"
+msgstr "无法创建目录 %s：%s"
 
-#: src/cfg.c:575
-#, fuzzy, c-format
+#: src/cfg.c:603
+#, c-format
 msgid "Failed to load configuration file %s: %s"
-msgstr "无法激活监测器日志。"
+msgstr "无法加载配置文件 %s：%s"
 
-#: src/cfg.c:600
-#, fuzzy, c-format
+#: src/cfg.c:624
+#, c-format
 msgid "Failed to save configuration file %s."
-msgstr "无法激活监测器日志。"
+msgstr "无法保存配置文件 %s。"
 
-#: src/glade/psensor.glade:6 src/glade/psensor-appindicator.glade:6
-msgid "About"
-msgstr "关于"
-
-#: src/glade/psensor.glade:10 src/glade/psensor-appindicator.glade:10
-#: src/glade/psensor-appindicator.glade:11
-#: src/glade/psensor-appindicator.glade:20 src/ui_sensorlist.c:267
-msgid "Preferences"
-msgstr "首选项"
-
-#: src/glade/psensor.glade:14 src/glade/psensor-appindicator.glade:24
-msgid "Quit"
-msgstr "退出"
-
-#: src/glade/psensor.glade:18 src/glade/psensor-appindicator.glade:15
-#: src/glade/psensor-appindicator.glade:16
-#: src/glade/psensor-appindicator.glade:28
-msgid "Sensor Preferences"
-msgstr "传感器首选项"
-
-#: src/glade/psensor.glade:99
-msgid "Psensor-fork - Temperature Monitor"
-msgstr "Psensor - 温度监视器"
-
-#: src/glade/psensor.glade:114
-msgid "_Psensor"
-msgstr "_Psensor"
-
-#: src/glade/psensor.glade:161
-msgid "_Help"
-msgstr "帮助(_H)"
-
-#: src/glade/psensor.glade:226
-msgid "Sensor"
-msgstr "监视设备"
-
-#: src/glade/psensor.glade:237
-msgid "Value"
-msgstr "值"
-
-#: src/glade/psensor.glade:248
-msgid "Min"
-msgstr "最小值"
-
-#: src/glade/psensor.glade:259
-msgid "Max"
-msgstr "最大值"
-
-#: src/glade/psensor.glade:270
-msgid "Color"
-msgstr "颜色"
-
-#: src/glade/psensor.glade:281 src/glade/psensor-pref.glade:753
-#: src/glade/sensor-edit.glade:480
-msgid "Graph"
-msgstr "图表"
-
-#: src/glade/psensor-appindicator.glade:84
-msgid "Show"
-msgstr "显示"
-
-#: src/glade/psensor-pref.glade:24
-msgctxt "psensor"
-msgid "Right"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:27
-msgid "Left"
-msgstr "左侧"
-
-#: src/glade/psensor-pref.glade:30
-msgid "Top"
-msgstr "顶部"
-
-#: src/glade/psensor-pref.glade:33
-msgid "Bottom"
-msgstr "底部"
-
-#: src/glade/psensor-pref.glade:60
-msgid "Edit Preferences"
-msgstr "编辑首选项"
-
-#: src/glade/psensor-pref.glade:126
-msgid "Hide window decoration"
-msgstr "隐藏窗口标题栏"
-
-#: src/glade/psensor-pref.glade:146
-msgid "Keep window below"
-msgstr "保持在最底层"
-
-#: src/glade/psensor-pref.glade:166
-msgid "Enable menu"
-msgstr "启用菜单"
-
-#: src/glade/psensor-pref.glade:186
-msgid "Enable Unity Launcher counter"
-msgstr "启用 Unity 启动器计数器"
-
-#: src/glade/psensor-pref.glade:190
-msgid "Psensor has not been build with Unity Launcher support"
-msgstr "Psensor 未编译 Unity 启动器支持。"
-
-#: src/glade/psensor-pref.glade:215
-msgid "Celsius"
-msgstr "摄氏"
-
-#: src/glade/psensor-pref.glade:216
-msgid "Fahrenheit"
-msgstr "华氏"
-
-#: src/glade/psensor-pref.glade:258
-msgid "Temperature unit:"
-msgstr "温度单位："
-
-#: src/glade/psensor-pref.glade:275
-msgid "Position of sensors table:"
-msgstr "监视设备列表位置:"
-
-#: src/glade/psensor-pref.glade:292
-msgid "Interface"
-msgstr "界面"
-
-#: src/glade/psensor-pref.glade:308
-msgid "Launch on session startup"
-msgstr "会话启动时运行"
-
-#: src/glade/psensor-pref.glade:327
-msgid "Hide window on startup"
-msgstr "启动时隐藏窗口"
-
-#: src/glade/psensor-pref.glade:345
-msgid "Restore window position and size"
-msgstr "恢复窗口位置和大小"
-
-#: src/glade/psensor-pref.glade:374
-msgid "Startup"
-msgstr "启动"
-
-#: src/glade/psensor-pref.glade:416
-msgid "Foreground:"
-msgstr "前景："
-
-#: src/glade/psensor-pref.glade:432
-msgid "Background:"
-msgstr "背景:"
-
-#: src/glade/psensor-pref.glade:464
-msgid "Background opacity:"
-msgstr "背景透明："
-
-#: src/glade/psensor-pref.glade:480
-msgid "Colors"
-msgstr "颜色"
-
-#: src/glade/psensor-pref.glade:500
-msgid "Monitoring duration:"
-msgstr "监视持续时长："
-
-#: src/glade/psensor-pref.glade:516
-msgid "Update interval:"
-msgstr "更新间隔："
-
-#: src/glade/psensor-pref.glade:532
-msgid "Measures"
-msgstr "测量"
-
-#: src/glade/psensor-pref.glade:558
-msgid "<i>Min</i>"
-msgstr "<i>最小值</i>"
-
-#: src/glade/psensor-pref.glade:585
-msgid "<i>Max</i>"
-msgstr "<i>最大值</i>"
-
-#: src/glade/psensor-pref.glade:636 src/glade/psensor-pref.glade:813
-msgid "second(s)"
-msgstr "秒"
-
-#: src/glade/psensor-pref.glade:686
-msgid "minute(s)"
-msgstr "分钟"
-
-#: src/glade/psensor-pref.glade:702
-msgid "Smooth curves"
-msgstr "平滑曲线"
-
-#: src/glade/psensor-pref.glade:728
-msgid "Curves"
-msgstr "曲线"
-
-#: src/glade/psensor-pref.glade:780
-msgid "Measure update interval:"
-msgstr "测量更新间隔："
-
-#: src/glade/psensor-pref.glade:822
-msgid "Enable sensors logging"
-msgstr "启用监测器记录"
-
-#: src/glade/psensor-pref.glade:866
-#, fuzzy
-msgid "Sensors logging interval:"
-msgstr "监测器日志文件未打开。"
-
-#: src/glade/psensor-pref.glade:881
-msgid "seconds(s)"
-msgstr "秒"
-
-#: src/glade/psensor-pref.glade:896
-msgid "Script executed when an alarm is raised:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:934
-msgid "Sensors"
-msgstr "传感器"
-
-#: src/glade/psensor-pref.glade:952
-msgid "Enable support of lm-sensors"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:970
-msgid "Enable support of NVCtrl (NVidia)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:974
-msgid "Psensor has not been build with NVCtrl support"
-msgstr "Psensor 未编译 NVCtrl 支持。"
-
-#: src/glade/psensor-pref.glade:989
-msgid "Enable support of ATI ADL"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:993
-#, fuzzy
-msgid "Psensor has not been build with ATI ADL support"
-msgstr "Psensor 不支持远程传感器。"
-
-#: src/glade/psensor-pref.glade:1008
-msgid "Enable support of gtop2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1012
-#, fuzzy
-msgid "Psensor has not been build with gtop2 support"
-msgstr "Psensor 不支持远程传感器。"
-
-#: src/glade/psensor-pref.glade:1027
-msgid "Enable support of hddtemp daemon"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1045
-msgid "Enable support of libatasmart"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1049
-#, fuzzy
-msgid "Psensor has not been build with libatasmart support"
-msgstr "Psensor 不支持远程传感器。"
-
-#: src/glade/psensor-pref.glade:1064
-msgid "Enable support of udisks2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1068
-#, fuzzy
-msgid "Psensor has not been build with udisks2 support"
-msgstr "Psensor 不支持远程传感器。"
-
-#: src/glade/psensor-pref.glade:1090
-msgid "The changes are applied after the restart of psensor."
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1110
-msgid "Hard disk drive"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1131
-msgid "CPU and memory usage"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1152
-msgid "GPU with proprietary driver"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1173
-msgid "Motherboard, CPU and GPU"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1194
-msgid "Providers"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:29
-msgid "Edit Sensor Preferences"
-msgstr "编辑传感器首选项"
-
-#: src/glade/sensor-edit.glade:97
-#, fuzzy
-msgid "Name"
-msgstr "名称:"
-
-#: src/glade/sensor-edit.glade:164
-msgid "Type:"
-msgstr "类型:"
-
-#: src/glade/sensor-edit.glade:183 src/glade/sensor-edit.glade:220
-#: src/glade/sensor-edit.glade:276 src/glade/sensor-edit.glade:575
-#: src/glade/sensor-edit.glade:630 src/lib/psensor.c:579 src/ui_notify.c:87
-msgid "N/A"
-msgstr "不可用"
-
-#: src/glade/sensor-edit.glade:202
-msgid "Chip:"
-msgstr "芯片："
-
-#: src/glade/sensor-edit.glade:239
-msgid "Name:"
-msgstr "名称:"
-
-#: src/glade/sensor-edit.glade:258
-msgid "Id:"
-msgstr "标识:"
-
-#: src/glade/sensor-edit.glade:296
-msgid "Min:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:315
-msgid "Max:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:333 src/glade/sensor-edit.glade:351
-msgid "label"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:370
-msgid "Details"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:388
-msgid "Draw sensor curve"
-msgstr "绘制监视曲线"
-
-#: src/glade/sensor-edit.glade:417
-msgid "Color:"
-msgstr "颜色："
-
-#: src/glade/sensor-edit.glade:448
-msgid "Display sensor in the list of sensors"
-msgstr "在传感器列表中显示此传感器"
-
-#: src/glade/sensor-edit.glade:499
-msgid "Activate desktop notifications"
-msgstr "激活桌面气泡提示"
-
-#: src/glade/sensor-edit.glade:528
-msgid "High threshold:"
-msgstr "高阈值："
-
-#: src/glade/sensor-edit.glade:550
-msgid "0"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:604
-msgid "-1"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:656
-msgid "Low threshold:"
-msgstr "低阈值："
-
-#: src/glade/sensor-edit.glade:678
-msgid "Alarm"
-msgstr "警告"
-
-#: src/glade/sensor-edit.glade:697
-msgid "Display sensor in the menu"
-msgstr "在应用指示器菜单中显示监视器"
-
-#: src/glade/sensor-edit.glade:701 src/glade/sensor-edit.glade:723
-#, fuzzy
-msgid "Psensor has not been build with AppIndicator support"
-msgstr "Psensor 不支持远程传感器。"
-
-#: src/glade/sensor-edit.glade:719
-#, fuzzy
-msgid "Display sensor in the label (experimental)"
-msgstr "在应用指示器菜单中显示监视器"
-
-#: src/glade/sensor-edit.glade:752
-msgid "Application Indicator"
-msgstr ""
-
-#: src/graph.c:482
+#: src/graph.c:389
 msgid "No graphs enabled"
-msgstr ""
+msgstr "未启用图表"
 
-#: src/lib/amd.c:182
+#: src/lib/amd.c:183
 msgid "AMD: cannot found ADL library."
 msgstr "AMD：未找到 ADL 库。"
 
-#: src/lib/amd.c:209
+#: src/lib/amd.c:210
 msgid "AMD: missing ADL's API."
 msgstr "AMD：ADL 的 API 丢失。"
 
-#: src/lib/amd.c:219
+#: src/lib/amd.c:220
 msgid "AMD: failed to initialize ADL."
 msgstr "AMD：ADL 初始化出错。"
 
-#: src/lib/amd.c:225
+#: src/lib/amd.c:226
 msgid "AMD: cannot get the number of adapters."
 msgstr "AMD：无法获取适配器数目。"
 
-#: src/lib/amd.c:264
-#, c-format
-msgid "Number of AMD/ATI adapters: %d"
-msgstr ""
-
 #: src/lib/amd.c:265
 #, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI 适配器数量：%d"
+
+#: src/lib/amd.c:266
+#, c-format
 msgid "Number of active AMD/ATI adapters: %d"
-msgstr ""
+msgstr "活动的 AMD/ATI 适配器数量：%d"
 
-#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:123
+#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:135 src/lib/pudisks2.c:178
+#: src/lib/pudisks2.c:179
 msgid "Disk"
-msgstr ""
+msgstr "磁盘"
 
-#: src/lib/hdd_atasmart.c:166
+#: src/lib/hdd_atasmart.c:168
 #, c-format
 msgid "%s: sk_disk_open() failure: %s."
 msgstr "%s：sk_disk_open() 失败：%s。"
 
-#: src/lib/hdd_hddtemp.c:60
-#, fuzzy, c-format
+#: src/lib/hdd_hddtemp.c:58
+#, c-format
 msgid "%s: failed to open socket."
-msgstr "硬盘温度：无法打开套接字。"
+msgstr "%s: 无法打开套接字。"
 
 #: src/lib/hdd_hddtemp.c:73
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to open connection."
-msgstr "硬盘温度：无法打开连接。"
+msgstr "%s: 无法打开连接。"
 
-#: src/lib/hdd_hddtemp.c:191 src/lib/hdd_hddtemp.c:275
-#, fuzzy, c-format
+#: src/lib/hdd_hddtemp.c:80 src/lib/hdd_hddtemp.c:200
+#, c-format
+msgid "%s: memory allocation failed."
+msgstr "%s：内存分配失败。"
+
+#: src/lib/hdd_hddtemp.c:186
+#, c-format
+msgid "%s: invalid temperature value."
+msgstr "%s：温度值无效。"
+
+#: src/lib/hdd_hddtemp.c:219 src/lib/hdd_hddtemp.c:314
+#, c-format
 msgid "%s: wrong string: %s."
-msgstr "硬盘温度：错误字符：%s。"
+msgstr "%s: 错误字符：%s。"
 
-#: src/lib/lmsensor.c:84
+#: src/lib/lmsensor.c:86
 #, c-format
 msgid "%s: Cannot get value of subfeature %s: %s."
 msgstr "%s：无法获取子功能%s的值：%s。"
 
-#: src/lib/lmsensor.c:179
+#: src/lib/lmsensor.c:183
 #, c-format
 msgid "%s: Wrong feature type."
-msgstr ""
+msgstr "%s：功能类型错误。"
 
-#: src/lib/lmsensor.c:208
+#: src/lib/lmsensor.c:207
 msgid "Intel CPU"
-msgstr ""
+msgstr "Intel CPU"
 
-#: src/lib/lmsensor.c:212
+#: src/lib/lmsensor.c:209
 msgid "AMD CPU"
-msgstr ""
+msgstr "AMD CPU"
 
-#: src/lib/lmsensor.c:214
+#: src/lib/lmsensor.c:211
 msgid "NVIDIA GPU"
-msgstr ""
+msgstr "NVIDIA GPU"
 
-#: src/lib/lmsensor.c:216
+#: src/lib/lmsensor.c:213
 msgid "VIA CPU"
-msgstr ""
+msgstr "VIA CPU"
 
-#: src/lib/lmsensor.c:218
+#: src/lib/lmsensor.c:215
 msgid "ACPI"
-msgstr ""
+msgstr "ACPI"
 
-#: src/lib/lmsensor.c:262
+#: src/lib/lmsensor.c:260
 #, c-format
 msgid "%s: initialization failure: %s."
 msgstr "%s：初始化失败：%s。"
 
-#: src/lib/pgtop2.c:38
+#: src/lib/nvidia.c:71
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d 的 NVIDIA 产品名称未知"
+
+#: src/lib/nvidia.c:76
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: 无法获取 GPU %d 的 NVIDIA 产品名称"
+
+#: src/lib/nvidia.c:245
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: 无法获取类型 %x 的 NVIDIA GPU %d 测量值"
+
+#: src/lib/nvidia.c:343
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: 无法打开到 X11 服务器的连接。"
+
+#: src/lib/nvidia.c:351
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: 无法获取 NVIDIA 信息。"
+
+#: src/lib/nvidia.c:422
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: 无法获取风扇数量。"
+
+#: src/lib/pgtop2.c:35
 msgid "CPU usage"
-msgstr ""
+msgstr "CPU 使用率"
 
-#: src/lib/pgtop2.c:41
+#: src/lib/pgtop2.c:38
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
-#: src/lib/pgtop2.c:60
+#: src/lib/pgtop2.c:57
 msgid "free memory"
-msgstr ""
+msgstr "空闲内存"
 
-#: src/lib/pgtop2.c:61
+#: src/lib/pgtop2.c:58
 msgid "memory"
-msgstr ""
+msgstr "内存"
 
 #: src/lib/plog.c:44
 #, c-format
 msgid "Cannot open log file: %s"
 msgstr "无法打开日志文件：%s"
 
-#: src/lib/nvidia.c:69
-#, fuzzy, c-format
-msgid "%s: Unknown NVIDIA product name for GPU %d"
-msgstr "无法获取 NVIDIA 信息。"
-
-#: src/lib/nvidia.c:74
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
-msgstr "无法获取 NVIDIA 信息。"
-
-#: src/lib/nvidia.c:243
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
-msgstr "无法获取 NVIDIA 信息。"
-
-#: src/lib/nvidia.c:341
-#, c-format
-msgid "%s: Cannot open connection to X11 server."
-msgstr "%s: 无法打开到 X11 服务器的连接。"
-
-#: src/lib/nvidia.c:349
-#, c-format
-msgid "%s: Failed to retrieve NVIDIA information."
-msgstr "%s: 无法获取 NVIDIA 信息。"
-
-#: src/lib/nvidia.c:420
-#, fuzzy, c-format
-msgid "%s: Failed to retrieve number of fans."
-msgstr "无法获取 NVIDIA 信息。"
-
-#: src/lib/psensor.c:571 tests/test_psensor_type_to_unit_str.c:62
+#: src/lib/psensor.c:84
 msgid "RPM"
 msgstr "转速"
 
-#: src/lib/psensor.c:576
+#: src/lib/psensor.c:87
 msgid "%"
 msgstr "%"
 
-#: src/lib/slog.c:76
+#: src/lib/psensor.c:89 src/ui_notify.c:77 src/glade/psensorfork-edit.glade:183
+#: src/glade/psensorfork-edit.glade:220 src/glade/psensorfork-edit.glade:276
+#: src/glade/psensorfork-edit.glade:575 src/glade/psensorfork-edit.glade:630
+msgid "N/A"
+msgstr "不可用"
+
+#: src/lib/pudisks2.c:58 src/ui_notify.c:47
+msgid "gettimeofday failed."
+msgstr "获取时间失败。"
+
+#: src/lib/pudisks2.c:123
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s：无法获取 udisks2 客户端"
+
+#: src/lib/slog.c:71
 msgid "HOME variable not set."
 msgstr "未设置 HOME 变量。"
 
-#: src/lib/slog.c:83
-msgid "Sensor log file already open."
+#: src/lib/slog.c:79
+msgid "Sensor log s_file already open."
 msgstr "已经打开监测器日志文件。"
 
-#: src/lib/slog.c:92
+#: src/lib/slog.c:90
+msgid "Memory allocation failed."
+msgstr "内存分配失败。"
+
+#: src/lib/slog.c:99
+msgid "Failed to get default path."
+msgstr "无法获取默认路径。"
+
+#: src/lib/slog.c:107
 #, c-format
-msgid "Cannot open sensor log file: %s."
+msgid "Cannot open sensor log s_file: %s."
 msgstr "无法打开监测器日志文件：%s。"
 
-#: src/lib/slog.c:123
-msgid "Sensor log file not open."
+#: src/lib/slog.c:139
+msgid "Sensor log s_file not open."
 msgstr "监测器日志文件未打开。"
 
-#: src/lib/slog.c:180
+#: src/lib/slog.c:217
 msgid "Sensor log not open, cannot close."
 msgstr "监测器日志未打开，故无法关闭。"
 
-#: src/main.c:64 src/server/server.c:88
-#, c-format
-msgid ""
-"Copyright (C) %s jeanfi@gmail.com\n"
-"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
-"licenses/gpl-2.0.html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
-"版权所有(C) %s jeanfi@gmail.com\n"
-"协议 GPLv2：GNU GPL 第 2 版或更新的<http://www.gnu.org/licenses/old-licenses/"
-"gpl-2.0.html>\n"
-"本软件为自由软件：您可以自由修改并分发。\n"
-"There is NO WARRANTY, to the extent permitted by law。\n"
+#: src/main.c:72 src/glade/psensorfork-pref.glade:33
+msgid "Bottom"
+msgstr "底部"
 
-#: src/main.c:75 src/server/server.c:98
+#: src/main.c:77 src/server/server.c:99
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "用法：%s [选项]...\n"
 
-#: src/main.c:77
+#: src/main.c:79
 msgid ""
-"Psensor is a GTK+ application for monitoring hardware sensors, including "
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
 "temperatures and fan speeds."
-msgstr "Psensor 是一款 GTK+ 应用程序，可监测硬件传感器，包括温度与风扇转速。"
+msgstr ""
+"psensorfork 是一款 GTK+ 应用程序，可监测硬件传感器，包括温度与风扇转速。"
 
-#: src/main.c:81
+#: src/main.c:83
 msgid "Options:"
 msgstr "选项："
 
-#: src/main.c:82
+#: src/main.c:84
 msgid ""
 "  -h, --help          display this help and exit\n"
 "  -v, --version       display version information and exit"
@@ -632,7 +264,7 @@ msgstr ""
 "  -h, --help 显示这个帮助并退出\n"
 "  -v, --version 显示版本信息并退出"
 
-#: src/main.c:88
+#: src/main.c:90
 msgid ""
 "  -u, --url=URL       the URL of the psensor-server,\n"
 "                      example: http://hostname:3131"
@@ -640,81 +272,88 @@ msgstr ""
 "  -u, --url=URL       psensor 服务器 URL\n"
 "                      例如：http://hostname:3131"
 
-#: src/main.c:91
-msgid "  -n, --new-instance  force the creation of a new Psensor application"
-msgstr "  -n, --new-instance  强制创建一个新的 Psensor 例程"
+#: src/main.c:93
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorfork application"
+msgstr "  -n, --new-instance  强制创建一个新的 psensorfork 例程"
 
-#: src/main.c:94
+#: src/main.c:96
 msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
 msgstr "  -d，--debug=LEVEL 设置调试等级，等级为 0 到 3 之间的整数"
 
-#: src/main.c:99 src/server/server.c:121
+#: src/main.c:101 src/server/server.c:122
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr "报告问题至：%s\n"
 
-#: src/main.c:101 src/server/server.c:123
+#: src/main.c:103 src/server/server.c:124
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "%s 主页：<%s>\n"
 
-#: src/main.c:460
-msgid "Psensor has not been compiled with remote sensor support."
-msgstr "Psensor 不支持远程传感器。"
+#: src/main.c:519
+msgid "psensorfork has not been compiled with remote sensor support."
+msgstr "psensorfork 不支持远程传感器。"
 
-#: src/main.c:556
+#: src/main.c:635
+#, c-format
+msgid "Debug level must be integer between 0 and 3.\n"
+msgstr "调试级别必须是 0 到 3 之间的整数。\n"
+
+#: src/main.c:639
 msgid "Enables debug mode."
 msgstr "启用调试模式。"
 
-#: src/main.c:569 src/server/server.c:424
+#: src/main.c:663 src/server/server.c:447
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr "试用‘%s --help’来获得更多信息。\n"
 
-#: src/main.c:585
-msgid "A Psensor instance already exists."
-msgstr "已存在一个 Psensor 例程。"
+#: src/main.c:708
+msgid "A psensorfork instance already exists."
+msgstr "已存在一个 psensorfork例程。"
 
-#: src/main.c:632
-#, fuzzy
-msgid "Failed to create thread for monitoring sensors"
-msgstr "无法创建网络服务器。"
+#: src/main.c:791
+#, c-format
+msgid "Failed to create thread for monitoring sensors: %s"
+msgstr "无法创建传感器监控线程：%s"
 
-#: src/rsensor.c:59
+#: src/rsensor.c:61
 #, c-format
 msgid "%s: Not enough memory for CURL data"
-msgstr ""
+msgstr "%s：CURL 数据内存不足"
 
-#: src/rsensor.c:117
-#, fuzzy, c-format
+#: src/rsensor.c:119
+#, c-format
 msgid "%s: Fail to connect to: %s"
-msgstr "无法连接到：%s"
+msgstr "%s：无法连接到：%s"
 
-#: src/rsensor.c:146
-#, fuzzy, c-format
+#: src/rsensor.c:148
+#, c-format
 msgid "%s: Invalid content: %s"
-msgstr "无效内容：%s"
+msgstr "%s：无效内容：%s"
 
-#: src/rsensor.c:187
-#, fuzzy, c-format
+#: src/rsensor.c:189
+#, c-format
 msgid "%s: Invalid JSON: %s"
-msgstr "无效 JSON：%s"
+msgstr "%s：无效 JSON：%s"
 
-#: src/server/server.c:58
+#: src/server/server.c:59
 msgid "<html><body><p>Server stop requested</p></body></html>"
 msgstr "<html><body><p>服务器停止请求</p></body></html>"
 
-#: src/server/server.c:64
+#: src/server/server.c:65
 msgid ""
 "<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
 msgstr "<html><body><p>未找到页面 - 请访问<a href='/'>主页</a></p></body>"
 
-#: src/server/server.c:100
+#: src/server/server.c:101
 msgid ""
-"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+"psensorfork-server is an HTTP server for monitoring hardware sensors "
+"remotely."
 msgstr "psensor 服务器是用来远程监视硬件的 HTTP 服务器。"
 
-#: src/server/server.c:105
+#: src/server/server.c:106
 msgid ""
 "  -h, --help\t\tdisplay this help and exit\n"
 "  -v, --version\t\tdisplay version information and exit"
@@ -722,7 +361,7 @@ msgstr ""
 "  -h, --help\t\t 显示本帮助并退出\n"
 "  -v, --version\t\t 显示版本信息并退出"
 
-#: src/server/server.c:109
+#: src/server/server.c:110
 msgid ""
 "  -p,--port=PORT\twebserver port\n"
 "  -w,--wdir=DIR\t\tdirectory containing webserver pages"
@@ -730,151 +369,529 @@ msgstr ""
 "  -p,--port=PORT\t 网络服务器端口\n"
 "  -w,--wdir=DIR\t\t 包括网络服务器页面的目录"
 
-#: src/server/server.c:113
+#: src/server/server.c:114
 msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
 msgstr "  -d, --debug=LEVEL     设置调试级别，0～3 之间的整数"
 
-#: src/server/server.c:115
+#: src/server/server.c:116
 msgid "  -l, --log-file=PATH   set the log file to PATH"
 msgstr "  -l, --log-file=PATH   将日志文件设为 PATH"
 
-#: src/server/server.c:116
+#: src/server/server.c:117
 msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
 msgstr "  --sensor-log-file=路径 设置监测器日志文件的路径"
 
-#: src/server/server.c:117
+#: src/server/server.c:118
 msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
-msgstr ""
+msgstr "  --sensor-log-interval=S 设置传感器日志间隔为 S（秒）"
 
-#: src/server/server.c:264
+#: src/server/server.c:278
 #, c-format
 msgid "Resource access refused %s real path is %s"
-msgstr ""
+msgstr "资源访问被拒绝 %s 实际路径为 %s"
 
-#: src/server/server.c:271
-#, fuzzy, c-format
+#: src/server/server.c:287
+#, c-format
 msgid "Cannot get real path of %s"
-msgstr "无法打开日志文件：%s"
+msgstr "无法获取 %s 的真实路径"
 
-#: src/server/server.c:341
+#: src/server/server.c:361
 #, c-format
 msgid "HTTP Request: %s"
 msgstr "HTTP 请求：%s"
 
-#: src/server/server.c:404
+#: src/server/server.c:426
 #, c-format
 msgid "Enables debug mode: %d"
 msgstr "启用调试模式：%d"
 
-#: src/server/server.c:433
+#: src/server/server.c:458
 #, c-format
 msgid "Webserver directory does not exist.\n"
-msgstr ""
+msgstr "Web服务器目录不存在。\n"
 
-#: src/server/server.c:454
+#: src/server/server.c:479
 msgid "No sensors detected."
 msgstr "未检测到传感器。"
 
-#: src/server/server.c:461
+#: src/server/server.c:490
 msgid "Failed to create Web server."
 msgstr "无法创建网络服务器。"
 
-#: src/server/server.c:465
+#: src/server/server.c:494
 #, c-format
 msgid "Web server started on port: %d"
 msgstr "网络服务器启动端口：%d"
 
-#: src/server/server.c:466
+#: src/server/server.c:495
 #, c-format
 msgid "WWW directory: %s"
 msgstr "WWW 目录：%s"
 
-#: src/server/server.c:467
+#: src/server/server.c:496
 #, c-format
 msgid "URL: http://localhost:%d"
 msgstr "URL: http://localhost:%d"
 
-#: src/server/server.c:477
+#: src/server/server.c:507
 msgid "Failed to activate logging of sensors."
 msgstr "无法激活监测器日志。"
 
-#: src/ui.c:325
-#, fuzzy
+#: src/ui.c:296
 msgid ""
-"Psensor-Fork is a maintained GTK application for monitoring hardware "
-"sensors, based on the original psensor by Jean-François Wauthy."
-msgstr "Psensor 是一款 GTK+ 应用程序，可监测硬件传感器，包括温度与风扇转速。"
-
-#: src/ui.c:327
-msgid ""
-"Copyright (C) 2010-2016 Jean-François Wauthy\n"
-"Copyright (C) 2024-2026 Lê Hoài Thanh"
+"psensorfork is a maintained GTK application for monitoring hardware sensors, "
+"based on the original psensor by Jean-François Wauthy."
 msgstr ""
+"psensorfork 是一款 GTK+ 应用程序，可监测硬件传感器，包括温度与风扇转速。"
 
-#: src/ui.c:334
-#, fuzzy
-msgid "About Psensor-Fork"
+#: src/ui.c:304
+msgid "About psensorfork"
 msgstr "关于 Psensor"
 
-#: src/ui.c:335
+#: src/ui.c:305
 msgid "translator-credits"
 msgstr ""
-"Launchpad Contributions:\n"
+"Launchpad Contributions:\\n  Jean-Philippe Orsini https://launchpad.net/"
+"~jfi\\n  Wang Dianjin https://launchpad.net/~tuhaihe\\n  tmpplus https://"
+"launchpad.net/~tmpplus.7328-deactivatedaccount\\n  大宝 https://"
+"launchpad.net/~linux-dabaoLaunchpad Contributions:\n"
 "  Jean-Philippe Orsini https://launchpad.net/~jfi\n"
 "  Wang Dianjin https://launchpad.net/~tuhaihe\n"
 "  tmpplus https://launchpad.net/~tmpplus.7328-deactivatedaccount\n"
 "  大宝 https://launchpad.net/~linux-dabao"
 
-#: src/ui.c:338
+#: src/ui.c:308
 msgid "Project Page & Issue Tracker"
-msgstr ""
+msgstr "项目页面和问题跟踪器"
 
-#: src/ui.c:493
-msgid "Failed to load Psensor icon."
-msgstr "无法加载 Psensor 图标。"
+#: src/ui.c:451
+msgid "Failed to load psensorfork icon."
+msgstr "无法加载 psensorfork图标。"
 
-#: src/ui_sensorlist.c:251
-msgid "Hide"
-msgstr "隐藏"
-
-#: src/ui_sensorlist.c:305
-#, fuzzy
-msgid "Select sensor color"
-msgstr "选择前景色"
-
-#: src/ui_appindicator.c:165
-#, fuzzy, c-format
+#: src/ui_appindicator.c:154
+#, c-format
 msgid "Failed to load glade file %s: %s"
-msgstr "无法激活监测器日志。"
+msgstr "无法加载 glade 文件 %s: %s"
 
-#: src/ui_notify.c:52
-msgid "gettimeofday failed."
-msgstr "获取时间失败。"
-
-#: src/ui_notify.c:83
+#: src/ui_notify.c:73
 msgid "Temperature alert"
 msgstr "温度报警"
 
-#: src/ui_notify.c:85
-#, fuzzy
+#: src/ui_notify.c:75
 msgid "Fan speed alert"
 msgstr "风扇警报"
 
-#: src/ui_sensorpref.c:288 src/ui_sensorpref.c:294 src/ui_sensorpref.c:302
+#: src/ui_sensorlist.c:252
+msgid "Hide"
+msgstr "隐藏"
+
+#: src/ui_sensorlist.c:268 src/glade/psensorfork-appindicator.glade:10
+#: src/glade/psensorfork-appindicator.glade:11
+#: src/glade/psensorfork-appindicator.glade:20 src/glade/psensorfork.glade:10
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/ui_sensorlist.c:308
+msgid "Select sensor color"
+msgstr "选择前景色"
+
+#: src/ui_sensorpref.c:259 src/ui_sensorpref.c:266 src/ui_sensorpref.c:274
+#, c-format
 msgid "Unknown"
 msgstr "未知"
 
-#~ msgid "Psensor is a GTK+ application for monitoring hardware sensors"
-#~ msgstr "Psensor 是一款 GTK+ 硬件监测传感应用程序"
+#: src/glade/psensorfork-appindicator.glade:6 src/glade/psensorfork.glade:6
+msgid "About"
+msgstr "关于"
 
-#, fuzzy
+#: src/glade/psensorfork-appindicator.glade:15
+#: src/glade/psensorfork-appindicator.glade:16
+#: src/glade/psensorfork-appindicator.glade:28 src/glade/psensorfork.glade:18
+msgid "Sensor Preferences"
+msgstr "传感器首选项"
+
+#: src/glade/psensorfork-appindicator.glade:24 src/glade/psensorfork.glade:14
+msgid "Quit"
+msgstr "退出"
+
+#: src/glade/psensorfork-appindicator.glade:84
+msgid "Show"
+msgstr "显示"
+
+#: src/glade/psensorfork-edit.glade:29
+msgid "Edit Sensor Preferences"
+msgstr "编辑传感器首选项"
+
+#: src/glade/psensorfork-edit.glade:97
+msgid "Name"
+msgstr "名称:"
+
+#: src/glade/psensorfork-edit.glade:164
+msgid "Type:"
+msgstr "类型:"
+
+#: src/glade/psensorfork-edit.glade:202
+msgid "Chip:"
+msgstr "芯片："
+
+#: src/glade/psensorfork-edit.glade:239
+msgid "Name:"
+msgstr "名称:"
+
+#: src/glade/psensorfork-edit.glade:258
+msgid "Id:"
+msgstr "标识:"
+
+#: src/glade/psensorfork-edit.glade:296
+msgid "Min:"
+msgstr "最小值："
+
+#: src/glade/psensorfork-edit.glade:315
+msgid "Max:"
+msgstr "最大值："
+
+#: src/glade/psensorfork-edit.glade:333 src/glade/psensorfork-edit.glade:351
+msgid "label"
+msgstr "标签"
+
+#: src/glade/psensorfork-edit.glade:370
+msgid "Details"
+msgstr "详细信息"
+
+#: src/glade/psensorfork-edit.glade:388
+msgid "Draw sensor curve"
+msgstr "绘制监视曲线"
+
+#: src/glade/psensorfork-edit.glade:417
+msgid "Color:"
+msgstr "颜色："
+
+#: src/glade/psensorfork-edit.glade:448
+msgid "Display sensor in the list of sensors"
+msgstr "在传感器列表中显示此传感器"
+
+#: src/glade/psensorfork-edit.glade:480 src/glade/psensorfork-pref.glade:753
+#: src/glade/psensorfork.glade:281
+msgid "Graph"
+msgstr "图表"
+
+#: src/glade/psensorfork-edit.glade:499
+msgid "Activate desktop notifications"
+msgstr "激活桌面气泡提示"
+
+#: src/glade/psensorfork-edit.glade:528
+msgid "High threshold:"
+msgstr "高阈值："
+
+#: src/glade/psensorfork-edit.glade:550
+msgid "0"
+msgstr "0"
+
+#: src/glade/psensorfork-edit.glade:604
+msgid "-1"
+msgstr "-1"
+
+#: src/glade/psensorfork-edit.glade:656
+msgid "Low threshold:"
+msgstr "低阈值："
+
+#: src/glade/psensorfork-edit.glade:678
+msgid "Alarm"
+msgstr "警告"
+
+#: src/glade/psensorfork-edit.glade:697
+msgid "Display sensor in the menu"
+msgstr "在应用指示器菜单中显示监视器"
+
+#: src/glade/psensorfork-edit.glade:701 src/glade/psensorfork-edit.glade:723
+msgid "psensorforkhas not been build with AppIndicator support"
+msgstr "psensorfork 未编译 AppIndicator 支持。"
+
+#: src/glade/psensorfork-edit.glade:719
+msgid "Display sensor in the label (experimental)"
+msgstr "在标签中显示传感器（实验性）"
+
+#: src/glade/psensorfork-edit.glade:752
+msgid "Application Indicator"
+msgstr "应用程序指示器"
+
+#: src/glade/psensorfork-pref.glade:24
+msgctxt "psensor"
+msgid "Right"
+msgstr "右侧"
+
+#: src/glade/psensorfork-pref.glade:27
+msgid "Left"
+msgstr "左侧"
+
+#: src/glade/psensorfork-pref.glade:30
+msgid "Top"
+msgstr "顶部"
+
+#: src/glade/psensorfork-pref.glade:60
+msgid "Edit Preferences"
+msgstr "编辑首选项"
+
+#: src/glade/psensorfork-pref.glade:126
+msgid "Hide window decoration"
+msgstr "隐藏窗口标题栏"
+
+#: src/glade/psensorfork-pref.glade:146
+msgid "Keep window below"
+msgstr "保持在最底层"
+
+#: src/glade/psensorfork-pref.glade:166
+msgid "Enable menu"
+msgstr "启用菜单"
+
+#: src/glade/psensorfork-pref.glade:186
+msgid "Enable Unity Launcher counter"
+msgstr "启用 Unity 启动器计数器"
+
+#: src/glade/psensorfork-pref.glade:190
+msgid "psensorforkhas not been build with Unity Launcher support"
+msgstr "psensorfork 未编译 Unity 启动器支持。"
+
+#: src/glade/psensorfork-pref.glade:215
+msgid "Celsius"
+msgstr "摄氏"
+
+#: src/glade/psensorfork-pref.glade:216
+msgid "Fahrenheit"
+msgstr "华氏"
+
+#: src/glade/psensorfork-pref.glade:258
+msgid "Temperature unit:"
+msgstr "温度单位："
+
+#: src/glade/psensorfork-pref.glade:275
+msgid "Position of sensors table:"
+msgstr "监视设备列表位置:"
+
+#: src/glade/psensorfork-pref.glade:292
+msgid "Interface"
+msgstr "界面"
+
+#: src/glade/psensorfork-pref.glade:308
+msgid "Launch on session startup"
+msgstr "会话启动时运行"
+
+#: src/glade/psensorfork-pref.glade:327
+msgid "Hide window on startup"
+msgstr "启动时隐藏窗口"
+
+#: src/glade/psensorfork-pref.glade:345
+msgid "Restore window position and size"
+msgstr "恢复窗口位置和大小"
+
+#: src/glade/psensorfork-pref.glade:374
+msgid "Startup"
+msgstr "启动"
+
+#: src/glade/psensorfork-pref.glade:416
+msgid "Foreground:"
+msgstr "前景："
+
+#: src/glade/psensorfork-pref.glade:432
+msgid "Background:"
+msgstr "背景:"
+
+#: src/glade/psensorfork-pref.glade:464
+msgid "Background opacity:"
+msgstr "背景透明："
+
+#: src/glade/psensorfork-pref.glade:480
+msgid "Colors"
+msgstr "颜色"
+
+#: src/glade/psensorfork-pref.glade:500
+msgid "Monitoring duration:"
+msgstr "监视持续时长："
+
+#: src/glade/psensorfork-pref.glade:516
+msgid "Update interval:"
+msgstr "更新间隔："
+
+#: src/glade/psensorfork-pref.glade:532
+msgid "Measures"
+msgstr "测量"
+
+#: src/glade/psensorfork-pref.glade:558
+msgid "<i>Min</i>"
+msgstr "<i>最小值</i>"
+
+#: src/glade/psensorfork-pref.glade:585
+msgid "<i>Max</i>"
+msgstr "<i>最大值</i>"
+
+#: src/glade/psensorfork-pref.glade:636 src/glade/psensorfork-pref.glade:813
+msgid "second(s)"
+msgstr "秒"
+
+#: src/glade/psensorfork-pref.glade:686
+msgid "minute(s)"
+msgstr "分钟"
+
+#: src/glade/psensorfork-pref.glade:702
+msgid "Smooth curves"
+msgstr "平滑曲线"
+
+#: src/glade/psensorfork-pref.glade:728
+msgid "Curves"
+msgstr "曲线"
+
+#: src/glade/psensorfork-pref.glade:780
+msgid "Measure update interval:"
+msgstr "测量更新间隔："
+
+#: src/glade/psensorfork-pref.glade:822
+msgid "Enable sensors logging"
+msgstr "启用监测器记录"
+
+#: src/glade/psensorfork-pref.glade:866
+msgid "Sensors logging interval:"
+msgstr "传感器记录间隔："
+
+#: src/glade/psensorfork-pref.glade:881
+msgid "seconds(s)"
+msgstr "秒"
+
+#: src/glade/psensorfork-pref.glade:896
+msgid "Script executed when an alarm is raised:"
+msgstr "警报触发时执行的脚本："
+
+#: src/glade/psensorfork-pref.glade:934
+msgid "Sensors"
+msgstr "传感器"
+
+#: src/glade/psensorfork-pref.glade:952
+msgid "Enable support of lm-sensors"
+msgstr "启用 lm-sensors 支持"
+
+#: src/glade/psensorfork-pref.glade:970
+msgid "Enable support of NVCtrl (NVidia)"
+msgstr "启用 NVCtrl (NVidia) 支持"
+
+#: src/glade/psensorfork-pref.glade:974
+msgid "psensorforkhas not been build with NVCtrl support"
+msgstr "psensorfork 未编译 NVCtrl 支持。"
+
+#: src/glade/psensorfork-pref.glade:989
+msgid "Enable support of ATI ADL"
+msgstr "启用 ATI ADL 支持"
+
+#: src/glade/psensorfork-pref.glade:993
+msgid "psensorforkhas not been build with ATI ADL support"
+msgstr "psensorfork 未编译 ATI ADL 支持。"
+
+#: src/glade/psensorfork-pref.glade:1008
+msgid "Enable support of gtop2"
+msgstr "启用 gtop2 支持"
+
+#: src/glade/psensorfork-pref.glade:1012
+msgid "psensorforkhas not been build with gtop2 support"
+msgstr "psensorfork 未编译 gtop2 支持。"
+
+#: src/glade/psensorfork-pref.glade:1027
+msgid "Enable support of hddtemp daemon"
+msgstr "启用 hddtemp 守护进程支持"
+
+#: src/glade/psensorfork-pref.glade:1045
+msgid "Enable support of libatasmart"
+msgstr "启用 libatasmart 支持"
+
+#: src/glade/psensorfork-pref.glade:1049
+msgid "psensorforkhas not been build with libatasmart support"
+msgstr "psensorfork 未编译 libatasmart 支持。"
+
+#: src/glade/psensorfork-pref.glade:1064
+msgid "Enable support of udisks2"
+msgstr "启用 udisks2 支持"
+
+#: src/glade/psensorfork-pref.glade:1068
+msgid "psensorforkhas not been build with udisks2 support"
+msgstr "psensorfork 未编译 udisks2 支持。"
+
+#: src/glade/psensorfork-pref.glade:1090
+msgid "The changes are applied after the restart of psensor."
+msgstr "更改将在重启 psensor 后生效。"
+
+#: src/glade/psensorfork-pref.glade:1110
+msgid "Hard disk drive"
+msgstr "硬盘驱动器"
+
+#: src/glade/psensorfork-pref.glade:1131
+msgid "CPU and memory usage"
+msgstr "CPU 和内存使用率"
+
+#: src/glade/psensorfork-pref.glade:1152
+msgid "GPU with proprietary driver"
+msgstr "使用专有驱动的 GPU"
+
+#: src/glade/psensorfork-pref.glade:1173
+msgid "Motherboard, CPU and GPU"
+msgstr "主板、CPU 和 GPU"
+
+#: src/glade/psensorfork-pref.glade:1194
+msgid "Providers"
+msgstr "提供商"
+
+#: src/glade/psensorfork.glade:99
+msgid "psensorfork - Temperature Monitor"
+msgstr "psensorfork- 温度监视器"
+
+#: src/glade/psensorfork.glade:114
+msgid "_Psensor"
+msgstr "_Psensor"
+
+#: src/glade/psensorfork.glade:161
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/glade/psensorfork.glade:226
+msgid "Sensor"
+msgstr "监视设备"
+
+#: src/glade/psensorfork.glade:237
+msgid "Value"
+msgstr "值"
+
+#: src/glade/psensorfork.glade:248
+msgid "Min"
+msgstr "最小值"
+
+#: src/glade/psensorfork.glade:259
+msgid "Max"
+msgstr "最大值"
+
+#: src/glade/psensorfork.glade:270
+msgid "Color"
+msgstr "颜色"
+
+#, c-format
+#~ msgid ""
+#~ "Copyright (C) %s jeanfi@gmail.com\n"
+#~ "License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/"
+#~ "old-licenses/gpl-2.0.html>\n"
+#~ "This is free software: you are free to change and redistribute it.\n"
+#~ "There is NO WARRANTY, to the extent permitted by law.\n"
+#~ msgstr ""
+#~ "版权所有(C) %s jeanfi@gmail.com\n"
+#~ "协议 GPLv2：GNU GPL 第 2 版或更新的<http://www.gnu.org/licenses/old-"
+#~ "licenses/gpl-2.0.html>\n"
+#~ "本软件为自由软件：您可以自由修改并分发。\n"
+#~ "There is NO WARRANTY, to the extent permitted by law。\n"
+
+#~ msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+#~ msgstr "psensorfork 是一款 GTK+ 硬件监测传感应用程序"
+
 #~ msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
 #~ msgstr ""
 #~ "版权所有(c) 2010-2014\n"
 #~ "jeanfi@gmail.com"
 
-#~ msgid "Psensor Homepage"
-#~ msgstr "Psensor 主页"
+#~ msgid "psensorforkHomepage"
+#~ msgstr "psensorfork 主页"
 
 #~ msgid "lmsensor: lmsensor_psensor_create failure: wrong feature type."
 #~ msgstr "lmsensor：lmsensor_psensor_create 失败：错误的功能类型。"

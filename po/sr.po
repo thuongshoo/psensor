@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: psensor\n"
+"Project-Id-Version: psensorfork\n"
 "Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
-"POT-Creation-Date: 2025-12-05 09:31+0000\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
 "PO-Revision-Date: 2014-09-11 21:25+0000\n"
 "Last-Translator: Jean-Philippe Orsini <Unknown>\n"
 "Language-Team: Serbian <sr@li.org>\n"
@@ -18,832 +18,863 @@ msgstr ""
 "X-Launchpad-Export-Date: 2014-09-21 08:56+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 
-#: src/cfg.c:528
+#: src/cfg.c:561
 #, c-format
 msgid "Failed to create the directory %s: %s"
-msgstr ""
+msgstr "Није успело креирање директоријума %s: %s"
 
-#: src/cfg.c:575
+#: src/cfg.c:603
 #, c-format
 msgid "Failed to load configuration file %s: %s"
-msgstr ""
+msgstr "Није успело учитавање конфигурационе датотеке %s: %s"
 
-#: src/cfg.c:600
+#: src/cfg.c:624
 #, c-format
 msgid "Failed to save configuration file %s."
-msgstr ""
+msgstr "Није успело чување конфигурационе датотеке %s."
 
-#: src/glade/psensor.glade:6 src/glade/psensor-appindicator.glade:6
-msgid "About"
-msgstr "О програму"
-
-#: src/glade/psensor.glade:10 src/glade/psensor-appindicator.glade:10
-#: src/glade/psensor-appindicator.glade:11
-#: src/glade/psensor-appindicator.glade:20 src/ui_sensorlist.c:267
-msgid "Preferences"
-msgstr "Поставке"
-
-#: src/glade/psensor.glade:14 src/glade/psensor-appindicator.glade:24
-msgid "Quit"
-msgstr "Изађи"
-
-#: src/glade/psensor.glade:18 src/glade/psensor-appindicator.glade:15
-#: src/glade/psensor-appindicator.glade:16
-#: src/glade/psensor-appindicator.glade:28
-#, fuzzy
-msgid "Sensor Preferences"
-msgstr "Поставке"
-
-#: src/glade/psensor.glade:99
-msgid "Psensor-fork - Temperature Monitor"
-msgstr ""
-
-#: src/glade/psensor.glade:114
-#, fuzzy
-msgid "_Psensor"
-msgstr "Сензор"
-
-#: src/glade/psensor.glade:161
-msgid "_Help"
-msgstr ""
-
-#: src/glade/psensor.glade:226
-msgid "Sensor"
-msgstr "Сензор"
-
-#: src/glade/psensor.glade:237
-msgid "Value"
-msgstr ""
-
-#: src/glade/psensor.glade:248
-msgid "Min"
-msgstr "Најмање"
-
-#: src/glade/psensor.glade:259
-msgid "Max"
-msgstr "Највише"
-
-#: src/glade/psensor.glade:270
-msgid "Color"
-msgstr "У боји"
-
-#: src/glade/psensor.glade:281 src/glade/psensor-pref.glade:753
-#: src/glade/sensor-edit.glade:480
-msgid "Graph"
-msgstr ""
-
-#: src/glade/psensor-appindicator.glade:84
-msgid "Show"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:24
-msgctxt "psensor"
-msgid "Right"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:27
-msgid "Left"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:30
-msgid "Top"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:33
-msgid "Bottom"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:60
-#, fuzzy
-msgid "Edit Preferences"
-msgstr "Поставке"
-
-#: src/glade/psensor-pref.glade:126
-msgid "Hide window decoration"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:146
-msgid "Keep window below"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:166
-msgid "Enable menu"
-msgstr "Укључено"
-
-#: src/glade/psensor-pref.glade:186
-msgid "Enable Unity Launcher counter"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:190
-msgid "Psensor has not been build with Unity Launcher support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:215
-msgid "Celsius"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:216
-msgid "Fahrenheit"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:258
-msgid "Temperature unit:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:275
-msgid "Position of sensors table:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:292
-msgid "Interface"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:308
-msgid "Launch on session startup"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:327
-msgid "Hide window on startup"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:345
-msgid "Restore window position and size"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:374
-msgid "Startup"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:416
-msgid "Foreground:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:432
-msgid "Background:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:464
-msgid "Background opacity:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:480
-msgid "Colors"
-msgstr "У боји"
-
-#: src/glade/psensor-pref.glade:500
-msgid "Monitoring duration:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:516
-msgid "Update interval:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:532
-msgid "Measures"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:558
-msgid "<i>Min</i>"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:585
-msgid "<i>Max</i>"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:636 src/glade/psensor-pref.glade:813
-msgid "second(s)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:686
-msgid "minute(s)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:702
-msgid "Smooth curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:728
-msgid "Curves"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:780
-msgid "Measure update interval:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:822
-msgid "Enable sensors logging"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:866
-msgid "Sensors logging interval:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:881
-msgid "seconds(s)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:896
-msgid "Script executed when an alarm is raised:"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:934
-msgid "Sensors"
-msgstr "Сензор"
-
-#: src/glade/psensor-pref.glade:952
-msgid "Enable support of lm-sensors"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:970
-msgid "Enable support of NVCtrl (NVidia)"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:974
-msgid "Psensor has not been build with NVCtrl support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:989
-msgid "Enable support of ATI ADL"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:993
-msgid "Psensor has not been build with ATI ADL support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1008
-msgid "Enable support of gtop2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1012
-msgid "Psensor has not been build with gtop2 support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1027
-msgid "Enable support of hddtemp daemon"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1045
-msgid "Enable support of libatasmart"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1049
-msgid "Psensor has not been build with libatasmart support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1064
-msgid "Enable support of udisks2"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1068
-msgid "Psensor has not been build with udisks2 support"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1090
-msgid "The changes are applied after the restart of psensor."
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1110
-msgid "Hard disk drive"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1131
-msgid "CPU and memory usage"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1152
-msgid "GPU with proprietary driver"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1173
-msgid "Motherboard, CPU and GPU"
-msgstr ""
-
-#: src/glade/psensor-pref.glade:1194
-msgid "Providers"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:29
-#, fuzzy
-msgid "Edit Sensor Preferences"
-msgstr "Поставке"
-
-#: src/glade/sensor-edit.glade:97
-msgid "Name"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:164
-msgid "Type:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:183 src/glade/sensor-edit.glade:220
-#: src/glade/sensor-edit.glade:276 src/glade/sensor-edit.glade:575
-#: src/glade/sensor-edit.glade:630 src/lib/psensor.c:579 src/ui_notify.c:87
-msgid "N/A"
-msgstr "Недоступно"
-
-#: src/glade/sensor-edit.glade:202
-msgid "Chip:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:239
-msgid "Name:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:258
-msgid "Id:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:296
-msgid "Min:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:315
-msgid "Max:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:333 src/glade/sensor-edit.glade:351
-msgid "label"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:370
-msgid "Details"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:388
-msgid "Draw sensor curve"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:417
-#, fuzzy
-msgid "Color:"
-msgstr "У боји"
-
-#: src/glade/sensor-edit.glade:448
-msgid "Display sensor in the list of sensors"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:499
-msgid "Activate desktop notifications"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:528
-msgid "High threshold:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:550
-msgid "0"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:604
-msgid "-1"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:656
-msgid "Low threshold:"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:678
-msgid "Alarm"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:697
-msgid "Display sensor in the menu"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:701 src/glade/sensor-edit.glade:723
-msgid "Psensor has not been build with AppIndicator support"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:719
-msgid "Display sensor in the label (experimental)"
-msgstr ""
-
-#: src/glade/sensor-edit.glade:752
-msgid "Application Indicator"
-msgstr ""
-
-#: src/graph.c:482
+#: src/graph.c:389
 msgid "No graphs enabled"
-msgstr ""
+msgstr "Није омогућен ниједан графикон"
 
-#: src/lib/amd.c:182
+#: src/lib/amd.c:183
 msgid "AMD: cannot found ADL library."
-msgstr ""
+msgstr "AMD: не могу да пронађем ADL библиотеку."
 
-#: src/lib/amd.c:209
+#: src/lib/amd.c:210
 msgid "AMD: missing ADL's API."
-msgstr ""
+msgstr "AMD: недостаје ADL API."
 
-#: src/lib/amd.c:219
+#: src/lib/amd.c:220
 msgid "AMD: failed to initialize ADL."
-msgstr ""
+msgstr "AMD: није успело покретање ADL-а."
 
-#: src/lib/amd.c:225
+#: src/lib/amd.c:226
 msgid "AMD: cannot get the number of adapters."
-msgstr ""
-
-#: src/lib/amd.c:264
-#, c-format
-msgid "Number of AMD/ATI adapters: %d"
-msgstr ""
+msgstr "AMD: не могу да добавим број адаптера."
 
 #: src/lib/amd.c:265
 #, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "Број AMD/ATI адаптера: %d"
+
+#: src/lib/amd.c:266
+#, c-format
 msgid "Number of active AMD/ATI adapters: %d"
-msgstr ""
+msgstr "Број активних AMD/ATI адаптера: %d"
 
-#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:123
+#: src/lib/hdd_atasmart.c:66 src/lib/hdd_hddtemp.c:135 src/lib/pudisks2.c:178
+#: src/lib/pudisks2.c:179
 msgid "Disk"
-msgstr ""
+msgstr "Диск"
 
-#: src/lib/hdd_atasmart.c:166
+#: src/lib/hdd_atasmart.c:168
 #, c-format
 msgid "%s: sk_disk_open() failure: %s."
-msgstr ""
+msgstr "%s: неуспех sk_disk_open(): %s."
 
-#: src/lib/hdd_hddtemp.c:60
+#: src/lib/hdd_hddtemp.c:58
 #, c-format
 msgid "%s: failed to open socket."
-msgstr ""
+msgstr "%s: није успело отварање сокета."
 
 #: src/lib/hdd_hddtemp.c:73
 #, c-format
 msgid "%s: failed to open connection."
-msgstr ""
+msgstr "%s: није успело отварање везе."
 
-#: src/lib/hdd_hddtemp.c:191 src/lib/hdd_hddtemp.c:275
+#: src/lib/hdd_hddtemp.c:80 src/lib/hdd_hddtemp.c:200
+#, c-format
+msgid "%s: memory allocation failed."
+msgstr "%s: додела меморије није успела."
+
+#: src/lib/hdd_hddtemp.c:186
+#, c-format
+msgid "%s: invalid temperature value."
+msgstr "%s: неисправна вредност температуре."
+
+#: src/lib/hdd_hddtemp.c:219 src/lib/hdd_hddtemp.c:314
 #, c-format
 msgid "%s: wrong string: %s."
-msgstr ""
+msgstr "%s: погрешан низ: %s."
 
-#: src/lib/lmsensor.c:84
+#: src/lib/lmsensor.c:86
 #, c-format
 msgid "%s: Cannot get value of subfeature %s: %s."
-msgstr ""
+msgstr "%s: Не могу да добавим вредност подфункције %s: %s."
 
-#: src/lib/lmsensor.c:179
+#: src/lib/lmsensor.c:183
 #, c-format
 msgid "%s: Wrong feature type."
-msgstr ""
+msgstr "%s: Погрешна врста функције."
 
-#: src/lib/lmsensor.c:208
+#: src/lib/lmsensor.c:207
 msgid "Intel CPU"
-msgstr ""
+msgstr "Intel процесор"
 
-#: src/lib/lmsensor.c:212
+#: src/lib/lmsensor.c:209
 msgid "AMD CPU"
-msgstr ""
+msgstr "AMD процесор"
 
-#: src/lib/lmsensor.c:214
+#: src/lib/lmsensor.c:211
 msgid "NVIDIA GPU"
-msgstr ""
+msgstr "NVIDIA ГПУ"
 
-#: src/lib/lmsensor.c:216
+#: src/lib/lmsensor.c:213
 msgid "VIA CPU"
-msgstr ""
+msgstr "VIA процесор"
 
-#: src/lib/lmsensor.c:218
+#: src/lib/lmsensor.c:215
 msgid "ACPI"
-msgstr ""
+msgstr "ACPI"
 
-#: src/lib/lmsensor.c:262
+#: src/lib/lmsensor.c:260
 #, c-format
 msgid "%s: initialization failure: %s."
-msgstr ""
+msgstr "%s: неуспех при покретању: %s."
+
+#: src/lib/nvidia.c:71
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: Непознат назив NVIDIA производа за ГПУ %d"
+
+#: src/lib/nvidia.c:76
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: Није успело добављање назива NVIDIA производа за ГПУ %d"
+
+#: src/lib/nvidia.c:245
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: Није успело добављање мере врсте %x за NVIDIA ГПУ %d"
+
+#: src/lib/nvidia.c:343
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: Не могу да отворим везу са X11 сервером."
+
+#: src/lib/nvidia.c:351
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: Није успело добављање NVIDIA информација."
+
+#: src/lib/nvidia.c:422
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: Није успело добављање броја вентилатора."
+
+#: src/lib/pgtop2.c:35
+msgid "CPU usage"
+msgstr "Коришћење процесора"
 
 #: src/lib/pgtop2.c:38
-msgid "CPU usage"
-msgstr ""
-
-#: src/lib/pgtop2.c:41
 msgid "CPU"
-msgstr ""
+msgstr "Процесор"
 
-#: src/lib/pgtop2.c:60
+#: src/lib/pgtop2.c:57
 msgid "free memory"
-msgstr ""
+msgstr "слободна меморија"
 
-#: src/lib/pgtop2.c:61
+#: src/lib/pgtop2.c:58
 msgid "memory"
-msgstr ""
+msgstr "меморија"
 
 #: src/lib/plog.c:44
 #, c-format
 msgid "Cannot open log file: %s"
-msgstr ""
+msgstr "Не могу да отворим датотеку са записом: %s"
 
-#: src/lib/nvidia.c:69
-#, c-format
-msgid "%s: Unknown NVIDIA product name for GPU %d"
-msgstr ""
-
-#: src/lib/nvidia.c:74
-#, c-format
-msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
-msgstr ""
-
-#: src/lib/nvidia.c:243
-#, c-format
-msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
-msgstr ""
-
-#: src/lib/nvidia.c:341
-#, c-format
-msgid "%s: Cannot open connection to X11 server."
-msgstr ""
-
-#: src/lib/nvidia.c:349
-#, c-format
-msgid "%s: Failed to retrieve NVIDIA information."
-msgstr ""
-
-#: src/lib/nvidia.c:420
-#, c-format
-msgid "%s: Failed to retrieve number of fans."
-msgstr ""
-
-#: src/lib/psensor.c:571 tests/test_psensor_type_to_unit_str.c:62
+#: src/lib/psensor.c:84
 msgid "RPM"
-msgstr ""
+msgstr "О/м"
 
-#: src/lib/psensor.c:576
+#: src/lib/psensor.c:87
 msgid "%"
-msgstr ""
+msgstr "%"
 
-#: src/lib/slog.c:76
+#: src/lib/psensor.c:89 src/ui_notify.c:77 src/glade/psensorfork-edit.glade:183
+#: src/glade/psensorfork-edit.glade:220 src/glade/psensorfork-edit.glade:276
+#: src/glade/psensorfork-edit.glade:575 src/glade/psensorfork-edit.glade:630
+msgid "N/A"
+msgstr "Недоступно"
+
+#: src/lib/pudisks2.c:58 src/ui_notify.c:47
+msgid "gettimeofday failed."
+msgstr "gettimeofday није успео."
+
+#: src/lib/pudisks2.c:123
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: не могу да добавим udisks2 клијент"
+
+#: src/lib/slog.c:71
 msgid "HOME variable not set."
-msgstr ""
+msgstr "HOME променљива није постављена."
 
-#: src/lib/slog.c:83
-msgid "Sensor log file already open."
-msgstr ""
+#: src/lib/slog.c:79
+msgid "Sensor log s_file already open."
+msgstr "Датотека са записом сензора је већ отворена."
 
-#: src/lib/slog.c:92
+#: src/lib/slog.c:90
+msgid "Memory allocation failed."
+msgstr "Додела меморије није успела."
+
+#: src/lib/slog.c:99
+msgid "Failed to get default path."
+msgstr "Није успело добављање подразумеване путање."
+
+#: src/lib/slog.c:107
 #, c-format
-msgid "Cannot open sensor log file: %s."
-msgstr ""
+msgid "Cannot open sensor log s_file: %s."
+msgstr "Не могу да отворим датотеку са записом сензора: %s."
 
-#: src/lib/slog.c:123
-msgid "Sensor log file not open."
-msgstr ""
+#: src/lib/slog.c:139
+msgid "Sensor log s_file not open."
+msgstr "Датотека са записом сензора није отворена."
 
-#: src/lib/slog.c:180
+#: src/lib/slog.c:217
 msgid "Sensor log not open, cannot close."
-msgstr ""
+msgstr "Датотека са записом сензора није отворена, не могу да је затворим."
 
-#: src/main.c:64 src/server/server.c:88
-#, c-format
-msgid ""
-"Copyright (C) %s jeanfi@gmail.com\n"
-"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
-"licenses/gpl-2.0.html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
+#: src/main.c:72 src/glade/psensorfork-pref.glade:33
+msgid "Bottom"
+msgstr "Дно"
 
-#: src/main.c:75 src/server/server.c:98
+#: src/main.c:77 src/server/server.c:99
 #, c-format
 msgid "Usage: %s [OPTION]...\n"
 msgstr "Употреба: %s [ОПЦИЈА]...\n"
 
-#: src/main.c:77
+#: src/main.c:79
 msgid ""
-"Psensor is a GTK+ application for monitoring hardware sensors, including "
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
 "temperatures and fan speeds."
 msgstr ""
+"psensorfork је ГТК+ програм за надгледање хардверских сензора, укључујући "
+"температуре и брзине вентилатора."
 
-#: src/main.c:81
+#: src/main.c:83
 msgid "Options:"
 msgstr "Опције:"
 
-#: src/main.c:82
+#: src/main.c:84
 msgid ""
 "  -h, --help          display this help and exit\n"
 "  -v, --version       display version information and exit"
 msgstr ""
+"  -h, --help          прикажи ову помоћ и изађи\n"
+"  -v, --version       прикажи информације о верзији и изађи"
 
-#: src/main.c:88
+#: src/main.c:90
 msgid ""
 "  -u, --url=URL       the URL of the psensor-server,\n"
 "                      example: http://hostname:3131"
 msgstr ""
+"  -u, --url=URL       адреса URL сервера psensor,\n"
+"                      пример: http://hostname:3131"
 
-#: src/main.c:91
-msgid "  -n, --new-instance  force the creation of a new Psensor application"
+#: src/main.c:93
+msgid ""
+"  -n, --new-instance  force the creation of a new psensorfork application"
 msgstr ""
+"  -n, --new-instance  принудно креирање нове инстанце psensorfork програма"
 
-#: src/main.c:94
+#: src/main.c:96
 msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
 msgstr ""
+"  -d, --debug=НИВО     постави ниво отклањања грешака, цео број између 0 и 3"
 
-#: src/main.c:99 src/server/server.c:121
+#: src/main.c:101 src/server/server.c:122
 #, c-format
 msgid "Report bugs to: %s\n"
 msgstr "Пријавите грешку на: %s\n"
 
-#: src/main.c:101 src/server/server.c:123
+#: src/main.c:103 src/server/server.c:124
 #, c-format
 msgid "%s home page: <%s>\n"
 msgstr "%s матична страна: <%s>\n"
 
-#: src/main.c:460
-msgid "Psensor has not been compiled with remote sensor support."
-msgstr ""
+#: src/main.c:519
+msgid "psensorfork has not been compiled with remote sensor support."
+msgstr "psensorfork није компајлиран са подршком за удаљене сензоре."
 
-#: src/main.c:556
+#: src/main.c:635
+#, c-format
+msgid "Debug level must be integer between 0 and 3.\n"
+msgstr "Ниво отклањања грешака мора бити цео број између 0 и 3.\n"
+
+#: src/main.c:639
 msgid "Enables debug mode."
-msgstr ""
+msgstr "Омогућава режим отклањања грешака."
 
-#: src/main.c:569 src/server/server.c:424
+#: src/main.c:663 src/server/server.c:447
 #, c-format
 msgid "Try `%s --help' for more information.\n"
 msgstr "Покушајте„%s --help“ за више информација.\n"
 
-#: src/main.c:585
-msgid "A Psensor instance already exists."
-msgstr ""
+#: src/main.c:708
+msgid "A psensorfork instance already exists."
+msgstr "Псензор форк инстанца већ постоји."
 
-#: src/main.c:632
-msgid "Failed to create thread for monitoring sensors"
-msgstr ""
+#: src/main.c:791
+#, c-format
+msgid "Failed to create thread for monitoring sensors: %s"
+msgstr "Није успело креирање нити за надгледање сензора: %s"
 
-#: src/rsensor.c:59
+#: src/rsensor.c:61
 #, c-format
 msgid "%s: Not enough memory for CURL data"
-msgstr ""
+msgstr "%s: Нема довољно меморије за CURL податке"
 
-#: src/rsensor.c:117
+#: src/rsensor.c:119
 #, c-format
 msgid "%s: Fail to connect to: %s"
-msgstr ""
+msgstr "%s: Није успело повезивање са: %s"
 
-#: src/rsensor.c:146
+#: src/rsensor.c:148
 #, c-format
 msgid "%s: Invalid content: %s"
-msgstr ""
+msgstr "%s: Неисправан садржај: %s"
 
-#: src/rsensor.c:187
+#: src/rsensor.c:189
 #, c-format
 msgid "%s: Invalid JSON: %s"
-msgstr ""
+msgstr "%s: Неисправан JSON: %s"
 
-#: src/server/server.c:58
+#: src/server/server.c:59
 msgid "<html><body><p>Server stop requested</p></body></html>"
-msgstr ""
+msgstr "<html><body><p>Захтеван заустав сервера</p></body></html>"
 
-#: src/server/server.c:64
+#: src/server/server.c:65
 msgid ""
 "<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
 msgstr ""
+"<html><body><p>Страница није пронађена - Иди на <a href='/'>Главну страницу</"
+"a></p></body>"
 
-#: src/server/server.c:100
+#: src/server/server.c:101
 msgid ""
-"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+"psensorfork-server is an HTTP server for monitoring hardware sensors "
+"remotely."
 msgstr ""
+"psensorfork-сервер је ХТТП сервер за удаљено надгледање хардверских сензора."
 
-#: src/server/server.c:105
+#: src/server/server.c:106
 msgid ""
 "  -h, --help\t\tdisplay this help and exit\n"
 "  -v, --version\t\tdisplay version information and exit"
 msgstr ""
+"  -h, --help\t\tприкажи ову помоћ и изађи\n"
+"  -v, --version\t\tприкажи информације о верзији и изађи"
 
-#: src/server/server.c:109
+#: src/server/server.c:110
 msgid ""
 "  -p,--port=PORT\twebserver port\n"
 "  -w,--wdir=DIR\t\tdirectory containing webserver pages"
 msgstr ""
+"  -p,--port=ПОРТ\tпорт веб сервера\n"
+"  -w,--wdir=ДИР\t\tдиректоријум који садржи веб странице"
 
-#: src/server/server.c:113
+#: src/server/server.c:114
 msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
 msgstr ""
-
-#: src/server/server.c:115
-msgid "  -l, --log-file=PATH   set the log file to PATH"
-msgstr ""
+"  -d, --debug=НИВО     постави ниво отклањања грешака, цео број између 0 и 3"
 
 #: src/server/server.c:116
-msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
-msgstr ""
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=ПУТАЊА   постави датотеку са записом на ПУТАЊУ"
 
 #: src/server/server.c:117
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr ""
+"  --sensor-log-file=ПУТАЊА постави датотеку сензора са записом на ПУТАЊУ"
+
+#: src/server/server.c:118
 msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
 msgstr ""
+"  --sensor-log-interval=S постави интервал записа сензора на S (секунде)"
 
-#: src/server/server.c:264
+#: src/server/server.c:278
 #, c-format
 msgid "Resource access refused %s real path is %s"
-msgstr ""
+msgstr "Приступ ресурсу одбијен %s стварна путања је %s"
 
-#: src/server/server.c:271
+#: src/server/server.c:287
 #, c-format
 msgid "Cannot get real path of %s"
-msgstr ""
+msgstr "Не могу да добавим стварну путању од %s"
 
-#: src/server/server.c:341
+#: src/server/server.c:361
 #, c-format
 msgid "HTTP Request: %s"
-msgstr ""
+msgstr "ХТТП захтев: %s"
 
-#: src/server/server.c:404
+#: src/server/server.c:426
 #, c-format
 msgid "Enables debug mode: %d"
-msgstr ""
+msgstr "Омогућава режим отклањања грешака: %d"
 
-#: src/server/server.c:433
+#: src/server/server.c:458
 #, c-format
 msgid "Webserver directory does not exist.\n"
-msgstr ""
+msgstr "Директоријум веб сервера не постоји.\n"
 
-#: src/server/server.c:454
+#: src/server/server.c:479
 msgid "No sensors detected."
-msgstr ""
+msgstr "Нису пронађени сензори."
 
-#: src/server/server.c:461
+#: src/server/server.c:490
 msgid "Failed to create Web server."
-msgstr ""
+msgstr "Није успело креирање веб сервера."
 
-#: src/server/server.c:465
+#: src/server/server.c:494
 #, c-format
 msgid "Web server started on port: %d"
-msgstr ""
+msgstr "Веб сервер је покренут на порту: %d"
 
-#: src/server/server.c:466
+#: src/server/server.c:495
 #, c-format
 msgid "WWW directory: %s"
-msgstr ""
+msgstr "ВВВ директоријум: %s"
 
-#: src/server/server.c:467
+#: src/server/server.c:496
 #, c-format
 msgid "URL: http://localhost:%d"
-msgstr ""
+msgstr "Адреса: http://localhost:%d"
 
-#: src/server/server.c:477
+#: src/server/server.c:507
 msgid "Failed to activate logging of sensors."
-msgstr ""
+msgstr "Није успело покретање записивања сензора."
 
-#: src/ui.c:325
+#: src/ui.c:296
 msgid ""
-"Psensor-Fork is a maintained GTK application for monitoring hardware "
-"sensors, based on the original psensor by Jean-François Wauthy."
+"psensorfork is a maintained GTK application for monitoring hardware sensors, "
+"based on the original psensor by Jean-François Wauthy."
 msgstr ""
+"psensorfork је одржавани ГТК програм за надгледање хардверских сензора, "
+"заснован на оригиналном psensor програму од Жан-Франсоа Воти."
 
-#: src/ui.c:327
-msgid ""
-"Copyright (C) 2010-2016 Jean-François Wauthy\n"
-"Copyright (C) 2024-2026 Lê Hoài Thanh"
-msgstr ""
-
-#: src/ui.c:334
-#, fuzzy
-msgid "About Psensor-Fork"
+#: src/ui.c:304
+msgid "About psensorfork"
 msgstr "О Псензору"
 
-#: src/ui.c:335
+#: src/ui.c:305
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
 "  Jean-Philippe Orsini https://launchpad.net/~jfi\n"
-"  Мирослав Николић https://launchpad.net/~lipek"
+"  Мирослав Николић https://launchpad.net/~lipek\n"
+"  Thuan Nguyen https://launchpad.net/~thuongshoo"
 
-#: src/ui.c:338
+#: src/ui.c:308
 msgid "Project Page & Issue Tracker"
-msgstr ""
+msgstr "Матична страница пројекта и пратиоци проблема"
 
-#: src/ui.c:493
-msgid "Failed to load Psensor icon."
-msgstr ""
+#: src/ui.c:451
+msgid "Failed to load psensorfork icon."
+msgstr "Није успело учитавање иконе psensorfork-а."
 
-#: src/ui_sensorlist.c:251
+#: src/ui_appindicator.c:154
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "Није успело учитавање гладе датотеке %s: %s"
+
+#: src/ui_notify.c:73
+msgid "Temperature alert"
+msgstr "Упозорење о температури"
+
+#: src/ui_notify.c:75
+msgid "Fan speed alert"
+msgstr "Упозорење о брзини вентилатора"
+
+#: src/ui_sensorlist.c:252
 msgid "Hide"
-msgstr ""
+msgstr "Сакриј"
 
-#: src/ui_sensorlist.c:305
-#, fuzzy
+#: src/ui_sensorlist.c:268 src/glade/psensorfork-appindicator.glade:10
+#: src/glade/psensorfork-appindicator.glade:11
+#: src/glade/psensorfork-appindicator.glade:20 src/glade/psensorfork.glade:10
+msgid "Preferences"
+msgstr "Поставке"
+
+#: src/ui_sensorlist.c:308
 msgid "Select sensor color"
 msgstr "Одаберите боју текста"
 
-#: src/ui_appindicator.c:165
+#: src/ui_sensorpref.c:259 src/ui_sensorpref.c:266 src/ui_sensorpref.c:274
 #, c-format
-msgid "Failed to load glade file %s: %s"
-msgstr ""
-
-#: src/ui_notify.c:52
-msgid "gettimeofday failed."
-msgstr ""
-
-#: src/ui_notify.c:83
-msgid "Temperature alert"
-msgstr ""
-
-#: src/ui_notify.c:85
-msgid "Fan speed alert"
-msgstr ""
-
-#: src/ui_sensorpref.c:288 src/ui_sensorpref.c:294 src/ui_sensorpref.c:302
 msgid "Unknown"
-msgstr ""
+msgstr "Непознато"
 
-#~ msgid "Psensor Homepage"
+#: src/glade/psensorfork-appindicator.glade:6 src/glade/psensorfork.glade:6
+msgid "About"
+msgstr "О програму"
+
+#: src/glade/psensorfork-appindicator.glade:15
+#: src/glade/psensorfork-appindicator.glade:16
+#: src/glade/psensorfork-appindicator.glade:28 src/glade/psensorfork.glade:18
+msgid "Sensor Preferences"
+msgstr "Подешавања сензора"
+
+#: src/glade/psensorfork-appindicator.glade:24 src/glade/psensorfork.glade:14
+msgid "Quit"
+msgstr "Изађи"
+
+#: src/glade/psensorfork-appindicator.glade:84
+msgid "Show"
+msgstr "Прикажи"
+
+#: src/glade/psensorfork-edit.glade:29
+msgid "Edit Sensor Preferences"
+msgstr "Уреди подешавања сензора"
+
+#: src/glade/psensorfork-edit.glade:97
+msgid "Name"
+msgstr "Име"
+
+#: src/glade/psensorfork-edit.glade:164
+msgid "Type:"
+msgstr "Врста:"
+
+#: src/glade/psensorfork-edit.glade:202
+msgid "Chip:"
+msgstr "Чип:"
+
+#: src/glade/psensorfork-edit.glade:239
+msgid "Name:"
+msgstr "Име:"
+
+#: src/glade/psensorfork-edit.glade:258
+msgid "Id:"
+msgstr "ИД:"
+
+#: src/glade/psensorfork-edit.glade:296
+msgid "Min:"
+msgstr "Мин.:"
+
+#: src/glade/psensorfork-edit.glade:315
+msgid "Max:"
+msgstr "Макс.:"
+
+#: src/glade/psensorfork-edit.glade:333 src/glade/psensorfork-edit.glade:351
+msgid "label"
+msgstr "ознака"
+
+#: src/glade/psensorfork-edit.glade:370
+msgid "Details"
+msgstr "Детаљи"
+
+#: src/glade/psensorfork-edit.glade:388
+msgid "Draw sensor curve"
+msgstr "Цртај кривуљу сензора"
+
+#: src/glade/psensorfork-edit.glade:417
+msgid "Color:"
+msgstr "Боја:"
+
+#: src/glade/psensorfork-edit.glade:448
+msgid "Display sensor in the list of sensors"
+msgstr "Прикажи сензор у листи сензора"
+
+#: src/glade/psensorfork-edit.glade:480 src/glade/psensorfork-pref.glade:753
+#: src/glade/psensorfork.glade:281
+msgid "Graph"
+msgstr "Графикон"
+
+#: src/glade/psensorfork-edit.glade:499
+msgid "Activate desktop notifications"
+msgstr "Активирај обавештења на радној површини"
+
+#: src/glade/psensorfork-edit.glade:528
+msgid "High threshold:"
+msgstr "Горњи праг:"
+
+#: src/glade/psensorfork-edit.glade:550
+msgid "0"
+msgstr "0"
+
+#: src/glade/psensorfork-edit.glade:604
+msgid "-1"
+msgstr "-1"
+
+#: src/glade/psensorfork-edit.glade:656
+msgid "Low threshold:"
+msgstr "Доњи праг:"
+
+#: src/glade/psensorfork-edit.glade:678
+msgid "Alarm"
+msgstr "Аларм"
+
+#: src/glade/psensorfork-edit.glade:697
+msgid "Display sensor in the menu"
+msgstr "Прикажи сензор у менију"
+
+#: src/glade/psensorfork-edit.glade:701 src/glade/psensorfork-edit.glade:723
+msgid "psensorforkhas not been build with AppIndicator support"
+msgstr "psensorfork није компајлиран са подршком за AppIndicator."
+
+#: src/glade/psensorfork-edit.glade:719
+msgid "Display sensor in the label (experimental)"
+msgstr "Прикажи сензор у ознаци (експериментално)"
+
+#: src/glade/psensorfork-edit.glade:752
+msgid "Application Indicator"
+msgstr "Индикатор апликације"
+
+#: src/glade/psensorfork-pref.glade:24
+msgctxt "psensor"
+msgid "Right"
+msgstr "Десно"
+
+#: src/glade/psensorfork-pref.glade:27
+msgid "Left"
+msgstr "Лево"
+
+#: src/glade/psensorfork-pref.glade:30
+msgid "Top"
+msgstr "Врх"
+
+#: src/glade/psensorfork-pref.glade:60
+msgid "Edit Preferences"
+msgstr "Уреди подешавања"
+
+#: src/glade/psensorfork-pref.glade:126
+msgid "Hide window decoration"
+msgstr "Сакриј декорацију прозора"
+
+#: src/glade/psensorfork-pref.glade:146
+msgid "Keep window below"
+msgstr "Држи прозор испод"
+
+#: src/glade/psensorfork-pref.glade:166
+msgid "Enable menu"
+msgstr "Укључено"
+
+#: src/glade/psensorfork-pref.glade:186
+msgid "Enable Unity Launcher counter"
+msgstr "Омогући брочај Unity Launcher-а"
+
+#: src/glade/psensorfork-pref.glade:190
+msgid "psensorforkhas not been build with Unity Launcher support"
+msgstr "psensorfork није компајлиран са подршком за Unity Launcher."
+
+#: src/glade/psensorfork-pref.glade:215
+msgid "Celsius"
+msgstr "Целзијус"
+
+#: src/glade/psensorfork-pref.glade:216
+msgid "Fahrenheit"
+msgstr "Фаренхајт"
+
+#: src/glade/psensorfork-pref.glade:258
+msgid "Temperature unit:"
+msgstr "Јединица температуре:"
+
+#: src/glade/psensorfork-pref.glade:275
+msgid "Position of sensors table:"
+msgstr "Положај табеле сензора:"
+
+#: src/glade/psensorfork-pref.glade:292
+msgid "Interface"
+msgstr "Сучеље"
+
+#: src/glade/psensorfork-pref.glade:308
+msgid "Launch on session startup"
+msgstr "Покрени при покретању сесије"
+
+#: src/glade/psensorfork-pref.glade:327
+msgid "Hide window on startup"
+msgstr "Сакриј прозор при покретању"
+
+#: src/glade/psensorfork-pref.glade:345
+msgid "Restore window position and size"
+msgstr "Врати положај и величину прозора"
+
+#: src/glade/psensorfork-pref.glade:374
+msgid "Startup"
+msgstr "Покретање"
+
+#: src/glade/psensorfork-pref.glade:416
+msgid "Foreground:"
+msgstr "Предњи план:"
+
+#: src/glade/psensorfork-pref.glade:432
+msgid "Background:"
+msgstr "Задњи план:"
+
+#: src/glade/psensorfork-pref.glade:464
+msgid "Background opacity:"
+msgstr "Непрозирност позадине:"
+
+#: src/glade/psensorfork-pref.glade:480
+msgid "Colors"
+msgstr "У боји"
+
+#: src/glade/psensorfork-pref.glade:500
+msgid "Monitoring duration:"
+msgstr "Трајање праћења:"
+
+#: src/glade/psensorfork-pref.glade:516
+msgid "Update interval:"
+msgstr "Интервал ажурирања:"
+
+#: src/glade/psensorfork-pref.glade:532
+msgid "Measures"
+msgstr "Мерења"
+
+#: src/glade/psensorfork-pref.glade:558
+msgid "<i>Min</i>"
+msgstr "<i>Мин</i>"
+
+#: src/glade/psensorfork-pref.glade:585
+msgid "<i>Max</i>"
+msgstr "<i>Макс</i>"
+
+#: src/glade/psensorfork-pref.glade:636 src/glade/psensorfork-pref.glade:813
+msgid "second(s)"
+msgstr "секунда(е)"
+
+#: src/glade/psensorfork-pref.glade:686
+msgid "minute(s)"
+msgstr "минут(а)"
+
+#: src/glade/psensorfork-pref.glade:702
+msgid "Smooth curves"
+msgstr "Глатке кривуље"
+
+#: src/glade/psensorfork-pref.glade:728
+msgid "Curves"
+msgstr "Кривуље"
+
+#: src/glade/psensorfork-pref.glade:780
+msgid "Measure update interval:"
+msgstr "Интервал ажурирања мерења:"
+
+#: src/glade/psensorfork-pref.glade:822
+msgid "Enable sensors logging"
+msgstr "Омогући бележење сензора"
+
+#: src/glade/psensorfork-pref.glade:866
+msgid "Sensors logging interval:"
+msgstr "Интервал бележења сензора:"
+
+#: src/glade/psensorfork-pref.glade:881
+msgid "seconds(s)"
+msgstr "секунде(и)"
+
+#: src/glade/psensorfork-pref.glade:896
+msgid "Script executed when an alarm is raised:"
+msgstr "Скрипта извршена када се активира аларм:"
+
+#: src/glade/psensorfork-pref.glade:934
+msgid "Sensors"
+msgstr "Сензор"
+
+#: src/glade/psensorfork-pref.glade:952
+msgid "Enable support of lm-sensors"
+msgstr "Омогући подршку за lm-sensors"
+
+#: src/glade/psensorfork-pref.glade:970
+msgid "Enable support of NVCtrl (NVidia)"
+msgstr "Омогући подршку за NVCtrl (NVidia)"
+
+#: src/glade/psensorfork-pref.glade:974
+msgid "psensorforkhas not been build with NVCtrl support"
+msgstr "psensorfork није компајлиран са подршком за NVCtrl."
+
+#: src/glade/psensorfork-pref.glade:989
+msgid "Enable support of ATI ADL"
+msgstr "Омогући подршку за ATI ADL"
+
+#: src/glade/psensorfork-pref.glade:993
+msgid "psensorforkhas not been build with ATI ADL support"
+msgstr "psensorfork није компајлиран са подршком за ATI ADL."
+
+#: src/glade/psensorfork-pref.glade:1008
+msgid "Enable support of gtop2"
+msgstr "Омогући подршку за gtop2"
+
+#: src/glade/psensorfork-pref.glade:1012
+msgid "psensorforkhas not been build with gtop2 support"
+msgstr "psensorfork није компајлиран са подршком за gtop2."
+
+#: src/glade/psensorfork-pref.glade:1027
+msgid "Enable support of hddtemp daemon"
+msgstr "Омогући подршку за hddtemp демон"
+
+#: src/glade/psensorfork-pref.glade:1045
+msgid "Enable support of libatasmart"
+msgstr "Омогући подршку за libatasmart"
+
+#: src/glade/psensorfork-pref.glade:1049
+msgid "psensorforkhas not been build with libatasmart support"
+msgstr "psensorfork није компајлиран са подршком за libatasmart."
+
+#: src/glade/psensorfork-pref.glade:1064
+msgid "Enable support of udisks2"
+msgstr "Омогући подршку за udisks2"
+
+#: src/glade/psensorfork-pref.glade:1068
+msgid "psensorforkhas not been build with udisks2 support"
+msgstr "psensorfork није компајлиран са подршком за udisks2."
+
+#: src/glade/psensorfork-pref.glade:1090
+msgid "The changes are applied after the restart of psensor."
+msgstr "Промене се примењују након поновног покретања psensor-а."
+
+#: src/glade/psensorfork-pref.glade:1110
+msgid "Hard disk drive"
+msgstr "Чврсти диск"
+
+#: src/glade/psensorfork-pref.glade:1131
+msgid "CPU and memory usage"
+msgstr "Искооришћење ЦП-а и меморије"
+
+#: src/glade/psensorfork-pref.glade:1152
+msgid "GPU with proprietary driver"
+msgstr "ГПУ са комерцијалним погоном"
+
+#: src/glade/psensorfork-pref.glade:1173
+msgid "Motherboard, CPU and GPU"
+msgstr "Матична плоча, ЦПУ и ГПУ"
+
+#: src/glade/psensorfork-pref.glade:1194
+msgid "Providers"
+msgstr "Провајдери"
+
+#: src/glade/psensorfork.glade:99
+msgid "psensorfork - Temperature Monitor"
+msgstr "psensorfork - Мерење температуре"
+
+#: src/glade/psensorfork.glade:114
+msgid "_Psensor"
+msgstr "_Псенсор"
+
+#: src/glade/psensorfork.glade:161
+msgid "_Help"
+msgstr "_Помоћ"
+
+#: src/glade/psensorfork.glade:226
+msgid "Sensor"
+msgstr "Сензор"
+
+#: src/glade/psensorfork.glade:237
+msgid "Value"
+msgstr "Вредност"
+
+#: src/glade/psensorfork.glade:248
+msgid "Min"
+msgstr "Најмање"
+
+#: src/glade/psensorfork.glade:259
+msgid "Max"
+msgstr "Највише"
+
+#: src/glade/psensorfork.glade:270
+msgid "Color"
+msgstr "У боји"
+
+#~ msgid "psensorforkHomepage"
 #~ msgstr "Матична страница Псензора"
 
 #~ msgid "_Preferences"

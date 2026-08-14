@@ -1,0 +1,470 @@
+# Korean translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "숨기기"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "환경 설정"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "센서 색상 선택"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade 파일 %s을(를) 로드하지 못했습니다: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "디렉토리 %s을(를) 생성하지 못했습니다: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "설정 파일 %s을(를) 로드하지 못했습니다: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "설정 파일 %s을(를) 저장하지 못했습니다."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"저작권 (C) %s jeanfi@gmail.com\n"
+"라이선스 GPLv2: GNU GPL 버전 2 이상 <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"이 소프트웨어는 자유 소프트웨어입니다: 자유롭게 변경하고 재배포할 수 있습니다.\n"
+"법률이 허용하는 범위 내에서 보증이 없습니다.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "사용법: %s [옵션]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork는 온도 및 팬 속도를 포함한 하드웨어 센서를 모니터링하기 위한 GTK+ "
+"응용 프로그램입니다."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "옵션:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          이 도움말을 표시하고 종료\n"
+"  -v, --version       버전 정보를 표시하고 종료"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server의 URL\n"
+"                      예: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  새 psensorforkapplication 생성 강제"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   디버그 수준 설정, 0에서 3 사이의 정수"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "버그 보고: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s 홈페이지: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork가 원격 센서 지원과 함께 컴파일되지 않았습니다."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "디버그 모드를 활성화합니다."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "자세한 정보는 `%s --help'를 입력하세요.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance가 이미 존재합니다."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "센서 모니터링 스레드를 생성하지 못했습니다"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: 하위 기능 %s의 값을 가져올 수 없습니다: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: 잘못된 기능 형식입니다."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: 초기화 실패: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "해당 없음"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d의 NVIDIA 제품 이름을 알 수 없습니다"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d의 NVIDIA 제품 이름을 가져오지 못했습니다"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: 형식 %x의 NVIDIA GPU %d 측정을 가져오지 못했습니다"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 서버에 대한 연결을 열 수 없습니다."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA 정보를 가져오지 못했습니다."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: 팬 수를 가져오지 못했습니다."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME 변수가 설정되지 않았습니다."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "센서 로그 파일이 이미 열려 있습니다."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "센서 로그 파일을 열 수 없습니다: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "센서 로그 파일이 열려 있지 않습니다."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "센서 로그가 열려 있지 않아 닫을 수 없습니다."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL 라이브러리를 찾을 수 없습니다."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL API가 없습니다."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL 초기화에 실패했습니다."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: 어댑터 수를 가져올 수 없습니다."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI 어댑터 수: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "활성 AMD/ATI 어댑터 수: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU 사용량"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "여유 메모리"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "메모리"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "로그 파일을 열 수 없습니다: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday 실패."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 클라이언트를 가져올 수 없습니다"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "디스크"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: 소스를 열지 못했습니다."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: 연결을 열지 못했습니다."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: 잘못된 문자열: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() 실패: %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>서버 중지 요청됨</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>페이지를 찾을 수 없습니다 - <a href='/'>메인 페이지</a>로 "
+"이동</p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server는 하드웨어 센서를 원격으로 모니터링하기 위한 HTTP 서버입니다."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\t이 도움말을 표시하고 종료\n"
+"  -v, --version\t\t버전 정보를 표시하고 종료"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\t웹서버 포트\n"
+"  -w,--wdir=DIR\t\t웹서버 페이지가 포함된 디렉토리"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     디버그 수준 설정, 0에서 3 사이의 정수"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   로그 파일을 PATH로 설정"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH 센서 로그 파일을 PATH로 설정"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S 센서 로그 간격을 S(초)로 설정"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "리소스 접근 거부됨 %s 실제 경로는 %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s의 실제 경로를 가져올 수 없습니다"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP 요청: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "디버그 모드 활성화: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "웹서버 디렉토리가 존재하지 않습니다.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "센서가 감지되지 않았습니다."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "웹 서버를 생성하지 못했습니다."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "웹 서버가 포트에서 시작됨: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW 디렉토리: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "센서 로깅을 활성화하지 못했습니다."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork는 하드웨어 센서를 모니터링하기 위한 GTK+ 응용 프로그램입니다"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "Copyright(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor 정보"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon을 로드하지 못했습니다."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "사용 가능한 그래프 없음"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "온도 경고"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "팬 속도 경고"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: 다음에 연결하지 못했습니다: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: 잘못된 내용: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: 잘못된 JSON: %s"

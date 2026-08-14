@@ -1,0 +1,469 @@
+# Burmese translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Burmese\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "မသိ"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "ဖုံးကွယ်ရန်"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "စိတ်ကြိုက်ဆက်တင်များ"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "ဆင်ဆာအရောင်ရွေးရန်"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "glade ဖိုင် %s ကို မတင်နိုင်ပါ: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "ဒိုင်းရက်တရီ %s ကို မဖန်တီးနိုင်ပါ: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "ကွန်ဖစ်ဖိုင် %s ကို မတင်နိုင်ပါ: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "ကွန်ဖစ်ဖိုင် %s ကို မသိမ်းနိုင်ပါ။"
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"မူပိုင်ခွင့် (C) %s jeanfi@gmail.com\n"
+"လိုင်စင် GPLv2: GNU GPL ဗားရှင်း ၂ သို့မဟုတ် ပိုမိုသစ် <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"ဤသည် အခမဲ့ဆော့ဖ်ဝဲဖြစ်သည်: ပြောင်းလဲခြင်းနှင့် ပြန်လည်ဖြန့်ဝေခြင်းကို လွတ်လပ်စွာပြုနိုင်သည်။\n"
+"ဥပဒေအရ ခွင့်ပြုသမျှ ဝန်ခံချက် မရှိပါ။\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "အသုံးပြုနည်း: %s [选项]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork သည် အပူချိန်နှင့် ပန်ကာအမြန်နှုန်းများအပါအဝင် ဟာ့ဒ်ဝဲဆင်ဆာများကို "
+"စောင့်ကြည့်ရန် GTK+ အပလီကေးရှင်းဖြစ်သည်။"
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "ရွေးချယ်စရာများ:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          ဤအကူအညီကိုပြပြီး ထွက်မည်\n"
+"  -v, --version       ဗားရှင်းအချက်အလက်ကိုပြပြီး ထွက်မည်"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       psensor-server ၏ URL\n"
+"                      ဥပမာ: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  psensorforkapplication အသစ်ဖန်တီးရန် အတင်းအဓမ္မလုပ်ရန်"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   ဒီဘੱ့ဂ်အဆင့်ကို သတ်မှတ်ရန်၊ ၀ မှ ၃ အတွင်း ကိန်းပြည့်"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "ချို့ယွင်းချက်များကို အစီရင်ခံရန်: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "%s ဇာတ်မြေ: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork ကို remote sensor ပံ့ပိုးမှုဖြင့် မကွန်ပိုင်းလုပ်ထားပါ။"
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "ဒီဘੱ့ဂ်မုဒ်ကို ဆောင်ရွက်သည်။"
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "ပိုမိုသိရှိရန် `%s --help' ကို ကြိုးစားပါ။\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "psensorforkinstance ရှိပြီးသားဖြစ်သည်။"
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "ဆင်ဆာများစောင့်ကြည့်ရန် thread ဖန်တီးမှုမအောင်မြင်ပါ"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: subfeature %s ၏တန်ဖိုးကို ရယူ၍မရပါ: %s။"
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: မှားယွင်းသော feature အမျိုးအစား။"
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "Intel CPU"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "AMD CPU"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "NVIDIA GPU"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "VIA CPU"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: ကန့်သတ်မှုပျက်ကွယ်: %s။"
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "မရ"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d အတွက် မသိသော NVIDIA ထုတ်ကုန်အမည်"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: GPU %d အတွက် NVIDIA ထုတ်ကုန်အမည်ကို ပြန်မရနိုင်ပါ"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: အမျိုးအစား %x အတွက် NVIDIA GPU %d တိုင်းတာမှုကို ပြန်မရနိုင်ပါ"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: X11 server သို့ ချိတ်ဆက်မှုကို မဖွင့်နိုင်ပါ။"
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: NVIDIA အချက်အလက်ကို ပြန်မရနိုင်ပါ။"
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: ပန်ကာအရေအတွက်ကို ပြန်မရနိုင်ပါ။"
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "HOME ကိန်းရှင်ကို သတ်မှတ်မထားပါ။"
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "ဆင်ဆာ log ဖိုင်ကို ဖွင့်ပြီးသားဖြစ်သည်။"
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "ဆင်ဆာ log ဖိုင်ကို ဖွင့်၍မရပါ: %s။"
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "ဆင်ဆာ log ဖိုင်ကို မဖွင့်ထားပါ။"
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "ဆင်ဆာ log မဖွင့်ထားပါ၊ ပိတ်၍မရပါ။"
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: ADL library ကို ရှာမတွေ့ပါ။"
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: ADL ၏ API ပျောက်ဆုံးနေသည်။"
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: ADL ကို ကန့်သတ်မှုမအောင်မြင်ပါ။"
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: adapter အရေအတွက်ကို ရယူ၍မရပါ။"
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "AMD/ATI adapter အရေအတွက်: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "တက်ကြွသော AMD/ATI adapter အရေအတွက်: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "CPU အသုံးပြုမှု"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "လွတ်နေသော မှတ်ဉာဏ်"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "မှတ်ဉာဏ်"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "log ဖိုင်ကို ဖွင့်၍မရပါ: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday မအောင်မြင်ပါ။"
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: udisks2 client ကို ရယူ၍မရပါ"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "ဒစ်ခ်"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: socket ဖွင့်မှုမအောင်မြင်ပါ။"
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: ချိတ်ဆက်မှုဖွင့်မှုမအောင်မြင်ပါ။"
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: မှားယွင်းသော စာသား: %s။"
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: sk_disk_open() ပျက်ကွယ်: %s။"
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>ဆာဗာရပ်တန့်ရန် တောင်းဆိုထားသည်</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>စာမျက်နှာမတွေ့ပါ - <a href='/'>ပင်မစာမျက်နှာ</a> သို့သွားပါ</p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server သည် ဟာ့ဒ်ဝဲဆင်ဆာများကို အဝေးမှစောင့်ကြည့်ရန် HTTP ဆာဗာဖြစ်သည်။"
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tဤအကူအညီကိုပြပြီး ထွက်မည်\n"
+"  -v, --version\t\tဗားရှင်းအချက်အလက်ကိုပြပြီး ထွက်မည်"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tဝဘ်ဆာဗာ ပေါ်\n"
+"  -w,--wdir=DIR\t\tဝဘ်ဆာဗာ စာမျက်နှာများပါသော ဒိုင်းရက်တရီ"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     ဒီဘੱ့ဂ်အဆင့်ကို သတ်မှတ်ရန်၊ ၀ မှ ၃ အတွင်း ကိန်းပြည့်"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   log ဖိုင်ကို PATH သို့ သတ်မှတ်ရန်"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH ဆင်ဆာ log ဖိုင်ကို PATH သို့ သတ်မှတ်ရန်"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S ဆင်ဆာ log ကာလကို S (စက္ကန့်) သို့ သတ်မှတ်ရန်"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "အရင်းအမြစ်အသုံးပြုမှုကို ပယ်ချသည် %s အစစ်အမှန်လမ်းကြောင်းမှာ %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "%s ၏ အစစ်အမှန်လမ်းကြောင်းကို ရယူ၍မရပါ"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "HTTP တောင်းဆိုမှု: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "ဒီဘੱ့ဂ်မုဒ်ကို ဆောင်ရွက်သည်: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "ဝဘ်ဆာဗာ ဒိုင်းရက်တရီ မရှိပါ။\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "ဆင်ဆာ မတွေ့ပါ။"
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "ဝဘ်ဆာဗာ ဖန်တီးမှုမအောင်မြင်ပါ။"
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "ဝဘ်ဆာဗာကို ပေါ်တွင် စတင်ပြီး: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "WWW ဒိုင်းရက်တရီ: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "ဆင်ဆာ မှတ်တမ်းတင်ခြင်းကို ဆောင်ရွက်မှုမအောင်မြင်ပါ။"
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork သည် ဟာ့ဒ်ဝဲဆင်ဆာများကို စောင့်ကြည့်ရန် GTK+ အပလီကေးရှင်းဖြစ်သည်"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "မူပိုင်ခွင့်(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "Psensor အကြောင်း"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "psensorforkicon ကို မတင်နိုင်ပါ။"
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "ဂရပ်ဖ် မဆောင်ရွက်ထားပါ"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "အပူချိန် သတိပေးချက်"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "ပန်ကာအမြန်နှုန်း သတိပေးချက်"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: သို့ ချိတ်ဆက်မှုမအောင်မြင်ပါ: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: မှားယွင်းသော အကြောင်းအရာ: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: မှားယွင်းသော JSON: %s"

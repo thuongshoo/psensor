@@ -1,0 +1,432 @@
+# Persian translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:310
+msgid "Unknown"
+msgstr "ناشناخته"
+
+#: src/ui_sensorpref.c:311
+msgid "Hide"
+msgstr "پنهان کردن"
+
+#: src/ui_sensorpref.c:312
+msgid "Preferences"
+msgstr "تنظیمات"
+
+#: src/ui_sensorpref.c:313
+msgid "Select sensor color"
+msgstr "انتخاب رنگ حسگر"
+
+#: src/cfg.c:118
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "بارگیری فایل glade %s ناموفق بود: %s"
+
+#: src/cfg.c:126
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "ایجاد پوشه %s ناموفق بود: %s"
+
+#: src/cfg.c:145
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "بارگیری فایل پیکربندی %s ناموفق بود: %s"
+
+#: src/cfg.c:153
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "ذخیره فایل پیکربندی %s ناموفق بود."
+
+#: src/ui.c:120
+msgid ""
+"Copyright (C) 2010-2016 jeanfi@gmail.com\n"
+"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law."
+msgstr ""
+"حق نشر (C) 2010-2016 jeanfi@gmail.com\n"
+"مجوز GPLv3+: GNU GPL نسخه 3 یا بالاتر <http://gnu.org/licenses/gpl.html>.\n"
+"این نرم‌افزار آزاد است: شما آزادید آن را تغییر داده و بازتوزیع کنید.\n"
+"هیچ تضمانی وجود ندارد، تا جایی که قانون اجازه می‌دهد."
+
+#: src/main.c:52
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "طرز استفاده: %s [گزینه]...\n"
+
+#: src/main.c:53
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork یک برنامه GTK+ برای نظارت بر حسگرهای سخت‌افزاری، از جمله دماها و "
+"سرعت فن‌ها است."
+
+#: src/main.c:54
+msgid "Options:"
+msgstr "گزینه‌ها:"
+
+#: src/main.c:55
+msgid "  -d, --debug            Enables debug mode."
+msgstr "  -d, --debug            حالت اشکال‌زدایی را فعال می‌کند."
+
+#: src/main.c:56
+msgid "  -h, --help             Print this help and exit."
+msgstr "  -h, --help             این راهنما را چاپ کرده و خارج می‌شود."
+
+#: src/main.c:57
+msgid "  -v, --version          Print version and exit."
+msgstr "  -v, --version          نسخه را چاپ کرده و خارج می‌شود."
+
+#: src/main.c:58
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "گزارش اشکالات به: %s\n"
+
+#: src/main.c:59
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "صفحه خانگی %s: <%s>\n"
+
+#: src/main.c:60
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork با پشتیبانی حسگر از راه دور کامپایل نشده است."
+
+#: src/main.c:61 src/server/server.c:88
+msgid "Enables debug mode."
+msgstr "حالت اشکال‌زدایی را فعال می‌کند."
+
+#: src/main.c:62
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "`%s --help' را برای اطلاعات بیشتر امتحان کنید.\n"
+
+#: src/main.c:70
+msgid "A psensorforkinstance already exists."
+msgstr "یک نمونه psensorfork قبلاً وجود دارد."
+
+#: src/main.c:80
+msgid "Failed to create thread for monitoring sensors"
+msgstr "ایجاد رشته برای نظارت بر حسگرها ناموفق بود"
+
+#: src/lib/measure.c:80
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: نمی‌توان مقدار زیرویژگی %s را دریافت کرد: %s."
+
+#: src/lib/measure.c:85
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: نوع ویژگی اشتباه است."
+
+#: src/lib/measure.c:90
+#, c-format
+msgid "Intel CPU"
+msgstr "CPU اینتل"
+
+#: src/lib/measure.c:91
+#, c-format
+msgid "AMD CPU"
+msgstr "CPU AMD"
+
+#: src/lib/measure.c:92
+#, c-format
+msgid "NVIDIA GPU"
+msgstr "GPU انویدیا"
+
+#: src/lib/measure.c:93
+#, c-format
+msgid "VIA CPU"
+msgstr "CPU VIA"
+
+#: src/lib/measure.c:94
+#, c-format
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/measure.c:95
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: راه‌اندازی ناموفق: %s."
+
+#: src/lib/measure.c:96
+#, c-format
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/measure.c:97
+#, c-format
+msgid "%"
+msgstr "%"
+
+#: src/lib/measure.c:98
+#, c-format
+msgid "N/A"
+msgstr "ناموجود"
+
+#: src/lib/nvidia.c:60
+#, c-format
+msgid "NVIDIA: cannot found NV-CONTROL X extension."
+msgstr "NVIDIA: نمی‌توان پسوند NV-CONTROL X را پیدا کرد."
+
+#: src/lib/nvidia.c:65
+#, c-format
+msgid "NVIDIA: cannot get the number of GPU."
+msgstr "NVIDIA: نمی‌توان تعداد GPU را دریافت کرد."
+
+#: src/lib/nvidia.c:70
+#, c-format
+msgid "Number of NVIDIA GPU: %d"
+msgstr "تعداد GPU انویدیا: %d"
+
+#: src/lib/nvidia.c:75
+#, c-format
+msgid "NVIDIA: cannot get the number of cores."
+msgstr "NVIDIA: نمی‌توان تعداد هسته‌ها را دریافت کرد."
+
+#: src/lib/nvidia.c:80
+#, c-format
+msgid "Number of NVIDIA GPU cores: %d"
+msgstr "تعداد هسته‌های GPU انویدیا: %d"
+
+#: src/lib/nvidia.c:85
+#, c-format
+msgid "NVIDIA: cannot get the number of memory."
+msgstr "NVIDIA: نمی‌توان تعداد حافظه را دریافت کرد."
+
+#: src/lib/nvidia.c:90
+#, c-format
+msgid "Number of NVIDIA GPU memory: %d"
+msgstr "تعداد حافظه GPU انویدیا: %d"
+
+#: src/lib/nvidia.c:95
+#, c-format
+msgid "NVIDIA: cannot get the number of fan."
+msgstr "NVIDIA: نمی‌توان تعداد فن را دریافت کرد."
+
+#: src/lib/nvidia.c:100
+#, c-format
+msgid "Number of NVIDIA GPU fan: %d"
+msgstr "تعداد فن GPU انویدیا: %d"
+
+#: src/lib/slog.c:45
+msgid "HOME variable not set."
+msgstr "متغیر HOME تنظیم نشده است."
+
+#: src/lib/slog.c:50
+msgid "Sensor log file already open."
+msgstr "فایل لاگ حسگر قبلاً باز است."
+
+#: src/lib/slog.c:55
+msgid "Sensor log file not open."
+msgstr "فایل لاگ حسگر باز نیست."
+
+#: src/lib/slog.c:60
+msgid "Sensor log not open, cannot close."
+msgstr "لاگ حسگر باز نیست، نمی‌توان بست."
+
+#: src/lib/amd.c:60
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: نمی‌توان کتابخانه ADL را پیدا کرد."
+
+#: src/lib/amd.c:65
+msgid "AMD: missing ADL's API."
+msgstr "AMD: API مربوط به ADL موجود نیست."
+
+#: src/lib/amd.c:70
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: راه‌اندازی ADL ناموفق بود."
+
+#: src/lib/amd.c:75
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: نمی‌توان تعداد آداپتورها را دریافت کرد."
+
+#: src/lib/amd.c:80
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "تعداد آداپتورهای AMD/ATI: %d"
+
+#: src/lib/amd.c:85
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "تعداد آداپتورهای فعال AMD/ATI: %d"
+
+#: src/lib/psensor.c:426
+msgid "CPU usage"
+msgstr "استفاده از CPU"
+
+#: src/lib/psensor.c:427
+msgid "CPU"
+msgstr "CPU"
+
+#: src/lib/psensor.c:428
+msgid "free memory"
+msgstr "حافظه آزاد"
+
+#: src/lib/psensor.c:429
+msgid "memory"
+msgstr "حافظه"
+
+#: src/lib/plog.c:45
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "نمی‌توان فایل لاگ را باز کرد: %s"
+
+#: src/lib/ptime.c:40
+msgid "gettimeofday failed."
+msgstr "gettimeofday ناموفق بود."
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: نمی‌توان کلاینت udisks2 را دریافت کرد"
+
+#: src/lib/pudisks2.c:67
+msgid "Disk"
+msgstr "دیسک"
+
+#: src/lib/hdd_atasmart.c:45
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: باز کردن سوکت ناموفق بود."
+
+#: src/lib/hdd_atasmart.c:50
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: باز کردن اتصال ناموفق بود."
+
+#: src/lib/hdd_atasmart.c:55
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: رشته اشتباه: %s."
+
+#: src/lib/hdd_atasmart.c:60
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: شکست sk_disk_open(): %s."
+
+#: src/server/server.c:90
+msgid ""
+"<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>درخواست توقف سرور</p></body></html>"
+
+#: src/server/server.c:95
+msgid "psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server یک سرور HTTP برای نظارت از راه دور بر حسگرهای سخت‌افزاری است."
+
+#: src/server/server.c:100
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "دسترسی به منبع رد شد %s مسیر واقعی %s است"
+
+#: src/server/server.c:105
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "نمی‌توان مسیر واقعی %s را دریافت کرد"
+
+#: src/server/server.c:110
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "درخواست HTTP: %s"
+
+#: src/server/server.c:115
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "حالت اشکال‌زدایی را فعال می‌کند: %d"
+
+#: src/server/server.c:120
+msgid "Webserver directory does not exist.\n"
+msgstr "پوشه سرور وب وجود ندارد.\n"
+
+#: src/server/server.c:125
+msgid "No sensors detected."
+msgstr "هیچ حسگری تشخیص داده نشد."
+
+#: src/server/server.c:130
+msgid "Failed to create Web server."
+msgstr "ایجاد سرور وب ناموفق بود."
+
+#: src/server/server.c:135
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "سرور وب روی پورت شروع شد: %d"
+
+#: src/server/server.c:140
+#, c-format
+msgid "WWW directory: %s"
+msgstr "پوشه WWW: %s"
+
+#: src/server/server.c:145
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:150
+msgid "Failed to activate logging of sensors."
+msgstr "فعال‌سازی لاگ‌گیری حسگرها ناموفق بود."
+
+#: src/ui.c:100
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork یک برنامه GTK+ برای نظارت بر حسگرهای سخت‌افزاری است"
+
+#: src/ui.c:101
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "حق نشر(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:102
+msgid "About Psensor"
+msgstr "درباره Psensor"
+
+#: src/ui.c:103
+msgid "translator-credits"
+msgstr "ترجمه‌کنندگان"
+
+#: src/ui.c:104
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:105
+msgid "Failed to load psensorforkicon."
+msgstr "بارگیری psensorforkicon ناموفق بود."
+
+#: src/ui_graph.c:50
+msgid "No graphs enabled"
+msgstr "هیچ نموداری فعال نیست"
+
+#: src/ui_notify.c:60
+msgid "Temperature alert"
+msgstr "هشدار دما"
+
+#: src/ui_notify.c:65
+msgid "Fan speed alert"
+msgstr "هشدار سرعت فن"
+
+#: src/rsensor.c:45
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: اتصال به: %s ناموفق بود"
+
+#: src/rsensor.c:50
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: محتوای نامعتبر: %s"
+
+#: src/rsensor.c:55
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: JSON نامعتبر: %s"

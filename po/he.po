@@ -1,0 +1,468 @@
+# Hebrew translations for psensor package.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the psensor package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: psensorfork\n"
+"Report-Msgid-Bugs-To: yuyoonshoo@gmail.com\n"
+"POT-Creation-Date: 2026-12-07 10:26+0000\n"
+"PO-Revision-Date: 2026-12-22 00:14+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Hebrew\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ui_sensorpref.c:290 src/ui_sensorpref.c:296 src/ui_sensorpref.c:304
+msgid "Unknown"
+msgstr "לא ידוע"
+
+#: src/ui_sensorlist.c:259
+msgid "Hide"
+msgstr "הסתר"
+
+#: src/ui_sensorlist.c:269
+msgid "Preferences"
+msgstr "העדפות"
+
+#: src/ui_sensorlist.c:303
+msgid "Select sensor color"
+msgstr "בחר צבע חיישן"
+
+#: src/ui_appindicator.c:148
+#, c-format
+msgid "Failed to load glade file %s: %s"
+msgstr "טעינת קובץ glade %s נכשלה: %s"
+
+#: src/cfg.c:501
+#, c-format
+msgid "Failed to create the directory %s: %s"
+msgstr "יצירת התיקייה %s נכשלה: %s"
+
+#: src/cfg.c:548
+#, c-format
+msgid "Failed to load configuration file %s: %s"
+msgstr "טעינת קובץ תצורה %s נכשלה: %s"
+
+#: src/cfg.c:573
+#, c-format
+msgid "Failed to save configuration file %s."
+msgstr "שמירת קובץ תצורה %s נכשלה."
+
+#: src/main.c:61 src/server/server.c:88
+#, c-format
+msgid ""
+"Copyright (C) %s jeanfi@gmail.com\n"
+"License GPLv2: GNU GPL version 2 or later <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"זכויות יוצרים (C) %s jeanfi@gmail.com\n"
+"רישיון GPLv2: GNU GPL גרסה 2 או מאוחר יותר <http://www.gnu.org/licenses/old-"
+"licenses/gpl-2.0.html>\n"
+"זהו תוכנה חופשית: אתה חופשית לשנות ולהפיץ מחדש.\n"
+"אין שום אחריות, ככל שהחוק מתיר.\n"
+
+#: src/main.c:72 src/server/server.c:98
+#, c-format
+msgid "Usage: %s [OPTION]...\n"
+msgstr "שימוש: %s [אפשרות]...\n"
+
+#: src/main.c:74
+msgid ""
+"psensorfork is a GTK+ application for monitoring hardware sensors, including "
+"temperatures and fan speeds."
+msgstr ""
+"psensorfork הוא יישום GTK+ לניטור חיישנים בחומרה, כולל טמפרטורות ומהירויות מאוורר."
+
+#: src/main.c:78
+msgid "Options:"
+msgstr "אפשרויות:"
+
+#: src/main.c:79
+msgid ""
+"  -h, --help          display this help and exit\n"
+"  -v, --version       display version information and exit"
+msgstr ""
+"  -h, --help          הצג עזרה זו וצא\n"
+"  -v, --version       הצג מידע על גרסה וצא"
+
+#: src/main.c:85
+msgid ""
+"  -u, --url=URL       the URL of the psensor-server,\n"
+"                      example: http://hostname:3131"
+msgstr ""
+"  -u, --url=URL       ה-URL של psensor-server,\n"
+"                      דוגמה: http://hostname:3131"
+
+#: src/main.c:88
+msgid "  -n, --new-instance  force the creation of a new psensorforkapplication"
+msgstr "  -n, --new-instance  כפה יצירה של יישום psensorfork חדש"
+
+#: src/main.c:91
+msgid "  -d, --debug=LEVEL   set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL   הגדר את רמת הניפוי, מספר שלם בין 0 ל-3"
+
+#: src/main.c:96 src/server/server.c:121
+#, c-format
+msgid "Report bugs to: %s\n"
+msgstr "דווח על באגים אל: %s\n"
+
+#: src/main.c:98 src/server/server.c:123
+#, c-format
+msgid "%s home page: <%s>\n"
+msgstr "דף הבית של %s: <%s>\n"
+
+#: src/main.c:390
+msgid "psensorforkhas not been compiled with remote sensor support."
+msgstr "psensorfork לא קומפל עם תמיכה בחיישן מרוחק."
+
+#: src/main.c:460
+msgid "Enables debug mode."
+msgstr "מפעיל מצב ניפוי."
+
+#: src/main.c:472 src/server/server.c:422
+#, c-format
+msgid "Try `%s --help' for more information.\n"
+msgstr "נסה `%s --help' למידע נוסף.\n"
+
+#: src/main.c:485
+msgid "A psensorforkinstance already exists."
+msgstr "instance של psensorfork כבר קיים."
+
+#: src/main.c:527
+msgid "Failed to create thread for monitoring sensors"
+msgstr "יצירת thread לניטור חיישנים נכשלה"
+
+#: src/lib/lmsensor.c:73
+#, c-format
+msgid "%s: Cannot get value of subfeature %s: %s."
+msgstr "%s: לא ניתן לקבל ערך של subfeature %s: %s."
+
+#: src/lib/lmsensor.c:174
+#, c-format
+msgid "%s: Wrong feature type."
+msgstr "%s: סוג תכונה שגוי."
+
+#: src/lib/lmsensor.c:203
+msgid "Intel CPU"
+msgstr "מעבד Intel"
+
+#: src/lib/lmsensor.c:207
+msgid "AMD CPU"
+msgstr "מעבד AMD"
+
+#: src/lib/lmsensor.c:209
+msgid "NVIDIA GPU"
+msgstr "GPU של NVIDIA"
+
+#: src/lib/lmsensor.c:211
+msgid "VIA CPU"
+msgstr "מעבד VIA"
+
+#: src/lib/lmsensor.c:213
+msgid "ACPI"
+msgstr "ACPI"
+
+#: src/lib/lmsensor.c:245
+#, c-format
+msgid "%s: initialization failure: %s."
+msgstr "%s: כשל אתחול: %s."
+
+#: src/lib/psensor.c:426
+msgid "RPM"
+msgstr "RPM"
+
+#: src/lib/psensor.c:428
+msgid "%"
+msgstr "%"
+
+#: src/lib/psensor.c:430 src/ui_notify.c:81
+msgid "N/A"
+msgstr "אין"
+
+#: src/lib/nvidia.c:69
+#, c-format
+msgid "%s: Unknown NVIDIA product name for GPU %d"
+msgstr "%s: שם מוצר NVIDIA לא ידוע עבור GPU %d"
+
+#: src/lib/nvidia.c:74
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA product name for GPU %d"
+msgstr "%s: אחזור שם מוצר NVIDIA עבור GPU %d נכשל"
+
+#: src/lib/nvidia.c:240
+#, c-format
+msgid "%s: Failed to retrieve measure of type %x for NVIDIA GPU %d"
+msgstr "%s: אחזור מדידה מסוג %x עבור NVIDIA GPU %d נכשל"
+
+#: src/lib/nvidia.c:317
+#, c-format
+msgid "%s: Cannot open connection to X11 server."
+msgstr "%s: לא ניתן לפתוח חיבור לשרת X11."
+
+#: src/lib/nvidia.c:325
+#, c-format
+msgid "%s: Failed to retrieve NVIDIA information."
+msgstr "%s: אחזור מידע NVIDIA נכשל."
+
+#: src/lib/nvidia.c:394
+#, c-format
+msgid "%s: Failed to retrieve number of fans."
+msgstr "%s: אחזור מספר מאווררים נכשל."
+
+#: src/lib/slog.c:87
+msgid "HOME variable not set."
+msgstr "משתנה HOME לא מוגדר."
+
+#: src/lib/slog.c:96
+msgid "Sensor log file already open."
+msgstr "קובץ יומן חיישן כבר פתוח."
+
+#: src/lib/slog.c:105
+#, c-format
+msgid "Cannot open sensor log file: %s."
+msgstr "לא ניתן לפתוח קובץ יומן חיישן: %s."
+
+#: src/lib/slog.c:136
+msgid "Sensor log file not open."
+msgstr "קובץ יומן חיישן לא פתוח."
+
+#: src/lib/slog.c:192
+msgid "Sensor log not open, cannot close."
+msgstr "יומן חיישן לא פתוח, לא ניתן לסגור."
+
+#: src/lib/amd.c:171
+msgid "AMD: cannot found ADL library."
+msgstr "AMD: לא ניתן למצוא ספריית ADL."
+
+#: src/lib/amd.c:198
+msgid "AMD: missing ADL's API."
+msgstr "AMD: חסר ה-API של ADL."
+
+#: src/lib/amd.c:208
+msgid "AMD: failed to initialize ADL."
+msgstr "AMD: אתחול ADL נכשל."
+
+#: src/lib/amd.c:214
+msgid "AMD: cannot get the number of adapters."
+msgstr "AMD: לא ניתן לקבל את מספר המתאמים."
+
+#: src/lib/amd.c:253
+#, c-format
+msgid "Number of AMD/ATI adapters: %d"
+msgstr "מספר מתאמי AMD/ATI: %d"
+
+#: src/lib/amd.c:254
+#, c-format
+msgid "Number of active AMD/ATI adapters: %d"
+msgstr "מספר מתאמי AMD/ATI פעילים: %d"
+
+#: src/lib/pgtop2.c:42
+msgid "CPU usage"
+msgstr "שימוש במעבד"
+
+#: src/lib/pgtop2.c:47
+msgid "CPU"
+msgstr "מעבד"
+
+#: src/lib/pgtop2.c:63
+msgid "free memory"
+msgstr "זיכרון פנוי"
+
+#: src/lib/pgtop2.c:64
+msgid "memory"
+msgstr "זיכרון"
+
+#: src/lib/plog.c:43
+#, c-format
+msgid "Cannot open log file: %s"
+msgstr "לא ניתן לפתוח קובץ יומן: %s"
+
+#: src/lib/pudisks2.c:62 src/ui_notify.c:48
+msgid "gettimeofday failed."
+msgstr "gettimeofday נכשל."
+
+#: src/lib/pudisks2.c:142
+#, c-format
+msgid "%s: cannot get the udisks2 client"
+msgstr "%s: לא ניתן לקבל את הלקוח udisks2"
+
+#: src/lib/pudisks2.c:193 src/lib/pudisks2.c:194 src/lib/hdd_hddtemp.c:125
+#: src/lib/hdd_atasmart.c:70
+msgid "Disk"
+msgstr "דיסק"
+
+#: src/lib/hdd_hddtemp.c:62
+#, c-format
+msgid "%s: failed to open socket."
+msgstr "%s: פתיחת socket נכשלה."
+
+#: src/lib/hdd_hddtemp.c:75
+#, c-format
+msgid "%s: failed to open connection."
+msgstr "%s: פתיחת חיבור נכשלה."
+
+#: src/lib/hdd_hddtemp.c:190 src/lib/hdd_hddtemp.c:270
+#, c-format
+msgid "%s: wrong string: %s."
+msgstr "%s: מחרוזת שגויה: %s."
+
+#: src/lib/hdd_atasmart.c:153
+#, c-format
+msgid "%s: sk_disk_open() failure: %s."
+msgstr "%s: כשל sk_disk_open(): %s."
+
+#: src/server/server.c:58
+msgid "<html><body><p>Server stop requested</p></body></html>"
+msgstr "<html><body><p>בקשת עצירת שרת</p></body></html>"
+
+#: src/server/server.c:64
+msgid ""
+"<html><body><p>Page not found - Go to <a href='/'>Main page</a></p></body>"
+msgstr ""
+"<html><body><p>הדף לא נמצא - עבור ל<a href='/'>דף הראשי</a></p></body>"
+
+#: src/server/server.c:100
+msgid ""
+"psensor-server is an HTTP server for monitoring hardware sensors remotely."
+msgstr "psensor-server הוא שרת HTTP לניטור חיישנים בחומרה מרחוק."
+
+#: src/server/server.c:105
+msgid ""
+"  -h, --help\t\tdisplay this help and exit\n"
+"  -v, --version\t\tdisplay version information and exit"
+msgstr ""
+"  -h, --help\t\tהצג עזרה זו וצא\n"
+"  -v, --version\t\tהצג מידע על גרסה וצא"
+
+#: src/server/server.c:109
+msgid ""
+"  -p,--port=PORT\twebserver port\n"
+"  -w,--wdir=DIR\t\tdirectory containing webserver pages"
+msgstr ""
+"  -p,--port=PORT\tיציאת שרת רשת\n"
+"  -w,--wdir=DIR\t\tתיקייה המכילה דפי שרת רשת"
+
+#: src/server/server.c:113
+msgid "  -d, --debug=LEVEL     set the debug level, integer between 0 and 3"
+msgstr "  -d, --debug=LEVEL     הגדר את רמת הניפוי, מספר שלם בין 0 ל-3"
+
+#: src/server/server.c:115
+msgid "  -l, --log-file=PATH   set the log file to PATH"
+msgstr "  -l, --log-file=PATH   הגדר את קובץ היומן ל-PATH"
+
+#: src/server/server.c:116
+msgid "  --sensor-log-file=PATH set the sensor log file to PATH"
+msgstr "  --sensor-log-file=PATH הגדר את קובץ יומן החיישן ל-PATH"
+
+#: src/server/server.c:117
+msgid "  --sensor-log-interval=S set the sensor log interval to S (seconds)"
+msgstr "  --sensor-log-interval=S הגדר את מרווח יומן החיישן ל-S (שניות)"
+
+#: src/server/server.c:262
+#, c-format
+msgid "Resource access refused %s real path is %s"
+msgstr "גישה למשאב נדחתה הנתיב האמיתי של %s הוא %s"
+
+#: src/server/server.c:269
+#, c-format
+msgid "Cannot get real path of %s"
+msgstr "לא ניתן לקבל נתיב אמיתי של %s"
+
+#: src/server/server.c:339
+#, c-format
+msgid "HTTP Request: %s"
+msgstr "בקשת HTTP: %s"
+
+#: src/server/server.c:402
+#, c-format
+msgid "Enables debug mode: %d"
+msgstr "מפעיל מצב ניפוי: %d"
+
+#: src/server/server.c:431
+#, c-format
+msgid "Webserver directory does not exist.\n"
+msgstr "תיקיית שרת הרשת לא קיימת.\n"
+
+#: src/server/server.c:452
+msgid "No sensors detected."
+msgstr "לא נמצאו חיישנים."
+
+#: src/server/server.c:459
+msgid "Failed to create Web server."
+msgstr "יצירת שרת רשת נכשלה."
+
+#: src/server/server.c:463
+#, c-format
+msgid "Web server started on port: %d"
+msgstr "שרת רשת הופעל ביציאה: %d"
+
+#: src/server/server.c:464
+#, c-format
+msgid "WWW directory: %s"
+msgstr "תיקיית WWW: %s"
+
+#: src/server/server.c:465
+#, c-format
+msgid "URL: http://localhost:%d"
+msgstr "URL: http://localhost:%d"
+
+#: src/server/server.c:475
+msgid "Failed to activate logging of sensors."
+msgstr "הפעלת רישום חיישנים נכשלה."
+
+#: src/ui.c:213
+msgid "psensorfork is a GTK+ application for monitoring hardware sensors"
+msgstr "psensorfork הוא יישום GTK+ לניטור חיישנים בחומרה"
+
+#: src/ui.c:216
+msgid "Copyright(c) 2010-2016 jeanfi@gmail.com"
+msgstr "זכויות יוצרים(c) 2010-2016 jeanfi@gmail.com"
+
+#: src/ui.c:222
+msgid "About Psensor"
+msgstr "אודות Psensor"
+
+#: src/ui.c:223
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/ui.c:226
+msgid "psensorforkHomepage"
+msgstr "psensorforkHomepage"
+
+#: src/ui.c:367
+msgid "Failed to load psensorforkicon."
+msgstr "טעינת psensorforkicon נכשלה."
+
+#: src/graph.c:460
+msgid "No graphs enabled"
+msgstr "אין גרפים מופעלים"
+
+#: src/ui_notify.c:77
+msgid "Temperature alert"
+msgstr "התראה על טמפרטורה"
+
+#: src/ui_notify.c:79
+msgid "Fan speed alert"
+msgstr "התראה על מהירות מאוורר"
+
+#: src/rsensor.c:115
+#, c-format
+msgid "%s: Fail to connect to: %s"
+msgstr "%s: כשל בחיבור אל: %s"
+
+#: src/rsensor.c:152
+#, c-format
+msgid "%s: Invalid content: %s"
+msgstr "%s: תוכן לא חוקי: %s"
+
+#: src/rsensor.c:192
+#, c-format
+msgid "%s: Invalid JSON: %s"
+msgstr "%s: JSON לא חוקי: %s"
