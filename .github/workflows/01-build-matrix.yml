@@ -24,33 +24,49 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: "Ubuntu 24.04 amd64"
+          # --- DEB packages ---
+          - name: "Ubuntu 24.04 amd64 DEB"
             runner: ubuntu-24.04
             distro: ubuntu
             distro_version: "24.04"
             arch: amd64
             package_type: deb
 
-          # - name: "Ubuntu latest amd64" At this time on github ubuntu latest is 24.04, not 25.03
+          # - name: "Ubuntu latest amd64 DEB" At this time on github ubuntu latest is 24.04, not 25.03
           #   runner: ubuntu-latest
           #   distro: ubuntu
           #   distro_version: "latest"
           #   arch: amd64
           #   package_type: deb
 
-          - name: "Ubuntu 24.04 arm64"
+          - name: "Ubuntu 24.04 arm64 DEB"
             runner: ubuntu-24.04-arm
             distro: ubuntu
             distro_version: "24.04"
             arch: arm64
             package_type: deb
 
-          - name: "Debian 12 amd64"
+          - name: "Debian 12 amd64 DEB"
             runner: ubuntu-24.04
             distro: debian
             distro_version: "12"
             arch: amd64
             package_type: deb
+
+          # --- Flatpak bundles (distro-independent, built on ubuntu:24.04) ---
+          - name: "Flatpak amd64"
+            runner: ubuntu-24.04
+            distro: flatpak
+            distro_version: "latest"
+            arch: amd64
+            package_type: flatpak
+
+          - name: "Flatpak arm64"
+            runner: ubuntu-24.04-arm
+            distro: flatpak
+            distro_version: "latest"
+            arch: arm64
+            package_type: flatpak
     runs-on: ${{ matrix.runner }}
 
     steps:
@@ -129,28 +145,50 @@ jobs:
         id: build
         shell: bash
         run: |
-          mkdir -p build-logs
+          mkdir -p build-logs artifacts
           {
             echo "=== BUILD START ==="
             echo "Timestamp: $(date)"
-            echo "Matrix: ${{ matrix.distro }} ${{ steps.version.outputs.distro_version }} ${{ matrix.arch }}"
-            
-            chmod +x .github/scripts/build-package.sh
-            # $1: DISTRO
-            # $2: DISTRO_VERSION
-            # $3: ARCH
-            # $4: VERSION
-            # $5: OUTPUT_DIR
-            ./.github/scripts/build-package.sh \
-              "${{ matrix.distro }}" \
-              "${{ steps.version.outputs.distro_version }}" \
-              "${{ matrix.arch }}" \
-              "${{ steps.version.outputs.version }}" \
-              "./artifacts" 2>&1
-            
-            BUILD_EXIT=$?
-            PACKAGE_PATH=$(find . -name "psensorfork_*_${{ matrix.distro }}${{ steps.version.outputs.distro_version }}_${{ matrix.arch }}.deb" -type f | head -1)
-            
+            echo "Matrix: ${{ matrix.name }}"
+            echo "Package type: ${{ matrix.package_type }}"
+
+            case "${{ matrix.package_type }}" in
+              deb)
+                # DEB builder
+                # $1: DISTRO
+                # $2: DISTRO_VERSION
+                # $3: ARCH
+                # $4: VERSION
+                # $5: OUTPUT_DIR
+                chmod +x .github/scripts/builders/build-deb.sh
+                ./.github/scripts/builders/build-deb.sh \
+                  "${{ matrix.distro }}" \
+                  "${{ steps.version.outputs.distro_version }}" \
+                  "${{ matrix.arch }}" \
+                  "${{ steps.version.outputs.version }}" \
+                  "./artifacts"
+                BUILD_EXIT=$?
+                PACKAGE_PATH=$(find ./artifacts -name "*.deb" -type f | head -1)
+                ;;
+              flatpak)
+                # Flatpak builder
+                # $1: ARCH
+                # $2: VERSION
+                # $3: OUTPUT_DIR
+                chmod +x .github/scripts/builders/build-flatpak.sh
+                ./.github/scripts/builders/build-flatpak.sh \
+                  "${{ matrix.arch }}" \
+                  "${{ steps.version.outputs.version }}" \
+                  "./artifacts"
+                BUILD_EXIT=$?
+                PACKAGE_PATH=$(find ./artifacts -name "*.flatpak" -type f | head -1)
+                ;;
+              *)
+                echo "❌ Unknown package_type: ${{ matrix.package_type }}"
+                exit 1
+                ;;
+            esac
+
             if [ $BUILD_EXIT -eq 0 ] && [ -n "$PACKAGE_PATH" ]; then
               echo "package_path=$PACKAGE_PATH" >> $GITHUB_OUTPUT
               echo "✅ Built: $PACKAGE_PATH"
@@ -172,12 +210,26 @@ jobs:
             exit 1
           fi
 
-          chmod +x .github/scripts/test-package.sh
-          ./.github/scripts/test-package.sh \
-            "$PACKAGE_FILE" \
-            "${{ matrix.distro }}" \
-            "${{ steps.version.outputs.distro_version }}" \
-            "${{ matrix.arch }}"
+          case "${{ matrix.package_type }}" in
+            deb)
+              chmod +x .github/scripts/testers/test-deb.sh
+              ./.github/scripts/testers/test-deb.sh \
+                "$PACKAGE_FILE" \
+                "${{ matrix.distro }}" \
+                "${{ steps.version.outputs.distro_version }}" \
+                "${{ matrix.arch }}"
+              ;;
+            flatpak)
+              chmod +x .github/scripts/testers/test-flatpak.sh
+              ./.github/scripts/testers/test-flatpak.sh \
+                "$PACKAGE_FILE" \
+                "${{ matrix.arch }}"
+              ;;
+            *)
+              echo "❌ Unknown package_type: ${{ matrix.package_type }}"
+              exit 1
+              ;;
+          esac
 
           echo "✅ Installation test completed successfully."
 
@@ -185,7 +237,7 @@ jobs:
       - name: Upload successful package artifact
         uses: actions/upload-artifact@v4
         with:
-          name: psensorfork-${{ matrix.distro }}-${{ steps.version.outputs.distro_version }}-${{ matrix.arch }}-v${{ steps.version.outputs.version }}
+          name: psensorfork-${{ matrix.package_type }}-${{ matrix.distro }}-${{ steps.version.outputs.distro_version }}-${{ matrix.arch }}-v${{ steps.version.outputs.version }}
           path: ${{ steps.build.outputs.package_path }}
           retention-days: 7
 
@@ -219,13 +271,18 @@ jobs:
           find . -name "*.deb" -type f | xargs ls -lh
           echo "=== Total .deb files found: ==="
           find . -name "*.deb" -type f | wc -l
+          echo "=== Looking for .flatpak files ==="
+          find . -name "*.flatpak" -type f | xargs ls -lh
+          echo "=== Total .flatpak files found: ==="
+          find . -name "*.flatpak" -type f | wc -l
 
-      - name: Create Release with all .deb files
+      - name: Create Release with all packages
         uses: softprops/action-gh-release@v1
         with:
-          # SỬA: Tìm tất cả file .deb ở mọi thư mục
+          # Tìm tất cả file .deb và .flatpak ở mọi thư mục
           files: |
             **/*.deb
+            **/*.flatpak
           generate_release_notes: true
           # Tùy chọn: Đổi tên file cho gọn
           # body: "Packages built from tag ${{ github.ref_name }}"
