@@ -43,10 +43,10 @@ echo "Home: $HOME"
 
 # 1. Install flatpak-builder and dependencies
 echo "--- Updating apt ---"
-apt-get update
+apt-get -o Acquire::Retries=5 -o Acquire::http::Timeout=30  update
 
 echo "--- Installing flatpak-builder ---"
-apt-get install -y flatpak-builder flatpak
+apt-get -o Acquire::Retries=5 -o Acquire::http::Timeout=30  install -y flatpak-builder flatpak
 
 # 2. Add flathub remote
 echo "--- Adding flathub remote ---"
@@ -54,7 +54,7 @@ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flat
 
 # 3. Install GNOME runtime (needed for build)
 echo "--- Installing GNOME runtime ---"
-flatpak install -y flathub org.gnome.Platform//50 org.gnome.Sdk//50
+flatpak -o Acquire::Retries=5 -o Acquire::http::Timeout=30  install -y flathub org.gnome.Platform//50 org.gnome.Sdk//50
 
 # 4. Build flatpak
 echo "--- Building flatpak ---"
